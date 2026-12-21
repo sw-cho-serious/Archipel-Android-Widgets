@@ -1,0 +1,1206 @@
+{
+ "widget": {
+  "version": 1,
+  "id": "spark_lamp_works",
+  "template": "scene_card",
+  "title": "港邊工廠",
+  "status": "資料 {{lights}} / 24",
+  "footer": "{{mode}}  ·  出貨 {{shipments}} 趟",
+  "scene": {
+   "kind": "layers",
+   "layers": [
+    {
+     "shape": "rect",
+     "color": "#80BBD2",
+     "points": [
+      22,
+      30,
+      676,
+      385
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#B7DDE2",
+     "points": [
+      22,
+      171,
+      676,
+      244
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#202D56",
+     "points": [
+      22,
+      30,
+      676,
+      385
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#43436D",
+     "points": [
+      22,
+      181,
+      676,
+      234
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF1BC",
+     "points": [
+      579,
+      105,
+      52
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#202D56",
+     "points": [
+      558,
+      91,
+      44
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF7D2",
+     "points": [
+      470,
+      74,
+      2
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF7D2",
+     "points": [
+      440,
+      102,
+      3
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF7D2",
+     "points": [
+      81,
+      102,
+      2
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF7D2",
+     "points": [
+      634,
+      47,
+      2
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF7D2",
+     "points": [
+      212,
+      122,
+      4
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF7D2",
+     "points": [
+      439,
+      148,
+      4
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF7D2",
+     "points": [
+      385,
+      136,
+      2
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF7D2",
+     "points": [
+      398,
+      117,
+      4
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF7D2",
+     "points": [
+      214,
+      73,
+      4
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF7D2",
+     "points": [
+      123,
+      69,
+      3
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF7D2",
+     "points": [
+      374,
+      72,
+      4
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF7D2",
+     "points": [
+      348,
+      53,
+      3
+     ],
+     "when": [
+      {
+       "field": "_night",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "polygon",
+     "color": "#475C79",
+     "points": [
+      22,
+      256,
+      93,
+      156,
+      190,
+      230,
+      299,
+      124,
+      405,
+      241,
+      560,
+      186,
+      698,
+      275,
+      698,
+      411,
+      22,
+      411
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#243E58",
+     "points": [
+      22,
+      384,
+      676,
+      44
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#3D5264",
+     "points": [
+      16,
+      414,
+      688,
+      36
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#172636",
+     "points": [
+      16,
+      450,
+      688,
+      11
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#F1D591",
+     "points": [
+      38,
+      431,
+      42,
+      4
+     ],
+     "repeat": {
+      "count": 9,
+      "dx": 73,
+      "dy": 0,
+      "columns": 9,
+      "max": 9
+     }
+    },
+    {
+     "shape": "rect",
+     "color": "#B65748",
+     "points": [
+      123,
+      106,
+      41,
+      163
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#E8BE96",
+     "points": [
+      123,
+      120,
+      41,
+      22
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#E8BE96",
+     "points": [
+      123,
+      168,
+      41,
+      19
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#460E353E",
+     "points": [
+      148,
+      106,
+      16,
+      150
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#652F3C",
+     "points": [
+      118,
+      101,
+      51,
+      10
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#A4F7EEE1",
+     "points": [
+      145,
+      84,
+      14
+     ],
+     "when": [
+      {
+       "field": "running",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#A4F7EEE1",
+     "points": [
+      177,
+      67,
+      19
+     ],
+     "when": [
+      {
+       "field": "running",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#A4F7EEE1",
+     "points": [
+      209,
+      50,
+      24
+     ],
+     "when": [
+      {
+       "field": "running",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#B65748",
+     "points": [
+      208,
+      140,
+      41,
+      163
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#E8BE96",
+     "points": [
+      208,
+      154,
+      41,
+      22
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#E8BE96",
+     "points": [
+      208,
+      202,
+      41,
+      19
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#460E353E",
+     "points": [
+      233,
+      140,
+      16,
+      150
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#652F3C",
+     "points": [
+      203,
+      135,
+      51,
+      10
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#A4F7EEE1",
+     "points": [
+      230,
+      118,
+      14
+     ],
+     "when": [
+      {
+       "field": "running",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#A4F7EEE1",
+     "points": [
+      262,
+      101,
+      19
+     ],
+     "when": [
+      {
+       "field": "running",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#A4F7EEE1",
+     "points": [
+      294,
+      84,
+      24
+     ],
+     "when": [
+      {
+       "field": "running",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#527080",
+     "points": [
+      397,
+      236,
+      247,
+      174
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#A5C1C0",
+     "points": [
+      415,
+      241,
+      220,
+      9
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#233C52",
+     "points": [
+      466,
+      276,
+      152,
+      134
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#506B7C",
+     "points": [
+      478,
+      290,
+      128,
+      120
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#283951",
+     "points": [
+      481,
+      298,
+      122,
+      5
+     ],
+     "repeat": {
+      "count": 8,
+      "dx": 0,
+      "dy": 14,
+      "columns": 1,
+      "max": 8
+     }
+    },
+    {
+     "shape": "rect",
+     "color": "#E69343",
+     "points": [
+      437,
+      256,
+      13,
+      145
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#EDD5A2",
+     "points": [
+      401,
+      225,
+      249,
+      14
+     ]
+    },
+    {
+     "shape": "line",
+     "color": "#9FBABC",
+     "points": [
+      530,
+      224,
+      530,
+      170
+     ],
+     "width": 6
+    },
+    {
+     "shape": "circle",
+     "color": "#502E41",
+     "points": [
+      530,
+      167,
+      13
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#43FF3B32",
+     "points": [
+      530,
+      167,
+      34
+     ],
+     "when": [
+      {
+       "field": "urgent",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#D0FD4C30",
+     "points": [
+      530,
+      167,
+      18
+     ],
+     "when": [
+      {
+       "field": "urgent",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#FFF3BA",
+     "points": [
+      530,
+      167,
+      9
+     ],
+     "when": [
+      {
+       "field": "urgent",
+       "op": "eq",
+       "value": true
+      }
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#CB6749",
+     "points": [
+      70,
+      214,
+      354,
+      196
+     ]
+    },
+    {
+     "shape": "polygon",
+     "color": "#CB6749",
+     "points": [
+      70,
+      216,
+      188,
+      154,
+      188,
+      216
+     ]
+    },
+    {
+     "shape": "polygon",
+     "color": "#30445C",
+     "points": [
+      106,
+      210,
+      178,
+      173,
+      178,
+      210
+     ]
+    },
+    {
+     "shape": "line",
+     "color": "#F7BF84",
+     "points": [
+      68,
+      214,
+      188,
+      153
+     ],
+     "width": 7
+    },
+    {
+     "shape": "polygon",
+     "color": "#CB6749",
+     "points": [
+      188,
+      216,
+      306,
+      154,
+      306,
+      216
+     ]
+    },
+    {
+     "shape": "polygon",
+     "color": "#30445C",
+     "points": [
+      224,
+      210,
+      296,
+      173,
+      296,
+      210
+     ]
+    },
+    {
+     "shape": "line",
+     "color": "#F7BF84",
+     "points": [
+      186,
+      214,
+      306,
+      153
+     ],
+     "width": 7
+    },
+    {
+     "shape": "polygon",
+     "color": "#CB6749",
+     "points": [
+      306,
+      216,
+      424,
+      154,
+      424,
+      216
+     ]
+    },
+    {
+     "shape": "polygon",
+     "color": "#30445C",
+     "points": [
+      342,
+      210,
+      414,
+      173,
+      414,
+      210
+     ]
+    },
+    {
+     "shape": "line",
+     "color": "#F7BF84",
+     "points": [
+      304,
+      214,
+      424,
+      153
+     ],
+     "width": 7
+    },
+    {
+     "shape": "rect",
+     "color": "#853838",
+     "points": [
+      70,
+      215,
+      354,
+      9
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#FBA573",
+     "points": [
+      70,
+      398,
+      354,
+      9
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#782D38",
+     "points": [
+      82,
+      231,
+      44,
+      165
+     ],
+     "repeat": {
+      "count": 6,
+      "dx": 57,
+      "dy": 0,
+      "columns": 6,
+      "max": 6
+     }
+    },
+    {
+     "shape": "rect",
+     "color": "#142D43",
+     "points": [
+      87,
+      238,
+      34,
+      29
+     ],
+     "repeat": {
+      "count": 24,
+      "dx": 57,
+      "dy": 41,
+      "columns": 6,
+      "max": 24
+     }
+    },
+    {
+     "shape": "rect",
+     "color": "#44FFCF53",
+     "points": [
+      82,
+      233,
+      44,
+      39
+     ],
+     "when": [
+      {
+       "field": "mode",
+       "op": "eq",
+       "value": "跟著資料"
+      }
+     ],
+     "repeat": {
+      "count": "lights",
+      "dx": 57,
+      "dy": 41,
+      "columns": 6,
+      "max": 24
+     }
+    },
+    {
+     "shape": "rect",
+     "color": "#FFDA72",
+     "points": [
+      87,
+      238,
+      34,
+      29
+     ],
+     "when": [
+      {
+       "field": "mode",
+       "op": "eq",
+       "value": "跟著資料"
+      }
+     ],
+     "repeat": {
+      "count": "lights",
+      "dx": 57,
+      "dy": 41,
+      "columns": 6,
+      "max": 24
+     }
+    },
+    {
+     "shape": "rect",
+     "color": "#FFEDAD",
+     "points": [
+      87,
+      238,
+      34,
+      6
+     ],
+     "when": [
+      {
+       "field": "mode",
+       "op": "eq",
+       "value": "跟著資料"
+      }
+     ],
+     "repeat": {
+      "count": "lights",
+      "dx": 57,
+      "dy": 41,
+      "columns": 6,
+      "max": 24
+     }
+    },
+    {
+     "shape": "rect",
+     "color": "#44FFCF53",
+     "points": [
+      82,
+      233,
+      44,
+      39
+     ],
+     "when": [
+      {
+       "field": "mode",
+       "op": "eq",
+       "value": "全亮試看"
+      }
+     ],
+     "repeat": {
+      "count": 24,
+      "dx": 57,
+      "dy": 41,
+      "columns": 6,
+      "max": 24
+     }
+    },
+    {
+     "shape": "rect",
+     "color": "#FFDA72",
+     "points": [
+      87,
+      238,
+      34,
+      29
+     ],
+     "when": [
+      {
+       "field": "mode",
+       "op": "eq",
+       "value": "全亮試看"
+      }
+     ],
+     "repeat": {
+      "count": 24,
+      "dx": 57,
+      "dy": 41,
+      "columns": 6,
+      "max": 24
+     }
+    },
+    {
+     "shape": "rect",
+     "color": "#FFEDAD",
+     "points": [
+      87,
+      238,
+      34,
+      6
+     ],
+     "when": [
+      {
+       "field": "mode",
+       "op": "eq",
+       "value": "全亮試看"
+      }
+     ],
+     "repeat": {
+      "count": 24,
+      "dx": 57,
+      "dy": 41,
+      "columns": 6,
+      "max": 24
+     }
+    },
+    {
+     "shape": "rect",
+     "color": "#5C1E343D",
+     "points": [
+      102,
+      238,
+      4,
+      29
+     ],
+     "repeat": {
+      "count": 24,
+      "dx": 57,
+      "dy": 41,
+      "columns": 6,
+      "max": 24
+     }
+    },
+    {
+     "shape": "rect",
+     "color": "#FFF0C5",
+     "points": [
+      454,
+      338,
+      115,
+      63
+     ],
+     "when": [
+      {
+       "field": "shipments",
+       "op": "gt",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#149E9B",
+     "points": [
+      454,
+      355,
+      115,
+      13
+     ],
+     "when": [
+      {
+       "field": "shipments",
+       "op": "gt",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "shape": "polygon",
+     "color": "#37C6B7",
+     "points": [
+      572,
+      352,
+      612,
+      352,
+      643,
+      380,
+      643,
+      402,
+      572,
+      402
+     ],
+     "when": [
+      {
+       "field": "shipments",
+       "op": "gt",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "shape": "polygon",
+     "color": "#18374C",
+     "points": [
+      588,
+      359,
+      610,
+      359,
+      630,
+      378,
+      588,
+      378
+     ],
+     "when": [
+      {
+       "field": "shipments",
+       "op": "gt",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "shape": "rect",
+     "color": "#152B3A",
+     "points": [
+      450,
+      398,
+      199,
+      10
+     ],
+     "when": [
+      {
+       "field": "shipments",
+       "op": "gt",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#0B1B30",
+     "points": [
+      488,
+      409,
+      18
+     ],
+     "when": [
+      {
+       "field": "shipments",
+       "op": "gt",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#E8D7B4",
+     "points": [
+      488,
+      409,
+      8
+     ],
+     "when": [
+      {
+       "field": "shipments",
+       "op": "gt",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#0B1B30",
+     "points": [
+      611,
+      409,
+      18
+     ],
+     "when": [
+      {
+       "field": "shipments",
+       "op": "gt",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "shape": "circle",
+     "color": "#E8D7B4",
+     "points": [
+      611,
+      409,
+      8
+     ],
+     "when": [
+      {
+       "field": "shipments",
+       "op": "gt",
+       "value": 0
+      }
+     ]
+    }
+   ]
+  },
+  "background": "#112437",
+  "accent": "#FFD98C",
+  "cycle": {
+   "target_field": "mode",
+   "items_key": "modes"
+  }
+ },
+ "data": {
+  "lights": 13,
+  "urgent": true,
+  "running": true,
+  "shipments": 2,
+  "mode": "跟著資料",
+  "modes": [
+   "跟著資料",
+   "全亮試看",
+   "熄燈試看"
+  ]
+ },
+ "html": "<!doctype html><html lang=\"zh-Hant\"><meta charset=utf-8><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>\n *{box-sizing:border-box}body{background:#112437;color:#f3f7ff;font:17px/1.65 system-ui;margin:0}main{max-width:580px;margin:auto;padding:40px 24px}small,h2,b{color:#FFD98C}small{letter-spacing:3px}h1{margin:5px 0 24px}section,details{padding:20px;border-radius:20px;background:#ffffff0c;border:1px solid #ffffff20;margin:16px 0}h2{font-size:32px;margin:0 0 8px}p{color:#cad4d9;font-size:15px}button{font:inherit;border:0;border-radius:12px;margin:4px 5px 4px 0;padding:8px 16px;color:white;background:#ffffff17}button[aria-pressed=true]{background:#FFD98C;color:#112437}input{width:100%;accent-color:#FFD98C}summary{cursor:pointer}#grid{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;margin:20px 0}i{height:24px;background:#050e18;border-radius:3px}i.on{background:#ffd576;box-shadow:0 0 12px #ffc34c60}\n </style><main><small>SPACE　 /　 04</small><h1>港邊工廠</h1>\n<section><b>廠房燈號 · 24 扇窗</b><h2 id=num></h2><div id=grid></div><input id=slider type=range min=0 max=24 aria-label=\"試點燈數\"><button id=reset>回到資料值</button><p>拖動試點燈，只在此頁預覽。桌面點底部可切換全亮與熄燈試看。</p></section>\n<section id=state></section><details><summary>如何交給 Spark 更新？</summary><p>請只改 data。lights 是亮燈數，urgent 控制紅燈，running 控制煙囪，shipments 大於零會出現貨車。這份作品使用示範數字，不會讀取訂單。</p></details>\n<script>const d=window.SPACE_DATA,el=id=>document.getElementById(id),bar=el('slider');\nfunction paint(){el('num').textContent=bar.value+' 盞亮燈';el('grid').replaceChildren(...Array.from({length:24},(_,i)=>{let v=document.createElement('i');if(i<+bar.value)v.className='on';return v}))}\nbar.oninput=paint;el('reset').onclick=()=>{bar.value=d.lights;paint()};el('reset').click();el('state').textContent=[d.urgent?'紅燈亮起':'無警示',d.running?'生產中':'休息中','出貨 '+d.shipments+' 趟'].join(' · ')</script></main></html>"
+}

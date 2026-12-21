@@ -1,0 +1,64 @@
+{
+  "widget": {
+    "version": 1,
+    "id": "dot_oxalis_scene",
+    "template": "scene_card",
+    "title": "酢漿草天氣房",
+    "icon": "none",
+    "cycle": {
+      "target_field": "quote",
+      "items_key": "quotes"
+    },
+    "refresh": {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=23.71&longitude=120.54&current=temperature_2m,relative_humidity_2m,is_day,precipitation,weather_code,wind_speed_10m,wind_direction_10m&daily=sunrise,sunset,uv_index_max,precipitation_probability_max&timezone=Asia%2FTaipei&forecast_days=2",
+      "minutes": 60,
+      "fields": {
+        "temperature_2m": "current.temperature_2m",
+        "humidity": "current.relative_humidity_2m",
+        "is_day": "current.is_day",
+        "precipitation": "current.precipitation",
+        "weather_code": "current.weather_code",
+        "wind_speed_10m": "current.wind_speed_10m",
+        "wind_direction": "current.wind_direction_10m",
+        "sunrise": "daily.sunrise.0",
+        "sunset": "daily.sunset.0",
+        "uv_max": "daily.uv_index_max.0",
+        "rain_prob_today": "daily.precipitation_probability_max.0",
+        "rain_prob_tomorrow": "daily.precipitation_probability_max.1"
+      }
+    },
+    "scene": {
+      "kind": "oxalis_weather_room"
+    },
+    "footer": "{{quote}}",
+    "background": "#172333",
+    "accent": "#A5F1BE"
+  },
+  "data": {
+    "start_date": "2026-12-20",
+    "quote": "酢漿草：星期幾就幾支。",
+    "quotes": [
+      "斗六 · 星期幾就長幾支。",
+      "週五開始開花，週日兩朵。",
+      "濕度越高，玻璃上的霧越厚。",
+      "紅傘代表明日降雨機率達五成。",
+      "風越強，葉子偏得越遠。",
+      "傍晚五點起，葉子慢慢收攏。"
+    ],
+    "temperature_2m": 15.0,
+    "is_day": 0,
+    "precipitation": 0.23,
+    "weather_code": 53,
+    "wind_speed_10m": 17.8,
+    "humidity": 92,
+    "wind_direction": 2,
+    "sunrise": "2026-12-20T06:35",
+    "sunset": "2026-12-20T17:15",
+    "uv_max": 2.5,
+    "rain_prob_today": 100,
+    "rain_prob_tomorrow": 2,
+    "stems_line": "☘ ☘ ☘ ☘ ☘ ☘ ☘",
+    "sky_line": "▦ ▦ ▦ ☾ ▦ ▦ ▦"
+  },
+  "html": "<!doctype html><html lang='zh-Hant'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>\n<style>body{background:#10181d;color:#f4fffb;font:17px/1.6 system-ui;padding:14px}h2{color:#84f2ca}canvas{width:100%;border-radius:18px;display:block}.note{color:#9db4ad;font-size:14px}</style>\n<body><section id='oxalis'><h2>酢漿草 · 天氣房間</h2><canvas id='c' width='720' height='500'></canvas>\n<p id='status'></p><p class='note'>沿用斗六天氣房間：鋁格柵大窗、桌上咖啡、檯燈。照斗六即時天氣跑（Open-Meteo，每小時更新）：下雨玻璃掛雨、風大葉子偏一邊。星期幾就幾支，週一 1 支、週日 7 支，週一重新來過。</p></section>\n<script>\nconst D=window.SPACE_DATA||{};\nconst start=new Date((D.start_date||'2026-12-20')+'T00:00:00+08:00');\nconst days=Math.max(0,Math.floor((Date.now()-start)/86400000));\nconst dow=new Date().getDay(); const stems=dow===0?7:dow; const flowers=stems>=7?2:stems>=5?1:0; const leaves=stems;\nconst hour=new Date().getHours()+new Date().getMinutes()/60;\nconst code=Number(D.weather_code??53); const raining=Number(D.precipitation||0)>0||[51,53,55,56,57,61,63,65,66,67,80,81,82,95,96,99].includes(code); const wind=Number(D.wind_speed_10m||0);\nconst solar=v=>{const t=String(v||'').split('T').pop().slice(0,5);return /^\\d\\d:\\d\\d$/.test(t)?+t.slice(0,2)+(+t.slice(3))/60:NaN};\nconst rise=solar(D.sunrise),set=solar(D.sunset);\nconst daylight=rise<set?hour>=rise&&hour<set:Number(D.is_day??(hour>=6&&hour<18))===1;\nlet mode=Math.abs(hour-set)<=1?'blue':daylight?'day':'rain';\nlet fold=hour<7||hour>=19?1:hour<17?0:(hour-17)/2;\ndocument.querySelector('#status').textContent='星期'+'日一二三四五六'[dow]+' · '+stems+' 支酢漿草 · '+flowers+' 朵花 · 斗六 '+(D.temperature_2m??'—')+'° · '+(fold>.6?'葉子摺起來睡了':fold>.2?'葉子正在收':'葉子張開曬太陽')+(raining?' · 窗外下著雨':'');\nconst c=document.querySelector('#c'),x=c.getContext('2d');\nfunction rnd(i,s){const v=Math.sin(i*127.1+s*311.7)*43758.5453;return v-Math.floor(v)}\nfunction heart(px,py,size,ang,col){x.save();x.translate(px,py);x.rotate(ang);x.fillStyle=col;x.beginPath();x.moveTo(0,size*.55);x.bezierCurveTo(-size,size*-.15,-size*.45,-size*.95,0,-size*.35);x.bezierCurveTo(size*.45,-size*.95,size,size*-.15,0,size*.55);x.fill();x.restore()}\nconst sky={day:['#7ec8f2','#dff3ff'],blue:['#2b4a7a','#e8a56b'],rain:['#16222e','#2c3e4e']}[mode];\nconst g=x.createLinearGradient(0,0,0,340);g.addColorStop(0,sky[0]);g.addColorStop(1,sky[1]);\nx.fillStyle=mode==='rain'?'#1d2733':'#3a4a5c';x.fillRect(0,0,720,500);\nx.fillStyle=g;x.fillRect(120,36,480,300);\nif(mode==='day'){x.fillStyle='#ffd94d';x.beginPath();x.arc(500,105,34,0,7);x.fill()}\nif(mode==='blue'){x.fillStyle='#f4a259';x.beginPath();x.arc(470,300,30,0,7);x.fill()}\nx.fillStyle=mode==='day'?'#5b7a8c':'#22303e';\n[150,205,265,330,420,490].forEach((bx,i)=>{const h=42+rnd(i,3)*55;x.fillRect(bx,300-h,38,h)});\nx.fillStyle=mode==='day'?'#7fc46a':mode==='blue'?'#3d6b4f':'#24402f';x.fillRect(120,300,480,36);\nx.fillStyle='rgba(220,228,235,.85)';\nfor(let i=0;i<=8;i++)x.fillRect(120+i*60-2,36,4,300);\nx.fillRect(120,182,480,4);\nx.fillStyle='#7a4a2b';x.fillRect(108,24,504,14);x.fillRect(108,334,504,14);x.fillRect(108,24,14,324);x.fillRect(598,24,14,324);\nx.fillStyle='#b85c38';x.fillRect(86,24,30,330);x.fillRect(604,24,30,330);\nif(raining){x.strokeStyle='rgba(190,220,245,.55)';x.lineWidth=2;\n for(let r=0;r<70;r++){const rx=130+rnd(r,7)*460,ry=45+rnd(r,8)*280;x.beginPath();x.moveTo(rx,ry);x.lineTo(rx-4,ry+14);x.stroke()}}\nx.fillStyle='#2c2c34';x.fillRect(52,300,6,120);\nx.fillStyle=mode==='day'?'#c9b18c':'#f2c879';\nx.beginPath();x.moveTo(30,300);x.lineTo(80,300);x.lineTo(66,252);x.lineTo(44,252);x.closePath();x.fill();\nif(mode==='rain'){const lg=x.createRadialGradient(55,285,5,55,285,150);lg.addColorStop(0,'rgba(242,200,121,.35)');lg.addColorStop(1,'rgba(242,200,121,0)');x.fillStyle=lg;x.fillRect(0,130,260,320)}\nx.fillStyle='#6e4525';x.fillRect(90,424,540,16);x.fillRect(120,440,14,52);x.fillRect(586,440,14,52);\nx.fillStyle='#c0392b';x.fillRect(468,392,44,32);\nx.strokeStyle='rgba(255,255,255,.7)';x.lineWidth=2.4;\n[480,494].forEach(sx=>{x.beginPath();x.moveTo(sx,386);x.bezierCurveTo(sx-6,372,sx+6,364,sx,350);x.stroke()});\nx.fillStyle='#8a5a3b';x.fillRect(252,392,150,34);x.fillRect(240,382,174,14);\nx.fillStyle='#4a3520';x.fillRect(248,374,158,10);\nfor(let j=0;j<leaves;j++){\n const off=j-(stems-1)/2,bx=327+off*20,tx=327+off*57+Math.min(75,wind*.7),ty=208+Math.abs(off)*14+55*(j%2);\n x.strokeStyle='rgba(110,200,150,.85)';x.lineWidth=2.4;\n x.beginPath();x.moveTo(bx,378);x.quadraticCurveTo((bx+tx)/2,300,tx,ty);x.stroke();\n const size=24+rnd(j,5)*9,base=0,spread=0;\n for(let k=0;k<3;k++){const ang=(-Math.PI/2+(k-1)*2*Math.PI/3)*(1-fold)+fold*(Math.PI/2+(k-1)*.39);\n  heart(tx+Math.cos(ang)*size*.56,ty+Math.sin(ang)*size*.56,size,ang+Math.PI/2,['#57c98a','#3fae72','#84d9a8'][(j+k)%3]);}\n}\nfor(let f=0;f<flowers;f++){const off=stems===5?0:stems===6?-.5:f===0?-1:1,fx=327+off*57+Math.min(75,wind*.7),fy=171+Math.abs(off)*14;\n x.strokeStyle='#66ae72';x.beginPath();x.moveTo(fx,fy+37);x.lineTo(fx,fy);x.stroke();\n for(let m=0;m<5;m++){const a=m/5*6.28;heart(fx+Math.cos(a)*8,fy+Math.sin(a)*8,9,a+Math.PI/2,'#f2a7c3')}\n x.fillStyle='#ffd166';x.beginPath();x.arc(fx,fy,3.6,0,7);x.fill();}\n\n// --- daily variables overlay ---\nconst hum=Number(D.humidity||0), uv=Number(D.uv_max||0), rainTom=Number(D.rain_prob_tomorrow||0);\n// humidity -> fog on glass\nif(hum>=80){x.fillStyle='rgba(230,240,248,'+Math.min(.34,.04+(hum-80)*.015)+')';x.fillRect(120,36,480,300)}\n// UV -> sun rays (daytime)\nif(mode==='day'&&uv>=5){x.strokeStyle='rgba(255,200,60,.8)';x.lineWidth=4;\n for(let i=0;i<8;i++){const a=i/8*6.283;x.beginPath();x.moveTo(500+Math.cos(a)*44,105+Math.sin(a)*44);x.lineTo(500+Math.cos(a)*(58+uv*2),105+Math.sin(a)*(58+uv*2));x.stroke()}}\n// moon phase (computed, no data needed)\nconst age=((Date.now()-Date.UTC(2000,0,6,18,14))/86400000)%29.53058867;\nconst illum=(1-Math.cos(2*Math.PI*age/29.53058867))/2;\nif(mode==='rain'){\n x.fillStyle='#fff3cc';x.beginPath();\n for(let i=0;i<=64;i++){const a=(i<=32?i:64-i)*Math.PI/32;\n const dx=(age<14.7653?1:-1)*32*Math.sin(a)*(i<=32?1:1-2*illum);\n x.lineTo(512+dx,102-32*Math.cos(a))}\n x.closePath();x.fill()\n}\n// tomorrow rain -> umbrella by the door\nif(rainTom>=50){x.strokeStyle='#d94f4f';x.lineWidth=5;x.beginPath();x.arc(668,392,30,Math.PI,0);x.stroke();\n x.strokeStyle='#888';x.lineWidth=3;x.beginPath();x.moveTo(668,392);x.lineTo(668,452);x.stroke()}\ndocument.querySelector('#status').textContent+=' · 濕度 '+hum+'% · 日落 '+(String(D.sunset||'').slice(11,16)||'—')+' · 明日降雨 '+rainTom+'% · 月亮 '+Math.round(illum*100)+'%';\n</script></body></html>"
+}

@@ -1,0 +1,10 @@
+<resources>
+    <color name="ui_bg">#111621</color>
+    <color name="ui_ink">#edf1fc</color>
+    <color name="ui_muted">#b1bad0</color>
+    <color name="ui_blue">#a5beff</color>
+    <color name="ui_soft">#213457</color>
+    <color name="ui_tile">#202837</color>
+    <color name="ui_amber">#ffd180</color>
+    <color name="ui_rule">#354058</color>
+</resources>

@@ -1,0 +1,27 @@
+{
+  "widget": {
+    "version": 1,
+    "id": "notes_metric",
+    "template": "metric_card",
+    "title": "今日一句",
+    "icon": "spark",
+    "background": "#101817",
+    "accent": "#8EF2CE",
+    "cycle": {
+      "target_field": "quote",
+      "items_key": "quotes"
+    },
+    "value": "慢一點",
+    "subtitle": "{{quote}}",
+    "summary": "點句子換下一筆"
+  },
+  "data": {
+    "quote": "今天也可以慢慢來。",
+    "quotes": [
+      "先喝口水，再想下一步。",
+      "留一點空白給意外的風景。",
+      "今天的晚霞，值得繞點路。"
+    ]
+  },
+  "html": "<meta charset=\"utf-8\"><style>\nbody{margin:0;background:#101817;color:#f4fff8;font:17px/1.65 system-ui}\nmain{max-width:500px;margin:auto;padding:32px 24px}\nsmall,b{color:#8ef2ce;font-size:13px;letter-spacing:2px}\nh1{font-size:32px;margin:6px 0 30px}\narticle{border-top:1px solid #364844;padding:24px 0}\np{margin:5px 0}\n</style><main><small>SPACE　 /　 POCKET NOTES</small><h1>今日一句</h1></main>\n<script>const d=window.SPACE_DATA;for(const [i,line] of (d.quotes?.length?d.quotes:[d.quote]).entries()){let a=document.createElement('article');a.innerHTML='<b></b><p></p>';a.firstChild.textContent=String(i+1).padStart(2,'0');a.lastChild.textContent=line;document.querySelector('main').append(a)}</script>"
+}

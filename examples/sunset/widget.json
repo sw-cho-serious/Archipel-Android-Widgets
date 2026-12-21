@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "id": "sunset",
+  "template": "metric_card",
+  "title": "{{place}}勘景 · 模擬",
+  "icon": "clock",
+  "value": "{{time}}",
+  "subtitle": "日落時間  /  {{tip}}",
+  "footer": "建議 {{arrive}} 抵達    ·    藍調 {{blue}}",
+  "background": "#392436",
+  "text": "#FFF0DA",
+  "accent": "#FFC184"
+}

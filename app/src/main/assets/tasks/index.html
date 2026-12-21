@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>待辦清單</title>
+<style>/*STYLE*/</style>
+<style>
+body{--ink:#faf8ff;--tile:#342e4e;--muted:#d3c7ed}
+#meter{height:9px;border-radius:9px;background:#4e426e;overflow:hidden;margin:16px 0 26px}
+#bar{height:100%;background:#9166ea;border-radius:9px}
+form{display:flex;background:var(--tile);border-radius:18px;padding:7px;box-shadow:0 6px 24px #50399a0d}
+input::placeholder{color:#c4b7da}input{flex:1;min-width:0;padding:0 10px}
+form button{background:var(--accent);color:#251738;border-radius:13px;padding:0 17px}
+#list{padding:4px 15px;margin-top:20px}
+.item{display:flex;border-bottom:1px solid #51496c;align-items:center;padding:10px 0}
+.item:last-child{border:0}
+.check{display:flex;gap:13px;align-items:center;flex:1;text-align:left;overflow-wrap:anywhere;min-width:0}
+.check:before{content:"";display:grid;place-items:center;width:22px;height:22px;flex-shrink:0;border:2px solid #c2b6df;border-radius:50%;color:white;font-weight:bold}
+.check[aria-checked=true]{color:var(--muted);text-decoration:line-through}
+.check[aria-checked=true]:before{content:'✓';background:#9166ea;border-color:#9166ea}
+.del{width:44px;color:#dacff1;font-size:23px}
+#empty{padding:24px 0;text-align:center}
+#note{padding:8px 2px}
+</style></head>
+<body data-room="tasks"><main>
+<header><button id="back" aria-label="返回"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M14 4l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+<b>待辦清單</b><span>本機儲存</span></header>
+<script>/*COMMON*/</script>
+
+<div class="kicker">CHECKLIST  /  本機清單</div>
+<div class="row"><h1>今日待辦</h1><b id="count"></b></div>
+<div id="meter"><div id="bar"></div></div>
+<form id="add"><input aria-label="待辦內容" placeholder="寫一件想完成的事" id="title" maxlength="40" autocomplete="off" required><button>新增</button></form>
+<div class="card" id="list"></div>
+<p class="muted" id="note" aria-live="polite"></p>
+<script>
+let pending=-1;
+$('add').onsubmit=e=>{
+ e.preventDefault();
+ const value=$('title').value.trim();
+ if(!value){$('note').textContent='請輸入待辦內容。';return}
+ if(state.tasks.items.length>=50){$('note').textContent='已達 50 項，請先刪除舊項目。';return}
+ $('title').value=''; $('title').blur();send('add',value);
+};
+function render(d){
+ const done=d.items.filter(t=>t.done).length;
+ $('count').textContent=done+' / '+d.items.length+' 完成';
+ $('bar').style.width=(100*done/(d.items.length||1))+'%';
+ $('note').textContent='桌面優先顯示未完成的項目，最多三項。';
+ $('list').textContent=''; pending=-1;
+ if(!d.items.length) $('list').innerHTML='<p id="empty">清單空空的，新增一項吧。</p>';
+ d.items.forEach((t,i)=>{
+  const row=document.createElement('div');row.className='item';
+  const check=document.createElement('button');check.className='check';
+  check.setAttribute('role','checkbox');check.setAttribute('aria-checked',t.done);
+  check.textContent=t.title; check.onclick=()=>send('toggle',i);
+  const del=document.createElement('button');del.textContent='×';del.className='del';
+  del.setAttribute('aria-label','刪除 '+t.title);
+  del.onclick=()=>{
+   if(pending===i){send('delete',i);return}
+   document.querySelectorAll('.del').forEach(b=>b.textContent='×');
+   pending=i;del.textContent='✓';$('note').textContent='再按一次右側的 ✓ 刪除這項待辦。';
+   setTimeout(()=>{if(pending===i && row.isConnected){del.textContent='×';pending=-1;$('note').textContent='已取消刪除。'}},3500);
+  };
+  row.appendChild(check); row.appendChild(del); $('list').appendChild(row);
+ });
+}
+</script>
+
+<footer>ARCHIPEL  ·  1.0 RC3</footer>
+</main><script>update('__DATA__')</script></body></html>

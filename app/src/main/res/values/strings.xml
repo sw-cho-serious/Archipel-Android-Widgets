@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name" translatable="false">Archipel</string>
+    <string name="description">Choose a scene, metric or list for each widget.</string>
+    <string name="widget_hint_0"></string>
+    <string name="widget_hint_1">Scenes</string>
+    <string name="widget_hint_2">Weather</string>
+    <string name="widget_hint_3">Tasks</string>
+    <string name="widget_hint_4">＋  ZIP / JSON</string>
+    <string name="widget_hint_5">Next</string>
+    <string name="widget_hint_6">Widget style</string>
+    <string name="widget_hint_7">Adjust background</string>
+    <string name="widget_hint_8">Background</string>
+    <string name="widget_hint_9">Refresh</string>
+</resources>

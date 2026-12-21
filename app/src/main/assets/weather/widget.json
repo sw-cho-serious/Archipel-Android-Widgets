@@ -1,0 +1,11 @@
+{
+ "version":1,"id":"weather","template":"metric_card","title":"斗六天氣","icon":"none",
+ "value":"{{temp}}°","subtitle":"{{sky}} · 體感 {{feel}}°","footer":"{{range}}  降雨 {{rain}}%",
+ "summary":"{{summary}}","details":["{{day1}}","{{day2}}","{{day3}}","{{day4}}"],
+ "background":"#0E283F","text":"#F2FAFF","accent":"#FFD48A",
+ "refresh":{
+   "minutes":30,
+   "url":"https://api.open-meteo.com/v1/forecast?latitude=23.7094&longitude=120.5433&current=temperature_2m,apparent_temperature,relative_humidity_2m,precipitation,weather_code&hourly=temperature_2m,precipitation_probability&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FTaipei&forecast_days=10",
+   "fields":{"now":"current.time","temperature":"current.temperature_2m","feels":"current.apparent_temperature","code":"current.weather_code","hours":"hourly","days":"daily"}
+ }
+}

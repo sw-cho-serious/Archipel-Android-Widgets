@@ -1,0 +1,13 @@
+<resources>
+    <string name="description">每一格都能選擇場景、數值或清單。</string>
+    <string name="widget_hint_0"></string>
+    <string name="widget_hint_1">浮島場景</string>
+    <string name="widget_hint_2">即時天氣</string>
+    <string name="widget_hint_3">今日待辦</string>
+    <string name="widget_hint_4">＋  ZIP / JSON</string>
+    <string name="widget_hint_5">下一筆</string>
+    <string name="widget_hint_6">小工具外觀</string>
+    <string name="widget_hint_7">調整背景</string>
+    <string name="widget_hint_8">背景</string>
+    <string name="widget_hint_9">重新整理</string>
+</resources>

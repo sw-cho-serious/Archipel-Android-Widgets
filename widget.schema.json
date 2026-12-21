@@ -1,0 +1,735 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Archipel widget.json v1",
+  "type": "object",
+  "required": [
+    "version",
+    "id",
+    "template",
+    "title"
+  ],
+  "$defs": {
+    "line": {
+      "type": "string",
+      "maxLength": 180
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^#[a-fA-F0-9]{6}$"
+    },
+    "layer": {
+      "type": "object",
+      "required": [
+        "shape",
+        "color",
+        "points"
+      ],
+      "properties": {
+        "shape": {
+          "enum": [
+            "circle",
+            "rect",
+            "polygon",
+            "line"
+          ]
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": -1440,
+            "maximum": 1440
+          },
+          "minItems": 3,
+          "maxItems": 48
+        },
+        "color": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^#[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            }
+          ]
+        },
+        "width": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 80
+        },
+        "repeat": {
+          "type": "object",
+          "required": [
+            "count",
+            "max"
+          ],
+          "properties": {
+            "count": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_]{1,48}$"
+                },
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 96
+                }
+              ]
+            },
+            "columns": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 96
+            },
+            "dx": {
+              "type": "number",
+              "minimum": -720,
+              "maximum": 720
+            },
+            "dy": {
+              "type": "number",
+              "minimum": -500,
+              "maximum": 500
+            },
+            "max": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 96
+            }
+          },
+          "additionalProperties": false
+        },
+        "when": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "field",
+              "op",
+              "value"
+            ],
+            "properties": {
+              "field": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_]{1,48}$"
+              },
+              "op": {
+                "enum": [
+                  "eq",
+                  "ne",
+                  "gt",
+                  "gte",
+                  "lt",
+                  "lte"
+                ]
+              },
+              "value": {
+                "type": [
+                  "string",
+                  "boolean",
+                  "number"
+                ],
+                "maxLength": 80
+              }
+            },
+            "additionalProperties": false,
+            "if": {
+              "properties": {
+                "op": {
+                  "enum": [
+                    "lt",
+                    "lte",
+                    "gt",
+                    "gte"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "minItems": 1,
+          "maxItems": 8
+        },
+        "scope": {
+          "enum": [
+            "all",
+            "widget"
+          ],
+          "description": "V0.8 widget excludes this layer from the world map only."
+        }
+      },
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "properties": {
+            "shape": {
+              "const": "rect"
+            },
+            "points": {
+              "oneOf": [
+                {
+                  "minItems": 4,
+                  "maxItems": 4
+                }
+              ],
+              "prefixItems": [
+                {},
+                {},
+                {
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "exclusiveMinimum": 0
+                }
+              ]
+            }
+          },
+          "not": {
+            "required": [
+              "width"
+            ]
+          }
+        },
+        {
+          "properties": {
+            "shape": {
+              "const": "circle"
+            },
+            "points": {
+              "oneOf": [
+                {
+                  "minItems": 3,
+                  "maxItems": 3
+                }
+              ],
+              "prefixItems": [
+                {},
+                {},
+                {
+                  "exclusiveMinimum": 0
+                }
+              ]
+            }
+          },
+          "not": {
+            "required": [
+              "width"
+            ]
+          }
+        },
+        {
+          "properties": {
+            "shape": {
+              "const": "polygon"
+            },
+            "points": {
+              "oneOf": [
+                {
+                  "minItems": 6,
+                  "maxItems": 6
+                },
+                {
+                  "minItems": 8,
+                  "maxItems": 8
+                },
+                {
+                  "minItems": 10,
+                  "maxItems": 10
+                },
+                {
+                  "minItems": 12,
+                  "maxItems": 12
+                },
+                {
+                  "minItems": 14,
+                  "maxItems": 14
+                },
+                {
+                  "minItems": 16,
+                  "maxItems": 16
+                },
+                {
+                  "minItems": 18,
+                  "maxItems": 18
+                },
+                {
+                  "minItems": 20,
+                  "maxItems": 20
+                },
+                {
+                  "minItems": 22,
+                  "maxItems": 22
+                },
+                {
+                  "minItems": 24,
+                  "maxItems": 24
+                },
+                {
+                  "minItems": 26,
+                  "maxItems": 26
+                },
+                {
+                  "minItems": 28,
+                  "maxItems": 28
+                },
+                {
+                  "minItems": 30,
+                  "maxItems": 30
+                },
+                {
+                  "minItems": 32,
+                  "maxItems": 32
+                },
+                {
+                  "minItems": 34,
+                  "maxItems": 34
+                },
+                {
+                  "minItems": 36,
+                  "maxItems": 36
+                },
+                {
+                  "minItems": 38,
+                  "maxItems": 38
+                },
+                {
+                  "minItems": 40,
+                  "maxItems": 40
+                },
+                {
+                  "minItems": 42,
+                  "maxItems": 42
+                },
+                {
+                  "minItems": 44,
+                  "maxItems": 44
+                },
+                {
+                  "minItems": 46,
+                  "maxItems": 46
+                },
+                {
+                  "minItems": 48,
+                  "maxItems": 48
+                }
+              ]
+            }
+          },
+          "not": {
+            "required": [
+              "width"
+            ]
+          }
+        },
+        {
+          "properties": {
+            "shape": {
+              "const": "line"
+            },
+            "points": {
+              "oneOf": [
+                {
+                  "minItems": 4,
+                  "maxItems": 4
+                },
+                {
+                  "minItems": 6,
+                  "maxItems": 6
+                },
+                {
+                  "minItems": 8,
+                  "maxItems": 8
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$",
+      "not": {
+        "enum": [
+          "tasks",
+          "weather",
+          "toolbox"
+        ]
+      }
+    },
+    "template": {
+      "enum": [
+        "metric_card",
+        "list_card",
+        "scene_card"
+      ]
+    },
+    "icon": {
+      "enum": [
+        "none",
+        "spark",
+        "star",
+        "check",
+        "sun",
+        "rain",
+        "clock"
+      ]
+    },
+    "title": {
+      "$ref": "#/$defs/line",
+      "minLength": 1
+    },
+    "accent": {
+      "$ref": "#/$defs/color"
+    },
+    "text": {
+      "$ref": "#/$defs/color"
+    },
+    "background": {
+      "$ref": "#/$defs/color"
+    },
+    "value": {
+      "$ref": "#/$defs/line",
+      "minLength": 1
+    },
+    "subtitle": {
+      "$ref": "#/$defs/line"
+    },
+    "footer": {
+      "$ref": "#/$defs/line"
+    },
+    "rows": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/$defs/line"
+          },
+          {
+            "type": "object",
+            "required": [
+              "text"
+            ],
+            "properties": {
+              "text": {
+                "$ref": "#/$defs/line"
+              },
+              "target": {
+                "type": "string",
+                "pattern": "^#[A-Za-z][A-Za-z0-9_-]{0,39}$"
+              }
+            },
+            "additionalProperties": false
+          }
+        ]
+      }
+    },
+    "badge": {
+      "$ref": "#/$defs/line"
+    },
+    "summary": {
+      "$ref": "#/$defs/line"
+    },
+    "details": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "$ref": "#/$defs/line"
+      }
+    },
+    "refresh": {
+      "type": "object",
+      "required": [
+        "url",
+        "minutes",
+        "fields"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https://",
+          "format": "uri"
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 15,
+          "maximum": 10080
+        },
+        "fields": {
+          "type": "object",
+          "minProperties": 1,
+          "maxProperties": 40,
+          "propertyNames": {
+            "pattern": "^[A-Za-z0-9_]{1,48}$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+([.][A-Za-z0-9_-]+){0,11}$"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "cycle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target_field",
+        "items_key"
+      ],
+      "properties": {
+        "target_field": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_]+$"
+        },
+        "items_key": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_]+$"
+        }
+      },
+      "description": "Use data[items_key] (string[]) to cycle the display of {{target_field}}. Keep a fallback in data[target_field]."
+    },
+    "scene": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "oxalis_weather_room"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "layers"
+          ],
+          "properties": {
+            "kind": {
+              "const": "layers"
+            },
+            "season_field": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_]{1,48}$"
+            },
+            "layers": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/layer"
+              },
+              "minItems": 1,
+              "maxItems": 256
+            }
+          },
+          "additionalProperties": false
+        }
+      ],
+      "description": "V0.7 layers.when / repeat.count / {{field}} can read device-local world inputs. Missing values never match. See WORLD.md."
+    },
+    "status": {
+      "$ref": "#/$defs/line"
+    },
+    "display_mode": {
+      "enum": [
+        "mixed",
+        "text",
+        "art",
+        "overlay"
+      ],
+      "description": "Initial scene presentation. Each installed widget can override it."
+    },
+    "i18n": {
+      "type": "object",
+      "propertyNames": {
+        "enum": [
+          "zh",
+          "zh-Hant",
+          "en",
+          "ja",
+          "ko",
+          "fr"
+        ]
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80,
+        "pattern": "^(?!.*\\{\\{)(?!.*[\\u0000-\\u001f\\u007f])(?=.*\\S).+$"
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "template": {
+        "const": "scene_card"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "scene"
+    ],
+    "not": {
+      "anyOf": [
+        {
+          "required": [
+            "value"
+          ]
+        },
+        {
+          "required": [
+            "details"
+          ]
+        },
+        {
+          "required": [
+            "summary"
+          ]
+        },
+        {
+          "required": [
+            "subtitle"
+          ]
+        },
+        {
+          "required": [
+            "badge"
+          ]
+        }
+      ]
+    }
+  },
+  "else": {
+    "if": {
+      "properties": {
+        "template": {
+          "const": "metric_card"
+        }
+      }
+    },
+    "then": {
+      "required": [
+        "value"
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "rows"
+            ]
+          },
+          {
+            "required": [
+              "badge"
+            ]
+          }
+        ]
+      }
+    },
+    "else": {
+      "required": [
+        "rows"
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "value"
+            ]
+          },
+          {
+            "required": [
+              "subtitle"
+            ]
+          },
+          {
+            "required": [
+              "footer"
+            ]
+          },
+          {
+            "required": [
+              "details"
+            ]
+          },
+          {
+            "required": [
+              "summary"
+            ]
+          }
+        ]
+      }
+    },
+    "not": {
+      "anyOf": [
+        {
+          "required": [
+            "scene"
+          ]
+        },
+        {
+          "required": [
+            "status"
+          ]
+        },
+        {
+          "required": [
+            "display_mode"
+          ]
+        }
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "x-space-world": {
+    "_charging": "boolean",
+    "_rain": "boolean",
+    "_weekend": "boolean",
+    "_holiday": "boolean",
+    "_holiday_known": "boolean",
+    "_event_active": "boolean",
+    "_weather_stale": "boolean",
+    "_night": "boolean",
+    "_battery": "integer",
+    "_seed": "integer",
+    "_age_minutes": "integer",
+    "_weather_age_minutes": "integer",
+    "_weather_at": "integer",
+    "_moon": "integer",
+    "_weekday": "integer",
+    "_year": "integer",
+    "_month": "integer",
+    "_day": "integer",
+    "_hour": "integer",
+    "_humidity": "number",
+    "_temperature": "number",
+    "_season": "string"
+  }
+}

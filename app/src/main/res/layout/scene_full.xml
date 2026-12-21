@@ -1,0 +1,17 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/surface" android:layout_width="match_parent" android:layout_height="match_parent">
+ <ImageView android:id="@+id/panel" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY"/>
+ <ImageView android:id="@+id/art" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter"/>
+ <ImageView android:id="@+id/cropped" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:visibility="gone"/>
+ <LinearLayout android:id="@+id/controlRow" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp" android:orientation="horizontal" android:gravity="center_vertical">
+  <TextView android:id="@+id/heading" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:shadowColor="#99000000" android:shadowRadius="3" android:shadowDy="1" android:shadowDx="0" android:maxLines="1" android:ellipsize="end" android:textStyle="bold"/>
+  <TextView android:id="@+id/nextPage" android:layout_width="36dp" android:layout_height="36dp" android:gravity="center" android:shadowColor="#99000000" android:shadowRadius="3" android:shadowDy="1" android:shadowDx="0" android:text="›" android:textSize="20sp"/>
+  <TextView android:id="@+id/styleButton" android:layout_width="36dp" android:layout_height="36dp" android:gravity="center" android:shadowColor="#99000000" android:shadowRadius="3" android:shadowDy="1" android:shadowDx="0" android:text="◐" android:textSize="17sp" android:contentDescription="@string/widget_hint_6"/>
+  <TextView android:id="@+id/reload" android:layout_width="36dp" android:layout_height="36dp" android:gravity="center" android:shadowColor="#99000000" android:shadowRadius="3" android:shadowDy="1" android:shadowDx="0" android:text="↻" android:contentDescription="@string/widget_hint_9"/>
+ </LinearLayout>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:orientation="horizontal" android:gravity="center_vertical" android:layout_margin="8dp">
+  <FrameLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+   <TextView android:id="@+id/sceneInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:shadowColor="#99000000" android:shadowRadius="3" android:shadowDy="1" android:shadowDx="0" android:maxLines="1" android:ellipsize="end" android:textStyle="bold"/>
+  </FrameLayout>
+  <TextView android:id="@+id/stamp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:shadowColor="#99000000" android:shadowRadius="3" android:shadowDy="1" android:shadowDx="0" android:maxLines="1" android:textSize="10sp" android:textColor="#F2F7FF"/>
+ </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,36 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <application android:name=".Archipel" android:usesCleartextTraffic="false" android:label="@string/app_name" android:allowBackup="false"
+        android:roundIcon="@drawable/icon" android:icon="@drawable/icon" android:theme="@android:style/Theme.Material.NoActionBar">
+        <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.exports" android:exported="false" android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/exports"/>
+        </provider>
+        <activity android:name=".WebViewActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
+        </activity>
+        <activity android:name=".WidgetManagerActivity" android:theme="@style/CloudTheme" android:exported="false"/>
+        <activity android:name=".AppearanceActivity" android:theme="@style/CloudTheme" android:exported="false" android:excludeFromRecents="true" android:taskAffinity=""/>
+        <activity android:name=".CloudActivity" android:theme="@style/CloudTheme" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".ImportedActivity" android:exported="false"/>
+        <activity android:name=".PickerActivity" android:theme="@style/CloudTheme" android:exported="true" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/>
+            </intent-filter>
+        </activity>
+        <receiver android:name=".SpaceWidget" android:exported="false" android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="android.intent.action.DATE_CHANGED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/space"/>
+        </receiver>
+    </application>
+</manifest>

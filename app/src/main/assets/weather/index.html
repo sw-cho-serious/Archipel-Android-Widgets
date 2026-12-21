@@ -1,0 +1,88 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>天氣</title><style>/*STYLE*/</style><style>
+body{--ink:#f6fbff;--muted:#bad5e8;--tile:#183951}
+header{margin-bottom:16px}header button{font-size:24px}
+#hero{position:relative;overflow:hidden;border-radius:24px;background:linear-gradient(145deg,#224d6c,#143957);padding:20px}
+#hero svg{position:absolute;right:0;top:14px;width:42%}
+#degree{font-size:55px;font-weight:600;letter-spacing:-2px;line-height:1.15}
+#sky{margin:6px 0 12px}
+#facts{border-top:1px solid #ffffff38;padding-top:12px;color:#fff}
+#summary{color:var(--accent);margin-top:6px}
+#stamp{font-size:12px;margin:10px 0;color:var(--muted);text-align:center}
+#chart{width:100%;margin:12px auto 0;touch-action:pan-y}
+input{width:100%;margin:0;accent-color:#ffd48a}
+#labels{font-size:12px;color:var(--muted)}
+#readout{margin-top:10px;color:#ffe3ab}
+.day{display:grid;grid-template-columns:1fr 1.3fr .8fr 1.3fr;gap:6px;align-items:center;padding:11px 0;border-bottom:1px solid #ffffff22;font-size:14px}
+.day:last-child{border:0;padding-bottom:0}.day span:nth-child(3){color:#91e0ff;text-align:right}.day span:last-child{text-align:right;color:#ffe3ab}
+.card{padding:16px}
+</style></head>
+<body data-room="weather"><main>
+<header><button id="back" aria-label="返回">‹</button><b><span id="city"></span></b><button id="reload" aria-label="重新整理" onclick="send('refresh')">↻</button></header>
+<script>/*COMMON*/</script>
+<div id="hero">
+<svg viewBox="0 0 148 128" aria-hidden="true">
+<g fill="#ffd48a"><circle cx="80" cy="57" r="56" opacity=".10"/><circle cx="80" cy="57" r="46" opacity=".23"/><circle cx="80" cy="57" r="33"/></g>
+<path fill="#f3f8fc" d="M8 66h13q5-12 15-9q13-19 28 1q7-2 11 8h9v4H8Z"/>
+<path fill="#75aeb6" d="M0 102L57 75 71 88 110 66 148 77V110H0Z"/>
+<path fill="#396d89" d="M0 99L48 83 75 95 148 71V107H0Z"/>
+<path fill="#20475c" d="M0 106L75 93 88 97 148 84V112H0Z"/>
+<path stroke="#89d5d4" stroke-width="3" d="M18 110h130m-95 7h58m-39 7h23"/>
+</svg>
+<div class="kicker">DOULIU  ·  TAIWAN</div>
+<div id="degree">—</div><div id="sky"></div>
+<div id="facts"></div><div id="summary"></div>
+</div>
+<div id="stamp"></div>
+<div id="forecast" hidden>
+<section class="card">
+<h2>接下來 24 小時</h2>
+<div id="readout"></div>
+<svg id="chart" viewBox="0 0 320 108" aria-label="逐時氣溫">
+<defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#ffcf75" stop-opacity=".42"/><stop offset="1" stop-color="#ffcf75" stop-opacity=".02"/></linearGradient></defs>
+<path stroke="#52748a" d="M4 20H316M4 54H316M4 88H316" stroke-dasharray="3 5"/>
+<path id="shade" fill="url(#fill)"/><polyline fill="none" stroke="#ffcf75" stroke-width="3" stroke-linejoin="round" id="curve"/>
+<circle id="cursor" r="5" stroke="#fff" stroke-width="2" fill="#e99b45"/>
+</svg>
+<input type="range" min="0" max="23" step="1" value="0" id="slider" aria-label="選擇預報時段"/>
+<div class="row" id="labels"></div>
+</section>
+<section class="card"><div class="row"><h2>十天預報</h2><small>降雨　低溫 / 高溫</small></div><div id="days"></div></section>
+</div>
+<footer>資料來源 Open-Meteo · 當地時間<br>溫度 °C　降雨為機率</footer>
+<script>
+function render(d){
+ $('city').textContent=d.city;
+ $('forecast').hidden=!d.ready;
+ $('stamp').textContent=d.status+(d.ready?'  ·  資料 '+d.now.slice(5).replace('T',' '):'');
+ $('degree').textContent=d.temp+'°';
+ $('sky').textContent=d.ready?d.sky+'  ·  體感 '+d.feels+'°':'等待首次連線';
+ $('summary').textContent=d.summary;
+ $('facts').textContent=d.ready?'今日 '+d.range+'　降雨 '+d.rain+'%':'連網後按右上角 ↻ 重新整理。';
+ if(!d.ready)return;
+ const temps=d.hours.map(h=>h.temp),min=Math.min(...temps),max=Math.max(...temps);
+ const pts=temps.map((t,i)=>[6+308*i/23,88-68*(t-min)/(max-min||1)]);
+ $('curve').setAttribute('points',pts.join(' '));
+ $('shade').setAttribute('d','M6 105L'+pts.join('L')+'L314 105Z');
+ function mark(){
+  const i=Number($('slider').value),h=d.hours[i];
+  $('cursor').setAttribute('cx',pts[i][0]);$('cursor').setAttribute('cy',pts[i][1]);
+  $('readout').textContent=h.time+'　'+h.temp+'°　降雨 '+h.rain+'%';
+ }
+ $('slider').oninput=mark;mark();
+ $('chart').onclick=e=>{const r=$('chart').getBoundingClientRect();$('slider').value=Math.round(23*(e.clientX-r.left)/r.width);mark()};
+ $('labels').textContent='';
+ [0,6,12,18,23].forEach(i=>{let s=document.createElement('span');s.textContent=d.hours[i].time;$('labels').appendChild(s)});
+ $('days').textContent='';
+ d.days.forEach((day,i)=>{
+  const row=document.createElement('div');row.className='day';
+  [i===0?'今天':day.date,day.sky,day.rain+'%',day.low+'–'+day.high+'°'].forEach(t=>{
+   const s=document.createElement('span');s.textContent=t;row.appendChild(s);
+  });
+  $('days').appendChild(row);
+ });
+}
+update('__DATA__');
+</script></main></body></html>

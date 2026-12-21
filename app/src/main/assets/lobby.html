@@ -1,0 +1,438 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none';form-action 'none'">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;color:#20232c;background:#fafaf8;font:15px/1.5 system-ui,sans-serif;--blue:#214dd7;--sub:#656b79}button,input{font:inherit;color:inherit;border:0;background:none;padding:0}button{min-height:44px;cursor:pointer}button:active{opacity:.65}svg{vertical-align:middle;flex:none}#app{max-width:620px;margin:auto;padding:0 21px 112px}header,.bar,.row,.actions,nav,.chipbox{display:flex;align-items:center}header,.bar,nav{justify-content:space-between}header{height:78px}#brand{font:bold 29px Georgia,serif;letter-spacing:-1px}#brand svg{color:var(--blue);margin-right:8px;vertical-align:-3px}.link{font-size:14px;font-weight:600;color:var(--blue)}.link svg{margin-right:4px}h1,h2,p{margin:0}h1{font-size:27px;letter-spacing:1px;margin:9px 0 18px}h2{font-size:19px;letter-spacing:.5px}p,small{color:var(--sub);font-size:13px}small{display:block;margin-top:4px}#hero{position:relative;display:block;width:100%;height:clamp(177px,48vw,236px);text-align:left;border-radius:24px;overflow:hidden;background:linear-gradient(165deg,#c7dff3,#fff1d7 67%,#ffd8ad);isolation:isolate}
+#hero.night{background:linear-gradient(155deg,#121e42,#485e92 61%,#e29c93);color:#fff}
+#hero.dusk{background:linear-gradient(160deg,#b1c6eb,#ffe1c4 63%,#ffbc90)}
+#hero canvas{position:absolute;right:-6%;width:70%;top:50%;transform:translateY(-50%);z-index:-1}#hero .hills{position:absolute;inset:auto 0 0;width:100%;z-index:-2}#hero .copy{position:absolute;top:12%;left:6%;text-shadow:0 1px 9px #ffffff30}#hero strong{display:block;font:normal clamp(34px,10vw,52px)/1.2 Georgia,serif;margin:9px 0 3px;letter-spacing:-1px}#hero .date{font-size:13px;letter-spacing:1px}.sky{font-size:13px;font-weight:600}.night .foot{color:white;text-shadow:0 1px 4px #122044}.foot{position:absolute;bottom:9%;left:6%;font-size:11px;opacity:.87}.bar{margin-top:22px;margin-bottom:4px;min-height:42px}.count{color:var(--sub);font:normal 15px Georgia;margin-left:9px}
+.row{gap:9px;padding:15px 0;border-bottom:1px solid #20253612}.row:last-child{border:none}.primary{display:flex;align-items:center;flex:1;min-width:0;text-align:left;gap:15px}.thumb{flex:none;width:clamp(65px,21vw,94px);height:70px;border-radius:17px;display:grid;place-items:center;background:linear-gradient(145deg,#e1ecf7,#f7eee4);color:#2a549c}.thumb img{width:100%;height:68px;object-fit:contain}.a1{background:linear-gradient(150deg,#dceee8,#f8f0dc);color:#226956}.a2{background:linear-gradient(150deg,#ede6fc,#f8e7de);color:#79518d}.a3{background:linear-gradient(150deg,#344668,#8c8eba);color:white}.copytext{min-width:0;overflow-wrap:anywhere}.copytext b{font-size:16px;font-weight:650}.tool{flex:none;width:44px;color:#47536a}.chosen{color:var(--blue)}.tool.chosen svg{fill:currentColor}
+nav{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #17213b0e;box-shadow:0 -8px 30px #24252b05;padding:9px 3% 11px}nav button{flex:1;font-size:12px;font-weight:550;color:#555e72;position:relative}nav span{display:block;width:56px;border-radius:25px;padding:5px;margin:auto auto 3px}nav .chosen span{background:#e3ebff}nav i{position:absolute;background:#e86143;width:8px;height:8px;border-radius:50%;left:calc(50% + 9px);top:4px}
+.search{display:flex;align-items:center;gap:10px;border-radius:15px;background:#efefed;padding:0 15px;color:var(--sub)}input{width:100%;height:49px;color:#20232c;outline:none;font-size:16px}.search:focus-within{box-shadow:0 0 0 2px #8ca8fc}.chipbox{overflow:auto;gap:8px;padding:16px 0 9px;scrollbar-width:none}.chipbox::-webkit-scrollbar{display:none}.chipbox button{white-space:nowrap;font-size:13px;padding:0 15px;background:#eeeef0;border-radius:24px;min-height:39px}.chipbox .chosen,.cta{background:var(--blue);color:white}.cta{padding:0 20px;border-radius:40px;font-weight:600;font-size:14px}.empty{padding:28px 12px;text-align:center}.empty p{margin:8px auto 16px;max-width:260px}.empty svg{color:var(--blue);margin-bottom:12px}.item{display:flex;gap:12px;width:100%;align-items:center;text-align:left;border-bottom:1px solid #20253612;padding:18px 0}.item div{flex:1;overflow-wrap:anywhere}.item>svg:first-child{color:var(--blue)}.item b{font-size:16px}.note{padding:16px 0;line-height:1.8}.sheet{background:#fff;max-width:560px;width:100%;border-radius:26px 26px 0 0;padding:24px 24px 30px;max-height:90%;overflow:auto}.sheet h2{overflow-wrap:anywhere}#shade{position:fixed;inset:0;z-index:8;background:#121a344d;display:flex;align-items:flex-end;justify-content:center}#shade:empty{display:none}.sheet>.link{width:100%;margin-top:10px}.ok{color:#167359}.brandrow{width:100%;text-align:left}.brandrow small{display:inline;margin-left:8px}
+@media(max-width:355px){#app{padding-inline:15px}.primary{gap:9px}.row{gap:3px}.foot{font-size:10px}.copytext b{font-size:15px}}
+
+#hero{touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#art{position:absolute;right:0;top:4%;width:62%;height:92%;object-fit:contain;pointer-events:none;z-index:-1}
+#hero.minimal{background:none;height:auto;padding:4px 0 16px;border-radius:0;border-bottom:1px solid #dedfe3}
+.minimal canvas,.minimal svg,.minimal .foot{display:none}
+#hero.minimal .copy{position:static;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#hero.minimal strong{font-size:24px;margin:0 0 0 auto}
+#choices{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.pick{border-radius:24px;background:#eff1f5;font-size:14px;padding:0 16px}
+.pick.active{background:var(--blue);color:white}
+.slot{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.slot select{width:77%;font:inherit;color:inherit;min-height:46px;border:none;border-radius:12px;padding:0 10px;background:#f3f4f7}
+#applyHero{width:100%;margin-top:22px}
+.sheet{overscroll-behavior:contain}
+body.atlas{overflow:hidden}body.atlas #app{padding:0}body.atlas header{display:none}
+.more8{width:36px;color:#576383;letter-spacing:1px;font-weight:bold}
+#world{position:fixed;inset:0 0 77px;overflow:hidden;isolation:isolate;background:linear-gradient(158deg,#0c1935,#21375f 54%,#819ac6);--glass:#102346d9;--glow:#ffdb8d;--ink:#f6f9ff;--route:#f6d389;--mist:#b6d1f92e;color:var(--ink);user-select:none}
+#world.light{background:linear-gradient(165deg,#a9d9f4,#e2f2f5 54%,#ffe0b0);--ink:#15314a;--glass:#fffcf1ec;--glow:#a35225;--route:#32688b;--mist:#ffffff88}
+#world button{color:inherit}#world .skyline,#compass{position:absolute;left:5%;right:5%;display:flex;justify-content:space-between;align-items:center;z-index:3}
+.skyline{top:12px}.skyline b{font:bold 22px Georgia,serif}.skyline b:before{content:'✦ ';color:var(--glow)}#world small{color:inherit;font-size:11px;opacity:.86}
+#world .glass,.island8 span,#focus8,#world .scale8{border:1px solid #ffffff40;background:var(--glass);box-shadow:0 4px 18px #0a142512;border-radius:26px}
+#world .glass{padding:0 13px;font-size:13px;font-weight:600}
+#stars8{position:absolute;inset:0;pointer-events:none}#stars8 i{position:absolute;background:white;border-radius:50%}.light #stars8 i{display:none}
+#orb{position:absolute;right:9%;top:15%;height:44px;width:44px;border-radius:50%;box-shadow:inset -11px -6px #fff0bb;filter:drop-shadow(0 0 12px #ffe2ad99);transform:rotate(20deg)}
+.light #orb{background:#fff5b2;box-shadow:0 0 0 9px #fffcda48,0 0 0 18px #fff9ca32}
+.vapor{position:absolute;fill:var(--mist);width:56%;pointer-events:none}
+#sea{position:absolute;inset:71px 0 67px;touch-action:none}
+#chart{position:absolute;inset:0;transform-origin:center}
+#routes8{width:100%;height:100%;position:absolute;fill:none;stroke:var(--route);stroke-width:1.3;stroke-linecap:round;stroke-dasharray:3 6;opacity:.72;pointer-events:none}
+.island8{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;touch-action:none;transition:left .4s,top .4s,width .4s,opacity .3s;min-height:0}
+.island8 img{width:100%;pointer-events:none;filter:drop-shadow(0 9px 8px #10183940)}
+.island8 span{font-size:12px;padding:4px 10px;margin-top:4px;font-weight:600;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.island8 span:before{content:'• ';color:var(--glow)}
+.island8.new img{visibility:hidden}.island8.new:after{position:absolute;content:'☁';font-size:72px;color:#fff;top:33%;transform:translateY(-50%);text-shadow:0 6px 22px #7a98c3}
+.island8.new span{color:var(--glow)}
+#compass{bottom:10px;gap:8px}#compass button{flex-shrink:0}#compass .progress8{display:flex;align-items:center;font-size:12px;gap:7px}#compass .progress8 button{font-size:23px;width:34px}
+#world .scale8{position:absolute;right:4%;bottom:12%;display:grid;overflow:hidden;z-index:2}#world .scale8 button{width:42px;font-size:20px;border-bottom:1px solid #8798b133}
+#focus8{display:none;position:absolute;bottom:0;left:5%;right:5%;border-radius:20px;padding:14px 16px;backdrop-filter:blur(14px);overflow:auto;max-height:31%;line-height:1.5;overflow-wrap:anywhere}
+#focus8 b{font-size:17px;color:var(--glow)}#focus8 .open8{background:var(--ink);color:var(--glass);padding:0 14px;font-weight:bold;border-radius:24px;min-height:40px;flex:none}
+.focusing #focus8{display:block}.focusing #routes8{opacity:.1}#world.focusing .scale8{display:none}
+.focusing .island8{left:var(--place)!important;top:10%!important;width:min(29%,16vh)!important;opacity:.85}
+.focusing .island8 span{font-size:10px;padding:3px 6px}
+.focusing .island8.new:after{font-size:40px}
+.focusing .island8.fore{left:50%!important;top:45%!important;width:min(88%,44vh)!important;opacity:1;z-index:1}
+.fore span{display:none}.focusing .fore img{filter:drop-shadow(0 16px 14px #0c1c454d)}
+#world .lost{position:absolute;left:10%;right:10%;top:32%;text-align:center}#world .lost button{margin-top:18px}
+.actions8{display:flex;align-items:center;gap:10px;margin-top:4px}.actions8 div{flex:1}
+.sheet .danger8{color:#af2836}.region8{display:flex;align-items:center;border-bottom:1px solid #18263e14;padding:8px 0;gap:9px}.region8 button:first-child{flex:1;text-align:left;overflow-wrap:anywhere}.region8 b{color:var(--blue)}.region8 .link{min-width:48px}
+@media(max-height:670px){.skyline{top:4px}#sea{inset:56px 0 50px}#compass{bottom:4px}.focusing .island8.fore{width:min(68%,36vh)!important}#focus8{font-size:12px;padding:8px 12px}#focus8 b{font-size:14px}.island8 span{font-size:11px}}
+@media(max-height:480px){#world{overflow:auto}#world .expanse{position:relative;height:560px}}
+@media(prefers-reduced-motion:reduce){.island8{transition:none}}
+
+html:not(:lang(zh)) nav button{font-size:11px;overflow-wrap:anywhere}
+.sky{overflow-wrap:anywhere;max-width:100%}.copy{max-width:60%}
+html.dark{color-scheme:dark}
+.dark body{--blue:#a5beff;--sub:#b1bad0;color:#edf1fc;background:#111621}
+.dark nav,.dark .sheet{background:#171f2e}
+.dark nav button,.dark .tool,.dark .count{color:#bac5da}
+.dark nav .chosen,.dark .tool.chosen{color:#b2caff}
+.dark nav .chosen span{background:#263961}
+.dark .search,.dark .chipbox button,.dark select,.dark .slot select{background:#242f43;color:#e3eaff}
+.dark input{color:#edf1fc}
+.dark .chipbox .chosen,.dark .cta{background:#a5beff;color:#111621}
+.dark .item,.dark .row,.dark .region8{border-color:#323e53}
+.dark .sheet .danger8{color:#ff999e}
+.dark .ok{color:#94dfb4}
+.dark #hero:not(.night){color:#192845}
+</style>
+<div id="app"><header><button id="brand" onclick="go(0)"></button><button class="link" id="add" onclick="send('import')"></button></header><main id="page">正在整理作品…</main></div><nav id="nav"></nav><div id="shade" onclick="if(event.target===this)closeSheet()"></div>
+<script>
+const paths={
+globe:'M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12 M2 12H22 M12 2Q3 12 12 22Q21 12 12 2',
+trash:'M3 6H21M9 6V3H15V6M5 6L7 21H17L19 6M10 10V17M14 10V17',
+spark:'M10 3Q10 12 1 12Q10 12 10 21Q10 12 19 12Q10 12 10 3 M19 1V7M16 4H22M20 16V20M18 18H22',
+plus:'M5 12H19M12 5V19',home:'M3 10L12 3L21 10V21H15V14H9V21H3Z',grid:'M3 3H10V10H3ZM14 3H21V10H14ZM3 14H10V21H3ZM14 14H21V21H14Z',
+mail:'M2 14L6 4H18L22 14V20H2ZM2 14H8L10 17H14L16 14H22',
+gear:'M10 2H14L15 5L18 6L21 6L23 10L20 12L21 16L18 20L15 19L13 22H10L9 19L5 19L2 16L4 12L2 9L5 5L8 6Z M16 12A4 4 0 1 0 8 12A4 4 0 1 0 16 12',
+tune:'M3 7H6M10 7H21M3 17H14M18 17H21 M10 7A2 2 0 1 1 6 7A2 2 0 1 1 10 7 M18 17A2 2 0 1 1 14 17A2 2 0 1 1 18 17',
+star:'M12 2L15 8.6L22 9.6L17 14.6L18 22L12 18.4L6 22L7 14.6L2 9.6L9 8.6Z',
+search:'M17 10A7 7 0 1 1 3 10A7 7 0 1 1 17 10M15 15L21 21',
+next:'M9 5L16 12L9 19',sun:'M17 12A5 5 0 1 1 7 12A5 5 0 1 1 17 12M12 1V4M12 20V23M1 12H4M20 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4',
+check:'M3 12L9 18L21 5',cloud:'M6 19A5 5 0 0 1 5 9A7 7 0 0 1 19 10A4.5 4.5 0 0 1 18 19Z',
+book:'M4 4H17Q20 4 20 7V21H6Q4 21 4 19ZM4 18H20M9 9H15M9 12H13'};
+const $=id=>document.getElementById(id),icon=(id,n=22)=>'<svg aria-hidden="true" width="'+n+'" height="'+n+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="'+paths[id]+'"/></svg>';
+const send=(op,k='',i=0)=>{if(window.Native)Native.send(op,k,i)};
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
+let data,tab=0,filter=0,query='';
+const tabs=['首頁','作品庫','收件匣','設定','世界'],filters=['全部','已收藏','場景卡','數值卡','清單卡'];
+$('brand').innerHTML='<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 1280 1280" fill-rule="evenodd"><path fill="#101929" d="M300,50H980Q1230,50 1230,300V980Q1230,1230 980,1230H300Q50,1230 50,980V300Q50,50 300,50Z"/><path fill="#172538" d="M193,640a447,447 0 1,0 894,0a447,447 0 1,0 -894,0Z"/><path fill="#3177F1" d="M174,640a466,466 0 1,0 932,0a466,466 0 1,0 -932,0ZM212,640a428,428 0 1,1 856,0a428,428 0 1,1 -856,0Z"/><path fill="#BCDFFF" d="M284,494Q335,369 462,298A19,19 0 0,1 481,331Q367,394 320,508A19,19 0 0,1 284,494ZM514,289a20,20 0 1,0 40,0a20,20 0 1,0 -40,0ZM262,566a20,20 0 1,0 40,0a20,20 0 1,0 -40,0Z"/><path fill="#FFCB12" d="M569,391a71,71 0 1,0 142,0a71,71 0 1,0 -142,0Z"/><path fill="#80E7BC" d="M464,675V630H403L441,569H410L448,508H421L479,416L537,508H510L548,569H517L555,630H494V675Z"/><path fill="#62C8A4" d="M479,416L537,508H510L548,569H517L555,630H494V675H479Z"/><path fill="#EEAD35" d="M582,675V575L592,499H618L628,575H639V538L688,575V538L737,575V675Z"/><path fill="#C98220" d="M660,554L688,575V538L737,575V675H660Z"/><path fill="#FFEA24" d="M603,603h25v25h-25ZM647,603h25v25h-25ZM691,603h25v25h-25Z"/><path fill="#7FC5FA" d="M759,675L774,512L755,490V455H774L811,372L848,455H867V490L848,512L863,675Z"/><path fill="#59A5E6" d="M811,372L848,455H867V490L848,512L863,675H811Z"/><path fill="#428BCE" d="M811,372L848,455H811Z"/><path fill="#96D5FF" d="M755,490V455H774V473H798V455H824V473H848V455H867V490Z"/><path fill="#102040" d="M799,569V547a12,12 0 0,1 24,0V569ZM795,675V637a16,16 0 0,1 32,0V675Z"/><path fill="#29415C" d="M356,670H924L813,844L718,891H562L467,844Z"/><path fill="#455E7B" d="M356,670H924L802,699L640,775L478,699ZM478,699L467,844L562,891ZM802,699L813,844L718,891Z"/><path fill="#20EDDC" d="M640,775L718,891L640,1007L562,891Z"/><path fill="#83FFF4" d="M640,775L675,891H605Z"/><path fill="#0AB8B3" d="M562,891H718L640,1007Z"/><path fill="#24DFCF" d="M605,891H675L640,1007Z"/></svg>Archipel';$('add').innerHTML=icon('plus',18)+'匯入';
+function failed(){$('page').innerHTML='<button class="link" onclick="send(\'retry\')">無法載入，點此重試</button>'}
+function receive(s){update(JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(s),x=>x.charCodeAt(0)))))}
+function update(d){
+ if($('shade').firstChild||document.activeElement===$('search')){
+   deferred=d;return
+ }
+ data=d;catalog();render()
+}
+let deferred;
+function flush(){
+ if(deferred){const d=deferred;deferred=null;update(d)}
+}
+document.addEventListener('focusout',()=>setTimeout(flush,300))
+function go(i){closeSheet();tab=i;send('tab','',i);render();window.scrollTo(0,0)}
+function libraryReset(){filter=0;query='';go(1)}
+function render(){
+ document.body.classList.toggle('atlas',tab===4);
+ $('nav').innerHTML=[0,1,4,2,3].map(i=>`<button class="${tab===i?'chosen':''}" aria-pressed="${tab===i}" onclick="go(${i})"><span>${icon(['home','grid','mail','gear','globe'][i])}</span>${tabs[i]}${i===2&&data&&data.pending?'<i></i>':''}</button>`).join('');
+ if(!data)return;
+ $('page').innerHTML=[home,library,inbox,settings,world][tab]();
+ if(tab===4)attach8();if(tab===0)drawHero();if(tab===1)results()
+}
+function item(ic,title,sub,action){return `<button class="item" onclick="${action}">${icon(ic)}<div><b>${esc(title)}</b><small>${esc(sub)}</small></div>${icon('next',17)}</button>`}
+const atlas={order:[],seen:[],hidden:[],pos:{},started:false};
+try{if(window.Native&&Native.atlas)Object.assign(atlas,JSON.parse(Native.atlas()))}catch(e){}
+let sector=0,selected='',sun=0,zoom8=1,dx8=0,dy8=0,serial8=0,active8=[],drag8=false;
+function remember(){send('layout',JSON.stringify(atlas))}
+function catalog(){
+ const added=scenes().filter(c=>!atlas.order.includes(c.id));
+ if(!added.length){if(!atlas.started){atlas.started=true;remember()}return}
+ const priority=['codex_vesper_port','desktop_forest','mini_factory','baishuihu_harbor_v07'];
+ const rank=c=>priority.includes(c.id)?priority.indexOf(c.id):9;
+ added.sort((a,b)=>rank(a)-rank(b));
+ for(const c of added){
+  let slot=atlas.order.indexOf(null);
+  if(slot<0)slot=atlas.order.length;
+  atlas.order[slot]=c.id;
+  if(!atlas.started)atlas.seen.push(c.id)
+ }
+ atlas.started=true;remember()
+}
+function forgetIsland(k){
+ deferred=null;
+ const slot=atlas.order.indexOf(k);if(slot>=0)atlas.order[slot]=null;
+ for(const f of ['seen','hidden'])atlas[f]=atlas[f].filter(i=>i!==k);
+ delete atlas.pos[k];remember();
+ for(const f of ['fixed','day','night','rain','last','daily'])if(prefs[f]===k)delete prefs[f];
+ saveHero();if(selected===k)selected='';
+ if(data){data.cards=data.cards.filter(c=>c.id!==k);data.tiles=data.tiles.filter(t=>t.id!==k);render()}
+}
+function manageWork(i){
+ const c=data.cards[i];if(!c)return;
+ const hide=atlas.hidden.includes(c.id);
+ sheet('<h2>'+esc(c.name)+'</h2><small>'+esc(c.id)+'</small>'+
+ item('mail','分享作品','JSON',"closeSheet();send('share',data.cards["+i+"].id)")+
+ (c.pic?item('grid',hide?'顯示在世界地圖':'從世界地圖隱藏','保留本機作品與桌面小工具','hide8('+i+')'):'')+
+ '<button class="item danger8" onclick="requestDelete('+i+')">'+icon('trash')+'<div><b>從手機刪除</b><small>保留雲端原檔，下一步確認</small></div></button>')
+}
+function requestDelete(i){const key=data.cards[i].id;closeSheet();send('delete',key)}
+function hide8(i){
+ const k=data.cards[i].id;
+ if(atlas.hidden.includes(k))atlas.hidden=atlas.hidden.filter(x=>x!==k);else atlas.hidden.push(k);
+ if(selected===k)selected='';
+ remember();closeSheet();render()
+}
+function present8(){return atlas.order.map(k=>scenes().find(c=>c.id===k&&!atlas.hidden.includes(k)))}
+function pages8(){
+ const a=new Set();present8().forEach((c,i)=>{if(c)a.add(Math.floor(i/4))});return Array.from(a)
+}
+function jump8(slot){
+ const key=atlas.order[slot];
+ closeSheet();sector=Math.floor(slot/4);selected='';clearPan();go(4);
+ if(key&&active8.some(c=>c.id===key))choose8(key)
+}
+function helpWorld(){
+ sheet('<h2>探索世界</h2><p class="note">點一座島放大，再點「進入作品」。點島嶼或全景返回。<br>長按半秒可移動島嶼，拖曳空白處可平移，雙指縮放。<br>每四座島一個航區。作品裝好後自動加入，點雲朵揭曉新島。<br>白天與夜晚是地圖試看，數值仍使用作品快取。<br>隱藏只改地圖，刪除請到作品庫點 •••。</p>')
+}
+function arrange8(){for(const c of active8)delete atlas.pos[c.id];remember();closeSheet();clearPan();render()}
+function index8(){
+ let out='<h2>群島航線</h2><small>點島名直達，隱藏只影響世界地圖。</small>';
+ let prior=-1;
+ atlas.order.forEach((k,i)=>{
+  const j=data.cards.findIndex(c=>c.id===k&&c.pic);if(j<0)return;
+  const c=data.cards[j],hidden=atlas.hidden.includes(k),group=Math.floor(i/12);
+  if(group!==prior){out+='<div class="bar"><b>海域 '+(group+1)+'</b></div>';prior=group}
+  out+='<div class="region8"><button '+(hidden?'disabled':'onclick="jump8('+i+')"')+'>'+esc(c.name)+(atlas.seen.includes(k)?'':' <b>新</b>')+'<small>航區 '+(1+Math.floor(i/4))+(hidden?' · 已隱藏':'')+'</small></button><button class="link" onclick="hide8('+j+')">'+(hidden?'顯示':'隱藏')+'</button></div>'
+ });
+ sheet(out+item('book','操作方式','長按移動 · 雙指縮放 · 點島名進入前景','helpWorld()')+item('tune','重設位置','將本航區的島嶼排回預設位置','arrange8()')+item('grid','前往作品庫','收藏、管理或匯入作品','go(1)'))
+}
+function world(){
+ const pg=pages8(),all=present8(),count=all.filter(Boolean).length;
+ if(!pg.includes(sector))sector=pg[0]||0;
+ active8=all.slice(sector*4,sector*4+4).filter(Boolean);
+ if(!active8.some(c=>c.id===selected))selected='';
+ let hour=new Date().getHours(),light=sun?sun===1:hour>=6&&hour<18;
+ let dots='';
+ for(let i=1;i<=74;i++)dots+='<i style="top:'+i*71.07%97+'%;left:'+i*i*19.31%99+'%;width:'+(1+i%3)+'px;height:'+(1+i%3)+'px;opacity:'+(1+i%7)/10+'"></i>';
+ for(const [x,y] of [[-24,19],[78,29],[-24,57],[72,76],[-18,87]])dots+='<svg viewBox="0 0 220 50" class="vapor" style="left:'+x+'%;top:'+y+'%"><path d="M0 42Q20 27 59 30C78 -7 132 -6 153 27Q181 18 195 35L220 40Q165 55 0 42"/></svg>';
+ const coords=[[50,14,47],[25,39,43],[73,56,49],[40,83,52]];
+ let path='',prior,markup='';
+ active8.forEach(c=>{
+  const i=atlas.order.indexOf(c.id),fresh=!atlas.seen.includes(c.id);
+  let [x,y,w]=coords[i%4];
+  if(atlas.pos[c.id])[x,y]=atlas.pos[c.id];
+  if(prior)path+='M'+prior[0]+' '+prior[1]+' Q'+((prior[0]+x)/2+(x>prior[0]?17:-17))+' '+((prior[1]+y)/2)+' '+x+' '+y;
+  prior=[x,y];
+  markup+='<button id="isle'+i+'" class="island8 '+(fresh?'new':'')+'" style="left:'+x+'%;top:'+y+'%;width:min('+w+'%,'+w*.405+'vh)" onclick="if(!drag8||!event.detail)choose8(atlas.order['+i+'])"><img draggable="false" alt="" src="data:image/png;base64,'+c.pic+'"><span>'+esc(fresh?'發現新島':c.name)+'</span></button>'
+ });
+ const n=all.filter(c=>c&&!atlas.seen.includes(c.id)).length;
+ const nav=pg.length>1?'<div class="progress8"><button aria-label="上一區" onclick="turn8(-1)">‹</button>'+(pg.indexOf(sector)+1)+' / '+pg.length+'<button aria-label="下一區" onclick="turn8(1)">›</button></div>':'';
+ return '<div id="world" class="'+(light?'light':'')+'"><div class="expanse"><div id="stars8">'+dots+'</div><div id="orb"></div><div class="skyline"><div><b>Archipel World</b><small>'+esc(data.city)+' '+esc(data.temp)+'° · '+count+' 座島 · '+(sun?'試看':'海域 '+(Math.floor(sector/3)+1))+'</small></div><button class="glass" onclick="sun=(sun+1)%3;render()">'+['◐ 自動','☀ 白天','☾ 夜晚'][sun]+'</button></div>'+
+ '<div id="sea"><div id="chart"><svg id="routes8" viewBox="0 0 100 100" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="'+path+'"/></svg>'+markup+'</div><div id="focus8" hidden></div></div>'+
+ (count?'<div class="scale8"><button aria-label="放大" onclick="scale8(.25)">＋</button><button aria-label="縮小" onclick="scale8(-.25)">−</button></div>':'<div class="lost"><h2>'+ (scenes().length?'島嶼目前都隱藏了':'迎接第一座島')+'</h2><button class="glass" onclick="'+(scenes().length?'index8()':"send(\'import\')")+'">'+(scenes().length?'顯示島嶼':'匯入場景作品')+'</button></div>')+
+ '<div id="compass"><button class="glass" onclick="index8()">群島'+(n?' · '+n+' 新':'')+'</button>'+nav+'<button class="glass" onclick="overview8()">◎ 全景</button></div></div></div>'
+}
+function worldBack(){if(selected)overview8();else go(0)}
+function clearPan(){zoom8=1;dx8=dy8=0}
+function turn8(dir){let p=pages8();sector=p[(p.indexOf(sector)+dir+p.length)%p.length];selected='';clearPan();render()}
+function overview8(){selected='';clearPan();place8();focus8()}
+function choose8(k){
+ if(selected===k){overview8();return}
+ const arrived=!atlas.seen.includes(k);
+ if(arrived){
+  atlas.seen.push(k);remember();
+  const b=$('isle'+atlas.order.indexOf(k));b.classList.remove('new');b.querySelector('span').textContent=active8.find(c=>c.id===k).name
+ }
+ selected=k;focus8(arrived)
+}
+function focus8(arrived=false){
+ const card=active8.find(c=>c.id===selected),box=$('focus8');
+ $('world').classList.toggle('focusing',!!card);box.hidden=!card;box.innerHTML='';place8();
+ let i=0;
+ active8.forEach(c=>{
+  const b=$('isle'+atlas.order.indexOf(c.id));b.classList.toggle('fore',c===card);b.setAttribute('aria-pressed',String(c===card));
+  if(c!==card)b.style.setProperty('--place',((++i-.5)*100/Math.max(1,active8.length-1))+'%')
+ });
+ if(!card)return;
+ const info=[card.status,card.detail].filter(Boolean).join(' · ');
+ box.innerHTML='<b>'+(arrived?'✦ 新島抵達 · ':'')+esc(card.name)+'</b><div class="actions8"><div>'+esc(info||card.kind)+'<small>'+esc(card.stamp||card.source||'本機')+'</small></div><button class="open8" onclick="send(\'open\',selected)">進入作品</button></div>'
+}
+function islandPic(t,pic){const b=document.querySelector('[data-art="'+t+'"]');if(b)b.src='data:image/png;base64,'+pic}
+function place8(){
+ const cap=(v,d)=>Math.min(d,Math.max(-d,v));dx8=cap(dx8,$('sea').clientWidth*zoom8*.45);dy8=cap(dy8,$('sea').clientHeight*zoom8*.43);
+ $('chart').style.transform=selected?'none':'translate('+dx8+'px,'+dy8+'px) scale('+zoom8+')'
+}
+function scale8(delta){zoom8=Math.min(2.6,Math.max(.65,zoom8+delta));place8()}
+function attach8(){
+ const sea=$('sea'),touch=new Map();
+ let start,dist,hold,held;
+ drag8=false;
+ focus8();
+ active8.forEach(c=>{
+  const t=(++serial8)*10+sun;
+  $('isle'+atlas.order.indexOf(c.id)).firstChild.dataset.art=t;send('island',c.id,t)
+ });
+ const gap=()=>{const [a,b]=[...touch.values()];return Math.hypot(a.x-b.x,a.y-b.y)};
+ sea.oncontextmenu=e=>e.preventDefault();
+ sea.onpointerdown=e=>{
+  if(e.target.closest('#focus8'))return;
+  const b=e.target.closest('.island8');
+  drag8=false;
+  if(selected)return;
+  (b||sea).setPointerCapture(e.pointerId);
+  touch.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(touch.size>1){clearTimeout(hold);if(held){held.style.opacity='';held.style.transition='';remember()}held=null;dist=gap();drag8=true;return}
+  start=[e.clientX,e.clientY,dx8,dy8];
+  if(b)hold=setTimeout(()=>{if(!b.isConnected)return;held=b;drag8=true;b.style.transition='none';b.style.opacity='.65'},520)
+ };
+ sea.onpointermove=e=>{
+  if(!touch.has(e.pointerId))return;
+  touch.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(touch.size>1){let d=gap();if(dist>0)scale8(zoom8*(d/dist-1));dist=d;return}
+  if(!start)return;
+  const x=e.clientX-start[0],y=e.clientY-start[1];
+  if(held){
+   const r=$('chart').getBoundingClientRect(),clamp=(x,a)=>Math.max(a,Math.min(100-a,x));
+   const p=[clamp((e.clientX-r.left)*100/r.width,21),clamp((e.clientY-r.top)*100/r.height,14)];
+   held.style.left=p[0]+'%';held.style.top=p[1]+'%';atlas.pos[atlas.order[+held.id.slice(4)]]=p;return
+  }
+  if(Math.hypot(x,y)>7){clearTimeout(hold);drag8=true;dx8=start[2]+x;dy8=start[3]+y;place8()}
+ };
+ sea.onpointerup=sea.onpointercancel=e=>{
+  if(!touch.has(e.pointerId))return;
+  clearTimeout(hold);touch.delete(e.pointerId);start=null;
+  if(held){held=null;remember();render();drag8=true}
+ };
+ sea.onclick=e=>{if(!drag8&&!e.target.closest('button,#focus8'))overview8()}
+}
+
+function tileCard(t){
+ return data.cards.find(c=>c.id===t.id)||{id:t.id,name:'作品暫時無法讀取',broken:true}
+}
+function row(c,t){
+ const k=c.id,idx=data.cards.indexOf(c),wid=t?t.wid:0;
+ const sub=t?t.mode+' · 透明 '+t.alpha+'%':c.kind+(c.source?' · '+c.source:'');
+ const pic=c.pic?'<img alt="" src="data:image/png;base64,'+c.pic+'">':icon(k==='weather'?'sun':k==='tasks'?'check':k==='toolbox'?'grid':c.kind==='清單卡'?'book':'spark',30);
+ return `<div class="row"><button class="primary" onclick="${c.broken?"send('import')":"openCard("+idx+")"}"><span class="thumb a${c.pic?3:idx%3}">${pic}</span><span class="copytext"><b>${esc(c.name)}</b><small>${esc(sub)}</small></span></button>${t?`<button class="tool" aria-label="管理小工具 ${wid}" onclick="manage(${wid})">${icon('tune')}</button>`:c.broken?'':`<button class="tool ${c.fav?'chosen':''}" aria-label="收藏 ${esc(c.name)}" aria-pressed="${!!c.fav}" onclick="star(${idx})">${icon('star')}</button>`}${tab===1&&!['weather','tasks','toolbox'].includes(k)?`<button class="more8" aria-label="管理 ${esc(c.name)}" onclick="manageWork(${idx})">•••</button>`:''}</div>`
+}
+function openCard(i){send('open',data.cards[i].id)}
+function star(i){let c=data.cards[i];c.fav=!c.fav;if(deferred){let other=deferred.cards.find(x=>x.id===c.id);if(other)other.fav=c.fav}send('star',c.id,c.fav?1:0);results()}
+const modes=['指定作品','每日隨機','收藏輪播','情境切換','極簡模式'];
+const notes=['固定展示一件場景','每天從收藏場景抽一件','每次開啟大廳換一件收藏場景','雨天優先，白天 06–18 時，其餘為夜晚','只保留日期和天氣'];
+let prefs={mode:0},restored=false,visited=false,ticket=0,draft,hold;
+try{if(window.Native&&Native.preferences)Object.assign(prefs,JSON.parse(Native.preferences()))}catch(e){}
+function saveHero(){send('hero',JSON.stringify(prefs))}
+function scenes(){return data.cards.filter(c=>c.pic&&!c.broken)}
+function newVisit(){visited=false;restored=false}
+function pick(d){
+ const all=scenes(),fav=all.filter(c=>c.fav),find=k=>all.find(c=>c.id===k);
+ if(prefs.mode===4)return null;
+ if(prefs.mode===0)return find(prefs.fixed);
+ if(prefs.mode===3){
+   const rain=data.rainy,night=d.getHours()<6||d.getHours()>=18;
+   const prop=rain?'rain':night?'night':'day';
+   if(prefs[prop]!==undefined)return find(prefs[prop]);
+   return all.find(c=> (rain?/酢漿|酢醬|oxalis/i:night?/天空城|vesper/i:/森林|forest/i).test(c.name+' '+c.id))
+ }
+ if(!fav.length)return;
+ if(prefs.mode===1){
+   const day=[d.getFullYear(),d.getMonth()+1,d.getDate()].join('-');
+   let prior=fav.find(c=>c.id===prefs.daily);
+   if(day===prefs.date&&prior)return prior;
+   const pool=fav.filter(c=>c!==prior),list=pool.length?pool:fav;
+   const c=list[Math.floor(Math.random()*list.length)];
+   prefs.date=day;prefs.daily=c.id;saveHero();return c
+ }
+ let i=fav.findIndex(c=>c.id===prefs.last);
+ if(i<0||(!visited&&!restored)){
+   i=(i+1)%fav.length;prefs.last=fav[i].id;saveHero()
+ }
+ visited=true;return fav[i]
+}
+function upgrade(id,pic){if(ticket===id&&$('art'))$('art').src='data:image/png;base64,'+pic}
+function drawHero(){
+ const hero=$('hero'),c=pick(new Date());ticket++;
+ if(prefs.mode===4){hero.className='minimal'}
+ else if(c){
+   const img=document.createElement('img');img.alt=c.name;img.id='art';img.draggable=false;
+   $('scene').replaceWith(img);upgrade(ticket,c.pic);send('artwork',c.id,ticket)
+ }else paint();
+ let x,y,held=false;
+ function cancel(){clearTimeout(hold)}
+ hero.onpointerdown=e=>{
+   cancel();held=false;x=e.clientX;y=e.clientY;
+   hold=setTimeout(()=>{if(hero.isConnected){held=true;customize()}},520)
+ };
+ hero.onpointermove=e=>{if(Math.hypot(e.clientX-x,e.clientY-y)>10)cancel()};
+ hero.onpointercancel=hero.onpointerup=hero.onpointerleave=cancel;
+ hero.oncontextmenu=e=>{e.preventDefault();cancel();if(!held){held=true;customize()}};
+ hero.onclick=e=>{if(!held&&!$('shade').firstChild)send('open','weather');held=false}
+}
+function customize(){
+ draft=Object.assign({},prefs);
+ sheet('<h2>首頁主視覺</h2><small>選擇大廳的風景，不會改動桌面小工具。</small><div id="choices"></div><div id="slots"></div><button class="cta" id="applyHero" onclick="applyHero()">套用</button>');
+ showChoice(draft.mode)
+}
+function showChoice(mode){
+ draft.mode=mode;
+ $('choices').innerHTML=modes.map((m,i)=>`<button class="pick ${mode===i?'active':''}" aria-pressed="${mode===i}" onclick="showChoice(${i})">${m}</button>`).join('');
+ const all=scenes(),def={rain:/酢漿|酢醬|oxalis/i,day:/森林|forest/i,night:/天空城|vesper/i};
+ function select(k,label){
+   const auto=k!=='fixed'&&all.find(c=>def[k].test(c.name+' '+c.id));
+   const chosen=draft[k]===undefined&&auto?auto.id:draft[k];
+   return `<label class="slot">${label}<select id="${k}" onchange="draft['${k}']=this.value"><option value="">內建天空城</option>${all.map(c=>`<option value="${esc(c.id)}" ${chosen===c.id?'selected':''}>${esc(c.name)}</option>`).join('')}</select></label>`
+ }
+ const count=all.filter(c=>c.fav).length;
+ $('slots').innerHTML='<p>'+notes[mode]+'</p>'+(mode===0?select('fixed','作品'):mode===3?select('rain','雨天')+select('day','白天')+select('night','夜晚'):mode===4?'':count?'<small>已收藏 '+count+' 件場景</small>':'<small>尚未收藏場景，先顯示內建天空城。到作品庫點星號即可加入。</small>');
+}
+function applyHero(){
+ const old=prefs.mode;
+ $('slots').querySelectorAll('select').forEach(s=>draft[s.id]=s.value);
+ prefs=draft;if(old!==2&&prefs.mode===2)newVisit();
+ saveHero();closeSheet();go(0)
+}
+let hour=new Date().getHours();
+setInterval(()=>{
+ const h=new Date().getHours();
+ if(h!==hour&&(tab===0||tab===4)&&data&&!document.hidden&&!$('shade').firstChild){
+   hour=h;send('retry')
+ }
+},60000);
+
+function home(){
+ const d=new Date(),h=d.getHours(),date=d.toLocaleDateString(document.documentElement.lang,{month:'short',day:'numeric',weekday:'short'});
+ return `<button id="hero" class="${h<6||h>=18?'night':h>=16?'dusk':''}" aria-label="點一下查看天氣，長按更換首頁主視覺">
+ <svg class="hills" viewBox="0 0 360 118"><path fill="#849fc1" opacity=".32" d="M0 82L56 50L109 73L167 40L240 85L302 45L360 71V118H0Z"/><path fill="#617fac" opacity=".23" d="M0 87Q75 104 125 77T232 84L360 57V118H0Z"/><path fill="#fff" opacity=".39" d="M0 99Q132 63 195 97T360 90V118H0Z"/></svg>
+ <canvas width="1080" height="750" id="scene"></canvas>
+ <div class="copy"><div class="date">${date}</div><strong>${esc(data.temp)}°</strong><div class="sky">${esc(data.city)} · ${esc(data.sky)}</div></div><div class="foot">${esc(data.status)}</div></button>
+ <div class="bar"><h2>我的桌面<span class="count">${data.tiles.length}</span></h2><button class="link" onclick="help()">加入小工具</button></div>`+
+ (data.tiles.length?data.tiles.map(t=>row(tileCard(t),t)).join(''):empty('把第一座島放上桌面','長按桌面空白處，從小工具選單選取 Archipel。','瀏覽作品','libraryReset()'))+
+ (data.pending?item('mail',data.pending+' 件作品待確認','查看雲端收件匣','go(2)'):'')+
+ (data.cards.some(c=>c.fav)?'<div class="bar"><h2>我的收藏</h2></div>'+data.cards.filter(c=>c.fav).map(c=>row(c)).join(''):'')
+}
+function library(){return `<h1>作品庫</h1><label class="search">${icon('search',20)}<input id="search" type="search" placeholder="搜尋作品名稱或 ID" value="${esc(query)}" oninput="query=this.value;results()"></label><div id="chips" class="chipbox"></div><div id="rows"></div>`}
+function results(){
+ $('chips').innerHTML=filters.map((f,i)=>`<button class="${filter===i?'chosen':''}" aria-pressed="${filter===i}" onclick="filter=${i};results()">${f}</button>`).join('');
+ $('chips').children[filter].scrollIntoView({block:'nearest',inline:'nearest'});
+ const found=data.cards.filter(c=>c.id!=="toolbox"&&(!filter||(filter===1?c.fav:c.kind===filters[filter]))&&(c.name+' '+c.id).toLowerCase().includes(query.trim().toLowerCase()));
+ $('rows').innerHTML=found.map(c=>row(c)).join('')||empty('找不到作品','試試其他分類或關鍵字。','顯示全部','libraryReset()')
+}
+function empty(title,sub,label,action){return `<div class="empty">${icon('spark',34)}<h2>${title}</h2><p>${sub}</p><button class="cta" onclick="${action}">${label}</button></div>`}
+function inbox(){return '<h1>收件匣</h1>'+(!data.connected?empty('連接你的雲端作品庫','配對後就能在這裡查看新作品。','開始配對',"send('cloud')"):
+ item('cloud','雲端作品庫',data.last?'上次同步 '+new Date(data.last).toLocaleString(document.documentElement.lang):'尚未同步',"send('cloud')")+
+ (data.inbox.length?'<div class="bar"><h2>待確認</h2></div>'+data.inbox.map((n,i)=>item('mail',n.title,'檢視作品與授權',"send('review',data.inbox["+i+"].id)")).join(''):empty('都看完了','目前沒有待確認的作品。','管理雲端作品',"send('cloud')")))}
+function settings(){return '<h1>設定</h1>'+item('globe','語言',data.language,"send('language')")+item('sun','天氣城市',data.city,"send('city')")+item('spark','首頁主視覺',modes[prefs.mode],'customize()')+item('cloud','雲端連線與同步',!data.connected?'尚未配對':data.auto?'已配對 · 每 30 分鐘':'已配對 · 手動同步',"send('cloud')")+item('tune','桌面外觀','逐格調整顯示模式、透明度與綁定','go(0)')+item('plus','匯入作品','選取本機 ZIP 或 JSON',"send('import')")+item('spark','複製 AI 創作指令','JSON · scene_card',"send('prompt')")+item('grid','還原體驗島','Archipel · 3',"send('demos')")+item('book','加入桌面小工具' ,'查看操作說明','help()')+'<p class="note">Archipel　1.0 RC3<br>天氣資料由 Open-Meteo 提供</p>'}
+function closeSheet(){send('modal','',0);$('shade').innerHTML='';flush()}
+function sheet(s){send("modal","",1);$('shade').innerHTML='<div class="sheet" role="dialog" aria-modal="true">'+s+'<button class="link" onclick="closeSheet()">關閉</button></div>'}
+function help(){sheet('<h2>加入桌面小工具</h2><p class="note">1　長按手機桌面空白處，選「小工具」。<br>2　拖出 Archipel，選取作品。<br>3　回到首頁，點右側調整圖示就能預覽外觀或更換作品。</p>')}
+function manage(id){
+ const t=data.tiles.find(x=>x.wid===id);if(!t)return;
+ if(tileCard(t).broken){
+   sheet('<h2>作品暫時無法讀取</h2>'+item('grid','更換作品','只更換這一格',"act('bind',"+id+")")+item('plus','重新匯入','選取原作品的 ZIP 或 JSON',"closeSheet();send('import')"))
+   return
+ }
+ sheet('<h2>'+esc(tileCard(t).name)+'</h2><small>桌面小工具 #'+id+'</small>'+item('tune','預覽與調整外觀',t.mode+' · 透明 '+t.alpha+'%',"act('edit',"+id+")")+item('grid','更換作品','只更換這一格',"act('bind',"+id+")"))
+}
+function act(op,id){closeSheet();const t=data.tiles.find(x=>x.wid===id);if(t)send(op,t.id,id)}
+
+const layers=[{"shape":"circle","color":"#16FFD57B","points":[513,111,94],"when":[{"field":"_night","op":"eq","value":false}]},{"shape":"circle","color":"#2BFFE7AB","points":[513,111,75],"when":[{"field":"_night","op":"eq","value":false}]},{"shape":"circle","color":"#FFE799","points":[513,111,55],"when":[{"field":"_night","op":"eq","value":false}]},{"shape":"circle","color":"#243E5F92","points":[513,111,92],"when":[{"field":"_night","op":"eq","value":true}]},{"shape":"circle","color":"#6D698BC8","points":[513,111,73],"when":[{"field":"_night","op":"eq","value":true}]},{"shape":"circle","color":"#2E4579","points":[513,111,53],"when":[{"field":"_night","op":"eq","value":true}]},{"shape":"polygon","color":"#FFF3CA","points":[510,58,532,62,552,75,564,96,565,121,556,142,540,156,515,164,493,160,473,147,493,148,515,140,529,124,535,104,531,82],"when":[{"field":"_night","op":"eq","value":true}]},{"shape":"polygon","color":"#FFF2AD","points":[60,140,65,138,67,128.8,69,138,74,140,69,142,67,151.2,65,142],"when":[{"field":"_night","op":"eq","value":true}]},{"shape":"polygon","color":"#FFF2AD","points":[127,87,136,85,138,69.4,140,85,149,87,140,89,138,104.6,136,89],"when":[{"field":"_night","op":"eq","value":true}]},{"shape":"polygon","color":"#FFF2AD","points":[584,66,588,64,590,56.4,592,64,596,66,592,68,590,75.6,588,68],"when":[{"field":"_night","op":"eq","value":true}]},{"shape":"polygon","color":"#FFF2AD","points":[627,132,634,130,636,117.6,638,130,645,132,638,134,636,146.4,634,134],"when":[{"field":"_night","op":"eq","value":true}]},{"shape":"polygon","color":"#FFF2AD","points":[628,341,635,339,637,326.6,639,339,646,341,639,343,637,355.4,635,343],"when":[{"field":"_night","op":"eq","value":true}]},{"shape":"polygon","color":"#B6C2DBF2","points":[700,218,693,223,673,228,642,232,603,234,559,235,515,234,476,232,445,228,425,223,418,218,425,213,445,208,476,204,515,202,559,201,603,202,642,204,673,208,693,213]},{"shape":"circle","color":"#B6C2DBF2","points":[498,204,25]},{"shape":"circle","color":"#B6C2DBF2","points":[542,190,39]},{"shape":"circle","color":"#B6C2DBF2","points":[594,201,27]},{"shape":"polygon","color":"#92F3EADD","points":[255,256,249,260,232,264,206,268,173,270,136,270,99,270,66,268,40,264,23,260,17,256,23,252,40,248,66,244,99,242,136,242,173,242,206,244,232,248,249,252]},{"shape":"circle","color":"#92F3EADD","points":[85,244,21]},{"shape":"circle","color":"#92F3EADD","points":[122,232,33]},{"shape":"circle","color":"#92F3EADD","points":[166,242,23]},{"shape":"polygon","color":"#172744","points":[606,341,594,352,559,363,504,371,435,376,359,378,283,376,214,371,159,363,124,352,112,341,124,330,159,319,214,311,283,306,359,304,435,306,504,311,559,319,594,330]},{"shape":"polygon","color":"#303F65","points":[130,338,585,338,514,392,422,411,360,460,288,410,200,389]},{"shape":"polygon","color":"#172744","points":[360,357,562,348,514,392,411,412,360,460]},{"shape":"line","color":"#F6BD65","points":[184,352,184,381],"width":3},{"shape":"polygon","color":"#F6BD65","points":[178,381,184,394,190,381,184,373]},{"shape":"line","color":"#F6BD65","points":[240,352,240,417],"width":3},{"shape":"polygon","color":"#F6BD65","points":[234,417,240,430,246,417,240,409]},{"shape":"line","color":"#F6BD65","points":[474,352,474,419],"width":3},{"shape":"polygon","color":"#F6BD65","points":[468,419,474,432,480,419,474,411]},{"shape":"line","color":"#F6BD65","points":[531,352,531,383],"width":3},{"shape":"polygon","color":"#F6BD65","points":[525,383,531,396,537,383,531,375]},{"shape":"polygon","color":"#936144","points":[277,370,443,370,399,424,360,435,319,424]},{"shape":"polygon","color":"#E19D56","points":[277,370,360,380,360,435,319,424]},{"shape":"line","color":"#F6BD65","points":[310,411,410,411],"width":7},{"shape":"polygon","color":"#172744","points":[330,416,360,475,390,416]},{"shape":"polygon","color":"#37BAB9","points":[345,428,360,470,375,428,360,419]},{"shape":"polygon","color":"#C2FFF1","points":[345,428,360,470,360,419]},{"shape":"polygon","color":"#905439","points":[616,336,603,346,567,355,510,362,438,366,359,368,280,366,208,362,151,355,115,346,102,336,115,326,151,317,208,310,280,306,359,304,438,306,510,310,567,317,603,326]},{"shape":"polygon","color":"#F8C577","points":[619,325,606,335,569,344,512,351,439,355,359,357,279,355,206,351,149,344,112,335,99,325,112,315,149,306,206,299,279,295,359,293,439,295,512,299,569,306,606,315]},{"shape":"polygon","color":"#39837B","points":[612,320,600,329,564,337,508,343,437,348,359,349,281,348,210,343,154,337,118,329,106,320,118,311,154,303,210,297,281,292,359,291,437,292,508,297,564,303,600,311]},{"shape":"rect","color":"#D7A378","points":[146,274,428,51]},{"shape":"rect","color":"#172744","points":[157,286,20,40],"repeat":{"count":13,"dx":33,"dy":0,"columns":13,"max":13}},{"shape":"circle","color":"#172744","points":[167,287,10],"repeat":{"count":13,"dx":33,"dy":0,"columns":13,"max":13}},{"shape":"rect","color":"#F6BD65","points":[138,268,444,10]},{"shape":"rect","color":"#FFF0CC","points":[220,189,54,81]},{"shape":"rect","color":"#BC927B","points":[256,189,17,81]},{"shape":"rect","color":"#B77C59","points":[220,193,54,6]},{"shape":"polygon","color":"#172744","points":[208,195,247,108,286,195]},{"shape":"polygon","color":"#285483","points":[212,189,247,112,282,189]},{"shape":"polygon","color":"#3F9CA3","points":[212,189,247,112,242,179]},{"shape":"polygon","color":"#1D385D","points":[247,112,256,189,282,189]},{"shape":"line","color":"#F6BD65","points":[212,192,282,192],"width":5},{"shape":"circle","color":"#F6BD65","points":[247,112,4]},{"shape":"rect","color":"#172744","points":[241,209,12,21]},{"shape":"rect","color":"#FFF0CC","points":[428,187,50,83]},{"shape":"rect","color":"#BC927B","points":[462,187,16,83]},{"shape":"rect","color":"#B77C59","points":[428,191,50,6]},{"shape":"polygon","color":"#172744","points":[416,193,453,112,490,193]},{"shape":"polygon","color":"#285483","points":[420,187,453,116,486,187]},{"shape":"polygon","color":"#3F9CA3","points":[420,187,453,116,448,177]},{"shape":"polygon","color":"#1D385D","points":[453,116,462,187,486,187]},{"shape":"line","color":"#F6BD65","points":[420,190,486,190],"width":5},{"shape":"circle","color":"#F6BD65","points":[453,116,4]},{"shape":"rect","color":"#172744","points":[447,207,12,21]},{"shape":"rect","color":"#FFF0CC","points":[173,237,46,33]},{"shape":"rect","color":"#BC927B","points":[204,237,14,33]},{"shape":"rect","color":"#B77C59","points":[173,241,46,6]},{"shape":"polygon","color":"#172744","points":[161,243,196,176,231,243]},{"shape":"polygon","color":"#285483","points":[165,237,196,180,227,237]},{"shape":"polygon","color":"#3F9CA3","points":[165,237,196,180,191,227]},{"shape":"polygon","color":"#1D385D","points":[196,180,205,237,227,237]},{"shape":"line","color":"#F6BD65","points":[165,240,227,240],"width":5},{"shape":"circle","color":"#F6BD65","points":[196,180,4]},{"shape":"rect","color":"#172744","points":[190,257,12,21]},{"shape":"rect","color":"#FFF0CC","points":[499,225,46,45]},{"shape":"rect","color":"#BC927B","points":[530,225,14,45]},{"shape":"rect","color":"#B77C59","points":[499,229,46,6]},{"shape":"polygon","color":"#172744","points":[487,231,522,163,557,231]},{"shape":"polygon","color":"#285483","points":[491,225,522,167,553,225]},{"shape":"polygon","color":"#3F9CA3","points":[491,225,522,167,517,215]},{"shape":"polygon","color":"#1D385D","points":[522,167,531,225,553,225]},{"shape":"line","color":"#F6BD65","points":[491,228,553,228],"width":5},{"shape":"circle","color":"#F6BD65","points":[522,167,4]},{"shape":"rect","color":"#172744","points":[516,245,12,21]},{"shape":"rect","color":"#FFF0CC","points":[309,151,92,124]},{"shape":"rect","color":"#BC927B","points":[371,151,29,124]},{"shape":"rect","color":"#B77C59","points":[309,155,92,6]},{"shape":"polygon","color":"#172744","points":[297,157,355,43,413,157]},{"shape":"polygon","color":"#285483","points":[301,151,355,47,409,151]},{"shape":"polygon","color":"#3F9CA3","points":[301,151,355,47,350,141]},{"shape":"polygon","color":"#1D385D","points":[355,47,364,151,409,151]},{"shape":"line","color":"#F6BD65","points":[301,154,409,154],"width":5},{"shape":"circle","color":"#F6BD65","points":[355,47,4]},{"shape":"line","color":"#935132","points":[355,47,355,12],"width":4},{"shape":"polygon","color":"#E84D38","points":[357,13,401,20,389,28,407,36,357,30]},{"shape":"circle","color":"#F6BD65","points":[355,12,5]},{"shape":"circle","color":"#A25B37","points":[354,190,33]},{"shape":"circle","color":"#F6BD65","points":[354,190,29]},{"shape":"circle","color":"#223052","points":[354,190,24]},{"shape":"line","color":"#FFF0CC","points":[354,172,354,190],"width":3},{"shape":"circle","color":"#FFFBD4","points":[354,190,4]},{"shape":"rect","color":"#FFDCAB","points":[207,255,116,74]},{"shape":"polygon","color":"#1D385D","points":[199,256,214,224,311,224,333,256]},{"shape":"polygon","color":"#287D88","points":[200,250,214,224,311,224,302,250]},{"shape":"rect","color":"#F6BD65","points":[199,253,133,6]},{"shape":"rect","color":"#172744","points":[218,269,20,36],"repeat":{"count":3,"dx":37,"dy":0,"columns":3,"max":3}},{"shape":"rect","color":"#C57D50","points":[207,312,116,6]},{"shape":"rect","color":"#FFDCAB","points":[389,255,116,74]},{"shape":"polygon","color":"#1D385D","points":[381,256,396,224,493,224,515,256]},{"shape":"polygon","color":"#287D88","points":[382,250,396,224,493,224,484,250]},{"shape":"rect","color":"#F6BD65","points":[381,253,133,6]},{"shape":"rect","color":"#172744","points":[400,269,20,36],"repeat":{"count":3,"dx":37,"dy":0,"columns":3,"max":3}},{"shape":"rect","color":"#C57D50","points":[389,312,116,6]},{"shape":"rect","color":"#FFF0CC","points":[128,273,42,61]},{"shape":"rect","color":"#BC927B","points":[156,273,13,61]},{"shape":"rect","color":"#B77C59","points":[128,277,42,6]},{"shape":"polygon","color":"#172744","points":[116,279,149,214,182,279]},{"shape":"polygon","color":"#285483","points":[120,273,149,218,178,273]},{"shape":"polygon","color":"#3F9CA3","points":[120,273,149,218,144,263]},{"shape":"polygon","color":"#1D385D","points":[149,218,158,273,178,273]},{"shape":"line","color":"#F6BD65","points":[120,276,178,276],"width":5},{"shape":"circle","color":"#F6BD65","points":[149,218,4]},{"shape":"rect","color":"#172744","points":[142,293,14,27]},{"shape":"rect","color":"#FFF0CC","points":[542,273,42,61]},{"shape":"rect","color":"#BC927B","points":[570,273,13,61]},{"shape":"rect","color":"#B77C59","points":[542,277,42,6]},{"shape":"polygon","color":"#172744","points":[530,279,563,214,596,279]},{"shape":"polygon","color":"#285483","points":[534,273,563,218,592,273]},{"shape":"polygon","color":"#3F9CA3","points":[534,273,563,218,558,263]},{"shape":"polygon","color":"#1D385D","points":[563,218,572,273,592,273]},{"shape":"line","color":"#F6BD65","points":[534,276,592,276],"width":5},{"shape":"circle","color":"#F6BD65","points":[563,218,4]},{"shape":"rect","color":"#172744","points":[556,293,14,27]},{"shape":"rect","color":"#FFF0CC","points":[320,255,72,86]},{"shape":"rect","color":"#BC927B","points":[368,255,23,86]},{"shape":"rect","color":"#B77C59","points":[320,259,72,6]},{"shape":"polygon","color":"#172744","points":[308,261,356,209,404,261]},{"shape":"polygon","color":"#285483","points":[312,255,356,213,400,255]},{"shape":"polygon","color":"#3F9CA3","points":[312,255,356,213,351,245]},{"shape":"polygon","color":"#1D385D","points":[356,213,365,255,400,255]},{"shape":"line","color":"#F6BD65","points":[312,258,400,258],"width":5},{"shape":"circle","color":"#F6BD65","points":[356,213,4]},{"shape":"circle","color":"#172744","points":[356,302,21]},{"shape":"rect","color":"#172744","points":[335,302,42,39]},{"shape":"rect","color":"#308693","points":[345,302,22,39]},{"shape":"line","color":"#F1C17E","points":[330,337,382,337],"width":5},{"shape":"rect","color":"#FFF0CC","points":[324,342,64,5]},{"shape":"rect","color":"#FFF0CC","points":[319,349,74,5]},{"shape":"rect","color":"#FFF0CC","points":[314,356,84,5]},{"shape":"polygon","color":"#74203063","points":[116,332,128,274,149,220,163,263,196,180,212,219,247,112,276,186,302,231,309,149,355,47,401,151,402,224,430,184,453,116,478,186,483,225,522,167,548,231,560,218,583,273,601,333,360,356],"when":[{"field":"_night","op":"eq","value":true}]},{"shape":"circle","color":"#47FFB444","points":[354,190,38],"when":[{"field":"_night","op":"eq","value":true}]},{"shape":"circle","color":"#FFDC78","points":[354,190,23],"when":[{"field":"_night","op":"eq","value":true}]},{"shape":"line","color":"#172744","points":[354,172,354,190],"when":[{"field":"_night","op":"eq","value":true}],"width":3},{"shape":"line","color":"#172744","points":[354,190,354,176],"when":[{"field":"_hour","op":"eq","value":0}],"width":5},{"shape":"line","color":"#172744","points":[354,190,361,178],"when":[{"field":"_hour","op":"eq","value":1}],"width":5},{"shape":"line","color":"#172744","points":[354,190,366,183],"when":[{"field":"_hour","op":"eq","value":2}],"width":5},{"shape":"line","color":"#172744","points":[354,190,368,190],"when":[{"field":"_hour","op":"eq","value":3}],"width":5},{"shape":"line","color":"#172744","points":[354,190,366,197],"when":[{"field":"_hour","op":"eq","value":4}],"width":5},{"shape":"line","color":"#172744","points":[354,190,361,202],"when":[{"field":"_hour","op":"eq","value":5}],"width":5},{"shape":"line","color":"#FF793F","points":[354,190,354,204],"when":[{"field":"_hour","op":"eq","value":6}],"width":5},{"shape":"line","color":"#FF793F","points":[354,190,347,202],"when":[{"field":"_hour","op":"eq","value":7}],"width":5},{"shape":"line","color":"#FF793F","points":[354,190,342,197],"when":[{"field":"_hour","op":"eq","value":8}],"width":5},{"shape":"line","color":"#FF793F","points":[354,190,340,190],"when":[{"field":"_hour","op":"eq","value":9}],"width":5},{"shape":"line","color":"#FF793F","points":[354,190,342,183],"when":[{"field":"_hour","op":"eq","value":10}],"width":5},{"shape":"line","color":"#FF793F","points":[354,190,347,178],"when":[{"field":"_hour","op":"eq","value":11}],"width":5},{"shape":"line","color":"#FF793F","points":[354,190,354,176],"when":[{"field":"_hour","op":"eq","value":12}],"width":5},{"shape":"line","color":"#FF793F","points":[354,190,361,178],"when":[{"field":"_hour","op":"eq","value":13}],"width":5},{"shape":"line","color":"#FF793F","points":[354,190,366,183],"when":[{"field":"_hour","op":"eq","value":14}],"width":5},{"shape":"line","color":"#FF793F","points":[354,190,368,190],"when":[{"field":"_hour","op":"eq","value":15}],"width":5},{"shape":"line","color":"#FF793F","points":[354,190,366,197],"when":[{"field":"_hour","op":"eq","value":16}],"width":5},{"shape":"line","color":"#FF793F","points":[354,190,361,202],"when":[{"field":"_hour","op":"eq","value":17}],"width":5},{"shape":"line","color":"#172744","points":[354,190,354,204],"when":[{"field":"_hour","op":"eq","value":18}],"width":5},{"shape":"line","color":"#172744","points":[354,190,347,202],"when":[{"field":"_hour","op":"eq","value":19}],"width":5},{"shape":"line","color":"#172744","points":[354,190,342,197],"when":[{"field":"_hour","op":"eq","value":20}],"width":5},{"shape":"line","color":"#172744","points":[354,190,340,190],"when":[{"field":"_hour","op":"eq","value":21}],"width":5},{"shape":"line","color":"#172744","points":[354,190,342,183],"when":[{"field":"_hour","op":"eq","value":22}],"width":5},{"shape":"line","color":"#172744","points":[354,190,347,178],"when":[{"field":"_hour","op":"eq","value":23}],"width":5},{"shape":"rect","color":"#55FFB13A","points":[395,264,30,46],"when":[{"field":"_hour","op":"gte","value":18}]},{"shape":"rect","color":"#FFE28B","points":[400,269,20,36],"when":[{"field":"_hour","op":"gte","value":18}]},{"shape":"rect","color":"#55FFB13A","points":[395,264,30,46],"when":[{"field":"_hour","op":"lt","value":6}]},{"shape":"rect","color":"#FFE28B","points":[400,269,20,36],"when":[{"field":"_hour","op":"lt","value":6}]},{"shape":"line","color":"#8C483B","points":[410,269,410,305],"width":2},{"shape":"rect","color":"#55FFB13A","points":[249,264,30,46],"when":[{"field":"_hour","op":"gte","value":19}]},{"shape":"rect","color":"#FFE28B","points":[254,269,20,36],"when":[{"field":"_hour","op":"gte","value":19}]},{"shape":"rect","color":"#55FFB13A","points":[249,264,30,46],"when":[{"field":"_hour","op":"lt","value":5}]},{"shape":"rect","color":"#FFE28B","points":[254,269,20,36],"when":[{"field":"_hour","op":"lt","value":5}]},{"shape":"line","color":"#8C483B","points":[264,269,264,305],"width":2},{"shape":"rect","color":"#55FFB13A","points":[469,264,30,46],"when":[{"field":"_hour","op":"gte","value":20}]},{"shape":"rect","color":"#FFE28B","points":[474,269,20,36],"when":[{"field":"_hour","op":"gte","value":20}]},{"shape":"rect","color":"#55FFB13A","points":[469,264,30,46],"when":[{"field":"_hour","op":"lt","value":4}]},{"shape":"rect","color":"#FFE28B","points":[474,269,20,36],"when":[{"field":"_hour","op":"lt","value":4}]},{"shape":"line","color":"#8C483B","points":[484,269,484,305],"width":2},{"shape":"rect","color":"#55FFB13A","points":[212,264,30,46],"when":[{"field":"_hour","op":"gte","value":21}]},{"shape":"rect","color":"#FFE28B","points":[217,269,20,36],"when":[{"field":"_hour","op":"gte","value":21}]},{"shape":"rect","color":"#55FFB13A","points":[212,264,30,46],"when":[{"field":"_hour","op":"lt","value":3}]},{"shape":"rect","color":"#FFE28B","points":[217,269,20,36],"when":[{"field":"_hour","op":"lt","value":3}]},{"shape":"line","color":"#8C483B","points":[227,269,227,305],"width":2},{"shape":"rect","color":"#55FFB13A","points":[432,264,30,46],"when":[{"field":"_hour","op":"gte","value":22}]},{"shape":"rect","color":"#FFE28B","points":[437,269,20,36],"when":[{"field":"_hour","op":"gte","value":22}]},{"shape":"rect","color":"#55FFB13A","points":[432,264,30,46],"when":[{"field":"_hour","op":"lt","value":2}]},{"shape":"rect","color":"#FFE28B","points":[437,269,20,36],"when":[{"field":"_hour","op":"lt","value":2}]},{"shape":"line","color":"#8C483B","points":[447,269,447,305],"width":2},{"shape":"rect","color":"#55FFB13A","points":[286,264,30,46],"when":[{"field":"_hour","op":"gte","value":23}]},{"shape":"rect","color":"#FFE28B","points":[291,269,20,36],"when":[{"field":"_hour","op":"gte","value":23}]},{"shape":"rect","color":"#55FFB13A","points":[286,264,30,46],"when":[{"field":"_hour","op":"lt","value":1}]},{"shape":"rect","color":"#FFE28B","points":[291,269,20,36],"when":[{"field":"_hour","op":"lt","value":1}]},{"shape":"line","color":"#8C483B","points":[301,269,301,305],"width":2},{"shape":"polygon","color":"#AF453D","points":[57,113,27,93,33,135,62,131],"when":[{"field":"_hour","op":"gte","value":6},{"field":"_hour","op":"lt","value":12}]},{"shape":"line","color":"#172744","points":[85,148,96,172,134,172,147,148],"when":[{"field":"_hour","op":"gte","value":6},{"field":"_hour","op":"lt","value":12}],"width":3},{"shape":"rect","color":"#A65B32","points":[92,164,47,15],"when":[{"field":"_hour","op":"gte","value":6},{"field":"_hour","op":"lt","value":12}]},{"shape":"rect","color":"#F6BD65","points":[101,166,26,6],"when":[{"field":"_hour","op":"gte","value":6},{"field":"_hour","op":"lt","value":12}]},{"shape":"polygon","color":"#9C412F","points":[189,121,185,132,175,142,158,150,138,155,115,157,92,155,72,150,55,142,45,132,41,121,45,110,55,100,72,92,92,87,115,85,138,87,158,92,175,100,185,110],"when":[{"field":"_hour","op":"gte","value":6},{"field":"_hour","op":"lt","value":12}]},{"shape":"polygon","color":"#F38043","points":[187,117,183,126,173,135,157,141,137,146,115,147,93,146,73,141,57,135,47,126,43,117,47,108,57,99,73,93,93,88,115,87,137,88,157,93,173,99,183,108],"when":[{"field":"_hour","op":"gte","value":6},{"field":"_hour","op":"lt","value":12}]},{"shape":"polygon","color":"#FFCD76","points":[181,109,178,114,168,119,154,123,135,125,115,126,95,125,76,123,62,119,52,114,49,109,52,104,62,99,76,95,95,93,115,92,135,93,154,95,168,99,178,104],"when":[{"field":"_hour","op":"gte","value":6},{"field":"_hour","op":"lt","value":12}]},{"shape":"line","color":"#FFF0CC","points":[80,91,66,121,80,151],"when":[{"field":"_hour","op":"gte","value":6},{"field":"_hour","op":"lt","value":12}],"width":6},{"shape":"line","color":"#FFF0CC","points":[143,91,129,121,143,151],"when":[{"field":"_hour","op":"gte","value":6},{"field":"_hour","op":"lt","value":12}],"width":6},{"shape":"line","color":"#172744","points":[46,130,184,130],"when":[{"field":"_hour","op":"gte","value":6},{"field":"_hour","op":"lt","value":12}],"width":3},{"shape":"polygon","color":"#AF453D","points":[539,158,509,138,515,180,544,176],"when":[{"field":"_hour","op":"gte","value":12},{"field":"_hour","op":"lt","value":18}]},{"shape":"line","color":"#172744","points":[567,193,578,217,616,217,629,193],"when":[{"field":"_hour","op":"gte","value":12},{"field":"_hour","op":"lt","value":18}],"width":3},{"shape":"rect","color":"#A65B32","points":[574,209,47,15],"when":[{"field":"_hour","op":"gte","value":12},{"field":"_hour","op":"lt","value":18}]},{"shape":"rect","color":"#F6BD65","points":[583,211,26,6],"when":[{"field":"_hour","op":"gte","value":12},{"field":"_hour","op":"lt","value":18}]},{"shape":"polygon","color":"#9C412F","points":[671,166,667,177,657,187,640,195,620,200,597,202,574,200,554,195,537,187,527,177,523,166,527,155,537,145,554,137,574,132,597,130,620,132,640,137,657,145,667,155],"when":[{"field":"_hour","op":"gte","value":12},{"field":"_hour","op":"lt","value":18}]},{"shape":"polygon","color":"#F38043","points":[669,162,665,171,655,180,639,186,619,191,597,192,575,191,555,186,539,180,529,171,525,162,529,153,539,144,555,138,575,133,597,132,619,133,639,138,655,144,665,153],"when":[{"field":"_hour","op":"gte","value":12},{"field":"_hour","op":"lt","value":18}]},{"shape":"polygon","color":"#FFCD76","points":[663,154,660,159,650,164,636,168,617,170,597,171,577,170,558,168,544,164,534,159,531,154,534,149,544,144,558,140,577,138,597,137,617,138,636,140,650,144,660,149],"when":[{"field":"_hour","op":"gte","value":12},{"field":"_hour","op":"lt","value":18}]},{"shape":"line","color":"#FFF0CC","points":[562,136,548,166,562,196],"when":[{"field":"_hour","op":"gte","value":12},{"field":"_hour","op":"lt","value":18}],"width":6},{"shape":"line","color":"#FFF0CC","points":[625,136,611,166,625,196],"when":[{"field":"_hour","op":"gte","value":12},{"field":"_hour","op":"lt","value":18}],"width":6},{"shape":"line","color":"#172744","points":[528,175,666,175],"when":[{"field":"_hour","op":"gte","value":12},{"field":"_hour","op":"lt","value":18}],"width":3},{"shape":"polygon","color":"#EBE4EBF6","points":[223,362,218,366,203,369,180,372,151,374,119,374,87,374,58,372,35,369,20,366,15,362,20,358,35,355,58,352,87,350,119,350,151,350,180,352,203,355,218,358]},{"shape":"circle","color":"#EBE4EBF6","points":[74,352,19]},{"shape":"circle","color":"#EBE4EBF6","points":[107,341,29]},{"shape":"circle","color":"#EBE4EBF6","points":[145,350,20]},{"shape":"polygon","color":"#DCC4D9EC","points":[705,353,699,357,682,361,656,364,623,366,587,367,551,366,518,364,492,361,475,357,469,353,475,349,492,345,518,342,551,340,587,339,623,340,656,342,682,345,699,349]},{"shape":"circle","color":"#DCC4D9EC","points":[536,341,21]},{"shape":"circle","color":"#DCC4D9EC","points":[573,329,33]},{"shape":"circle","color":"#DCC4D9EC","points":[616,339,22]},{"shape":"polygon","color":"#F0FEF6DE","points":[641,369,637,372,624,375,604,378,580,379,552,380,524,379,500,378,480,375,467,372,463,369,467,366,480,363,500,360,524,359,552,358,580,359,604,360,624,363,637,366]},{"shape":"circle","color":"#F0FEF6DE","points":[514,360,16]},{"shape":"circle","color":"#F0FEF6DE","points":[541,351,25]},{"shape":"circle","color":"#F0FEF6DE","points":[574,358,17]},{"shape":"polygon","color":"#E5AAC1D7","points":[348,253,340,259,316,265,280,269,233,272,182,273,131,272,84,269,48,265,24,259,16,253,24,247,48,241,84,237,131,234,182,233,233,234,280,237,316,241,340,247],"when":[{"field":"rain","op":"gt","value":0}]},{"shape":"circle","color":"#E5AAC1D7","points":[111,236,30],"when":[{"field":"rain","op":"gt","value":0}]},{"shape":"circle","color":"#E5AAC1D7","points":[162,220,46],"when":[{"field":"rain","op":"gt","value":0}]},{"shape":"circle","color":"#E5AAC1D7","points":[224,233,32],"when":[{"field":"rain","op":"gt","value":0}]},{"shape":"polygon","color":"#E2A2B8D4","points":[709,258,701,264,677,270,639,275,592,277,539,278,486,277,439,275,401,270,377,264,369,258,377,252,401,246,439,241,486,239,539,238,592,239,639,241,677,246,701,252],"when":[{"field":"rain","op":"gt","value":0}]},{"shape":"circle","color":"#E2A2B8D4","points":[466,241,31],"when":[{"field":"rain","op":"gt","value":0}]},{"shape":"circle","color":"#E2A2B8D4","points":[519,224,48],"when":[{"field":"rain","op":"gt","value":0}]},{"shape":"circle","color":"#E2A2B8D4","points":[582,238,32],"when":[{"field":"rain","op":"gt","value":0}]},{"shape":"polygon","color":"#C2D6E3ED","points":[557,341,548,348,520,355,478,360,424,363,365,364,306,363,252,360,210,355,182,348,173,341,182,334,210,327,252,322,306,319,365,318,424,319,478,322,520,327,548,334],"when":[{"field":"rain","op":"gt","value":0}]},{"shape":"circle","color":"#C2D6E3ED","points":[282,322,35],"when":[{"field":"rain","op":"gt","value":0}]},{"shape":"circle","color":"#C2D6E3ED","points":[342,303,54],"when":[{"field":"rain","op":"gt","value":0}]},{"shape":"circle","color":"#C2D6E3ED","points":[413,318,36],"when":[{"field":"rain","op":"gt","value":0}]},{"shape":"line","color":"#D2C5EFFF","points":[65,158,53,187],"when":[{"field":"rain","op":"gt","value":0}],"repeat":{"count":11,"dx":52,"dy":0,"columns":11,"max":11},"width":3},{"shape":"line","color":"#D2C5EFFF","points":[88,222,76,251],"when":[{"field":"rain","op":"gt","value":0}],"repeat":{"count":11,"dx":52,"dy":0,"columns":11,"max":11},"width":3},{"shape":"line","color":"#D2C5EFFF","points":[111,286,99,315],"when":[{"field":"rain","op":"gt","value":0}],"repeat":{"count":11,"dx":52,"dy":0,"columns":11,"max":11},"width":3},{"shape":"line","color":"#D2C5EFFF","points":[134,350,122,379],"when":[{"field":"rain","op":"gt","value":0}],"repeat":{"count":11,"dx":52,"dy":0,"columns":11,"max":11},"width":3}];
+function paint(){
+ const c=$('scene'),ctx=c.getContext('2d'),t=new Date().getHours(),night=t<6||t>=18,values={_hour:t,_night:night,rain:data.rainy?1:0};
+ ctx.setTransform(1.5,0,0,1.5,0,0);ctx.clearRect(0,0,720,500);
+ for(const l of layers){
+  if(!(l.when||[]).every(({field,op,value})=>{let a=values[field];return op==='eq'?a===value:op==='lt'?a<value:op==='gt'?a>value:a>=value}))continue;
+  const r=l.repeat||{count:1,columns:1,dx:0,dy:0},p=l.points,k=l.color;
+  for(let i=0;i<r.count;i++){
+   ctx.save();ctx.translate(i%r.columns*r.dx,Math.floor(i/r.columns)*r.dy);ctx.fillStyle=ctx.strokeStyle=k.length===9?'#'+k.slice(3)+k.slice(1,3):k;
+   ctx.beginPath();if(l.shape==='rect')ctx.rect(...p);
+   else if(l.shape==='circle')ctx.arc(...p,0,Math.PI*2);
+   else{ctx.moveTo(p[0],p[1]);if(l.shape==='line'&&p.length===6)ctx.quadraticCurveTo(...p.slice(2));else for(let j=2;j<p.length;j+=2)ctx.lineTo(p[j],p[j+1])}
+   if(l.shape==='line'){ctx.lineCap='round';ctx.lineWidth=l.width;ctx.stroke()}else ctx.fill();ctx.restore()
+  }
+ }
+}
+
+go(0)
+</script></html>

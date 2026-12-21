@@ -1,0 +1,349 @@
+語言|Language|言語|언어|Langue
+跟隨手機|System default|端末に合わせる|시스템 기본값|Langue du téléphone
+天氣城市|Weather location|天気の地域|날씨 지역|Ville météo
+城市名稱|City name|都市名|도시 이름|Ville
+緯度|Latitude|緯度|위도|Latitude
+經度|Longitude|経度|경도|Longitude
+僅將座標傳給 Open-Meteo。作品自訂的 API 不變。|Only coordinates go to Open-Meteo. Custom feeds stay unchanged.|Open-Meteo に座標のみ送信します。作品の API は変更しません。|Open-Meteo에 좌표만 보냅니다. 작품 API는 유지됩니다.|Seules les coordonnées sont envoyées à Open-Meteo. Les autres API restent inchangées.
+首頁|Home|ホーム|홈|Accueil
+作品庫|Library|ライブラリ|보관함|Collection
+收件匣|Inbox|受信箱|수신함|Réception
+設定|Settings|設定|설정|Réglages
+世界|World|世界|세계|Monde
+正在整理作品|Loading library|読み込み中|불러오는 중|Chargement
+全部|All|すべて|전체|Tout
+已收藏|Favorites|お気に入り|즐겨찾기|Favoris
+場景卡|Scene|風景|풍경|Scène
+數值卡|Metric|数値|수치|Mesure
+清單卡|List|リスト|목록|Liste
+匯入|Import|読み込む|가져오기|Importer
+無法載入，點此重試|Tap to retry|タップして再試行|다시 시도|Réessayer
+顯示在世界地圖|Show on map|地図に表示|지도에 표시|Afficher sur la carte
+從世界地圖隱藏|Hide from map|地図から隠す|지도에서 숨기기|Masquer sur la carte
+保留本機作品與桌面小工具|Local copy and widgets stay|作品とウィジェットは保持|작품과 위젯은 유지됩니다|Copie locale et widgets conservés
+從手機刪除|Remove from device|端末から削除|기기에서 삭제|Supprimer du téléphone
+保留雲端原檔，下一步確認|Cloud copy stays. Confirm next.|クラウド版は保持。次に確認|클라우드 원본 유지. 다음 단계에서 확인|Copie en ligne conservée. Confirmation à suivre.
+探索世界|Explore the world|世界を探索|세계 탐험|Explorer le monde
+群島航線|Island routes|島の航路|섬 항로|Itinéraires
+點島名直達，隱藏只影響世界地圖。|Tap a name to visit. Hiding only affects the map.|島名をタップして移動。非表示は地図のみ。|섬 이름으로 이동합니다. 지도에서만 숨깁니다.|Touchez un nom pour voyager. Le masquage concerne la carte.
+海域|Sea|海域|해역|Mer
+航區|Zone|エリア|구역|Zone
+已隱藏|Hidden|非表示|숨김|Masqué
+顯示|Show|表示|표시|Afficher
+隱藏|Hide|隠す|숨기기|Masquer
+操作方式|Controls|操作方法|조작법|Commandes
+長按移動 · 雙指縮放 · 點島名進入前景|Hold to move · Pinch to zoom · Tap to focus|長押しで移動 · ピンチで拡大 · タップで選択|길게 눌러 이동 · 두 손가락으로 확대 · 탭하여 선택|Maintenir pour déplacer · Pincer pour zoomer · Toucher pour centrer
+重設位置|Reset positions|位置を戻す|위치 초기화|Réinitialiser
+將本航區的島嶼排回預設位置|Restore this zone’s layout|このエリアの配置を戻す|이 구역의 배치 복원|Rétablir cette zone
+前往作品庫|Open library|ライブラリへ|보관함 열기|Voir la collection
+收藏、管理或匯入作品|Favorite, manage or import|お気に入り、管理、読み込み|즐겨찾기, 관리, 가져오기|Favoris, gestion et import
+發現新島|Discover island|新しい島を発見|새 섬 발견|Découvrir une île
+上一區|Previous zone|前のエリア|이전 구역|Zone précédente
+下一區|Next zone|次のエリア|다음 구역|Zone suivante
+座島|islands|島|개 섬|îles
+試看|Preview|プレビュー|미리보기|Aperçu
+自動|Auto|自動|자동|Auto
+白天|Day|昼|낮|Jour
+夜晚|Night|夜|밤|Nuit
+放大|Zoom in|拡大|확대|Agrandir
+縮小|Zoom out|縮小|축소|Réduire
+島嶼目前都隱藏了|All islands hidden|全島が非表示|모든 섬이 숨겨짐|Îles masquées
+迎接第一座島|Add your first island|最初の島を追加|첫 섬 추가|Ajouter une île
+顯示島嶼|Show islands|島を表示|섬 표시|Afficher les îles
+匯入場景作品|Import scene|風景を読み込む|풍경 가져오기|Importer une scène
+群島|Islands|群島|섬|Îles
+全景|Overview|全体|전체 보기|Vue globale
+新島抵達|New island|新しい島|새 섬|Nouvelle île
+新|New|新着|신규|Nouveau
+進入作品|Open|開く|열기|Ouvrir
+本機|Local|端末|로컬|Local
+作品暫時無法讀取|Unavailable|読み込み不可|사용 불가|Indisponible
+透明|Transparency|透明度|투명도|Transparence
+管理小工具|Manage widgets|ウィジェット管理|위젯 관리|Gérer les widgets
+管理|Manage|管理|관리|Gérer
+指定作品|Pinned|固定|고정|Fixe
+每日隨機|Daily shuffle|日替わり|매일 무작위|Aléatoire
+收藏輪播|Rotate favorites|お気に入りを巡回|즐겨찾기 순환|Rotation des favoris
+情境切換|By conditions|天候と時間|상황별|Selon la météo
+極簡模式|Minimal|シンプル|미니멀|Minimal
+固定展示一件場景|Keep one scene|風景を固定|풍경 하나 고정|Garder une scène
+每天從收藏場景抽一件|Pick a favorite each day|毎日お気に入りから選択|매일 즐겨찾기에서 선택|Un favori par jour
+每次開啟大廳換一件收藏場景|Switch favorites on launch|起動時に切り替え|실행할 때마다 변경|Changer au démarrage
+雨天優先，白天 06–18 時，其餘為夜晚|Rain first, day 06–18, night otherwise|雨優先、昼は6〜18時|비 우선, 낮 06–18시|Pluie en priorité, jour de 6 à 18 h
+只保留日期和天氣|Date and weather only|日付と天気のみ|날짜와 날씨만|Date et météo
+首頁主視覺|Home artwork|ホームの風景|홈 배경|Illustration
+選擇大廳的風景，不會改動桌面小工具。|Choose a scene for the app only.|アプリ内の風景のみ変更します。|앱 배경만 바꿉니다.|Choisissez une scène pour l’accueil.
+套用|Apply|適用|적용|Appliquer
+內建天空城|Sky Castle|天空城|하늘성|Cité céleste
+作品|Creation|作品|작품|Création
+雨天|Rain|雨|비|Pluie
+件場景|scenes|風景|개 장면|scènes
+尚未收藏場景|No favorite scenes|お気に入りなし|즐겨찾기 없음|Aucune scène favorite
+先顯示內建天空城|Using Sky Castle|天空城を表示|하늘성 사용|Cité céleste par défaut
+到作品庫點星號即可加入|Star scenes in the library|星をタップして追加|별을 눌러 추가|Touchez une étoile pour ajouter
+點一下查看天氣，長按更換首頁主視覺|Tap for weather, hold to change artwork|天気はタップ、風景変更は長押し|탭하여 날씨 보기, 길게 눌러 배경 변경|Toucher pour la météo, maintenir pour changer
+我的桌面|My widgets|マイウィジェット|내 위젯|Mes widgets
+加入小工具|Add widget|追加|위젯 추가|Ajouter
+把第一座島放上桌面|Add your first widget|最初のウィジェットを追加|첫 위젯 추가|Ajouter un premier widget
+長按桌面空白處，從小工具選單選取 Archipel。|Hold an empty area on your home screen and select Archipel in Widgets.|ホーム画面を長押しし、ウィジェットから Archipel を選択。|홈 화면을 길게 눌러 위젯에서 Archipel을 선택하세요.|Maintenez un espace libre et choisissez Archipel dans Widgets.
+瀏覽作品|Browse|一覧を見る|둘러보기|Parcourir
+件作品待確認|pending|件の確認待ち|개 확인 대기|à vérifier
+查看雲端收件匣|View inbox|受信箱を見る|수신함 열기|Voir la réception
+我的收藏|Favorites|お気に入り|즐겨찾기|Favoris
+搜尋作品名稱或 ID|Search name or ID|作品名または ID|이름 또는 ID 검색|Nom ou ID
+找不到作品|No matches|見つかりません|결과 없음|Aucun résultat
+試試其他分類或關鍵字。|Try another category or keyword.|別の条件で検索してください。|다른 검색어를 입력하세요.|Essayez un autre mot-clé.
+顯示全部|Show all|すべて表示|전체 표시|Tout afficher
+連接你的雲端作品庫|Connect cloud library|クラウドに接続|클라우드 연결|Connecter la collection
+配對後就能在這裡查看新作品。|Pair to see new creations.|ペアリング後に新作を表示します。|연결 후 새 작품을 볼 수 있습니다.|Associez votre appareil pour voir les nouveautés.
+開始配對|Pair device|ペアリング|기기 연결|Associer
+雲端作品庫|Cloud library|クラウド|클라우드 보관함|Collection en ligne
+上次同步|Last sync|最終同期|마지막 동기화|Dernière synchro
+尚未同步|Not synced|未同期|동기화 전|Non synchronisé
+待確認|Pending|確認待ち|확인 대기|À vérifier
+檢視作品與授權|Review permissions|権限を確認|권한 검토|Vérifier les autorisations
+都看完了|All caught up|確認済み|모두 확인함|À jour
+目前沒有待確認的作品。|No pending creations.|確認待ちはありません。|대기 중인 작품이 없습니다.|Aucune création en attente.
+管理雲端作品|Manage cloud library|クラウドを管理|클라우드 관리|Gérer la collection
+雲端連線與同步|Cloud sync|クラウド同期|클라우드 동기화|Synchronisation
+尚未配對|Not paired|未接続|연결 전|Non associé
+已配對|Paired|接続済み|연결됨|Associé
+每 30 分鐘|Every 30 min|30分ごと|30분마다|Toutes les 30 min
+手動同步|Manual sync|手動同期|수동 동기화|Synchro manuelle
+桌面外觀|Widget appearance|外観|위젯 모양|Apparence
+逐格調整顯示模式、透明度與綁定|Adjust each widget separately|ウィジェットごとに設定|위젯별로 설정|Régler chaque widget
+匯入作品|Import|作品を読み込む|작품 가져오기|Importer
+選取本機 ZIP 或 JSON|Choose a ZIP or JSON file|ZIP または JSON を選択|ZIP 또는 JSON 선택|Choisir un ZIP ou JSON
+加入桌面小工具|Add a widget|ウィジェットを追加|위젯 추가|Ajouter un widget
+查看操作說明|Instructions|手順を見る|사용 방법|Instructions
+天氣資料由 Open-Meteo 提供|Weather by Open-Meteo|気象データ Open-Meteo|날씨 제공 Open-Meteo|Météo par Open-Meteo
+關閉|Close|閉じる|닫기|Fermer
+長按手機桌面空白處，選「小工具」。|Hold the home screen and select Widgets.|ホーム画面を長押し、ウィジェットを選択。|홈 화면을 길게 눌러 위젯 선택.|Maintenez l’accueil et choisissez Widgets.
+拖出 Archipel，選取作品。|Drag Archipel and choose a creation.|Archipel を置き、作品を選択。|Archipel을 끌어 작품 선택.|Déposez Archipel et choisissez une création.
+回到首頁，點右側調整圖示就能預覽外觀或更換作品。|Use the sliders on Home to edit or rebind.|ホームの調整ボタンで外観や作品を変更。|홈의 조정 버튼에서 변경.|Modifiez le widget depuis l’accueil.
+更換作品|Change creation|作品を変更|작품 변경|Changer de création
+只更換這一格|Only this widget|この枠のみ|이 위젯만|Ce widget uniquement
+重新匯入|Reimport|再読み込み|다시 가져오기|Réimporter
+選取原作品的|Choose original|元のファイル|원본 선택|Choisir le fichier
+桌面小工具|Widget|ウィジェット|위젯|Widget
+預覽與調整外觀|Preview and customize|外観を調整|미리보기 및 편집|Personnaliser
+點一座島放大，再點「進入作品」。點島嶼或全景返回。|Tap an island, then Open. Tap again to return.|島を選び「開く」。再タップで戻る。|섬을 누르고 열기. 다시 탭하면 돌아갑니다.|Touchez une île puis Ouvrir. Retouchez pour revenir.
+長按半秒可移動島嶼，拖曳空白處可平移，雙指縮放。|Hold to move, drag to pan, pinch to zoom.|長押しで移動、ドラッグでパン、ピンチで拡大。|길게 눌러 이동, 드래그로 탐색, 두 손가락으로 확대.|Maintenez pour déplacer, glissez et pincez pour zoomer.
+每四座島一個航區。作品裝好後自動加入，點雲朵揭曉新島。|Four islands per zone. Tap clouds to reveal new arrivals.|各エリアに4島。雲をタップして新しい島を表示。|구역당 섬 4개. 구름을 눌러 새 섬을 확인하세요.|Quatre îles par zone. Touchez les nuages pour découvrir les nouvelles.
+白天與夜晚是地圖試看，數值仍使用作品快取。|Day and night previews use cached data.|昼夜の表示にはキャッシュを使用。|낮과 밤 미리보기는 캐시를 사용합니다.|Les aperçus utilisent les données en cache.
+隱藏只改地圖，刪除請到作品庫點 •••。|Hide on the map or remove via ••• in Library.|地図のみ非表示。削除はライブラリの ••• から。|지도에서만 숨깁니다. 삭제는 보관함 •••.|Masquez ici ou supprimez via ••• dans la collection.
+斗六|Douliu|斗六|더우류|Douliu
+天氣|Weather|天気|날씨|Météo
+晴朗|Clear|晴れ|맑음|Clair
+晴時多雲|Fair|晴れ時々曇り|구름 조금|Éclaircies
+多雲|Cloudy|曇り|구름|Nuageux
+陰天|Overcast|曇天|흐림|Couvert
+有霧|Fog|霧|안개|Brume
+毛毛雨|Drizzle|霧雨|이슬비|Bruine
+有雨|Rain|雨|비|Pluie
+降雪|Snow|雪|눈|Neige
+陣雨|Showers|にわか雨|소나기|Averses
+陣雪|Flurries|にわか雪|눈발|Averses de neige
+雷雨|Storm|雷雨|뇌우|Orage
+今天出門記得帶傘。|Bring an umbrella.|傘を忘れずに。|우산을 챙기세요.|Prenez un parapluie.
+天氣炎熱，多補水。|Stay hydrated.|水分補給を。|물을 자주 드세요.|Pensez à boire.
+早晚偏涼，帶件外套。|Pack a jacket.|上着を忘れずに。|겉옷을 챙기세요.|Prévoyez une veste.
+今天降雨機率低。|Low chance of rain.|雨の確率は低め。|비 올 확률이 낮아요.|Peu de pluie prévue.
+待連線|Offline|接続待ち|연결 대기|Hors ligne
+尚未取得天氣資料|Waiting for weather|データ待ち|날씨 대기 중|Météo en attente
+尚未更新|Not updated|未更新|업데이트 전|En attente
+更新中|Refreshing|更新中|갱신 중|Actualisation
+更新失敗|Refresh failed|更新失敗|갱신 실패|Échec
+離線|Offline|オフライン|오프라인|Hors ligne
+更新|Update|更新|업데이트|Mise à jour
+降雨機率|Rain chance|降水確率|강수 확률|Risque de pluie
+點選同一天回到即時|Tap again for live weather|再タップで現在へ|다시 눌러 현재 보기|Retouchez pour revenir
+降雨|Rain|降水|강수|Pluie
+體感|Feels|体感|체감|Ressenti
+返回|Back|戻る|뒤로|Retour
+重新整理|Refresh|更新|새로고침|Actualiser
+接下來 24 小時|Next 24 hours|今後24時間|다음 24시간|Prochaines 24 h
+逐時氣溫|Hourly temperature|毎時の気温|시간별 기온|Température horaire
+選擇預報時段|Choose hour|時刻を選択|시간 선택|Choisir une heure
+十天預報|10 days|10日間|10일|10 jours
+低溫|Low|最低|최저|Min
+高溫|High|最高|최고|Max
+資料來源|Source|出典|출처|Source
+當地時間|Local time|現地時間|현지 시간|Heure locale
+溫度|Temperature|気温|기온|Température
+降雨為機率|Rain probability|降水確率|강수 확률|Probabilité de pluie
+資料|Data|データ|데이터|Données
+等待首次連線|Connecting|接続中|연결 중|Connexion
+今日|Today|今日|오늘|Aujourd’hui
+今天|Today|今日|오늘|Aujourd’hui
+連網後按右上角 ↻ 重新整理。|Connect and tap ↻.|接続後に ↻ をタップ。|연결 후 ↻ 탭.|Connectez-vous puis touchez ↻.
+今日待辦|Today’s tasks|今日のタスク|오늘 할 일|Tâches du jour
+待辦清單|Tasks|タスク|할 일|Tâches
+本機儲存|On device|端末に保存|기기에 저장|Sur cet appareil
+本機清單|Local|ローカル|로컬|Local
+待辦內容|Task|タスク|할 일|Tâche
+寫一件想完成的事|Add a task|タスクを入力|할 일 입력|Nouvelle tâche
+新增|Add|追加|추가|Ajouter
+請輸入待辦內容。|Enter a task.|入力してください。|할 일을 입력하세요.|Saisissez une tâche.
+已達 50 項，請先刪除舊項目。|50 tasks. Remove one first.|上限50件。先に削除してください。|50개 한도입니다.|Limite de 50 tâches.
+完成|done|完了|완료|terminé
+桌面優先顯示未完成的項目，最多三項。|Widgets show up to three tasks, unfinished first.|未完了を優先して3件まで表示。|미완료 순으로 최대 3개 표시.|Trois tâches maximum, à faire en premier.
+清單空空的，新增一項吧。|Add your first task.|タスクを追加しましょう。|첫 할 일을 추가하세요.|Ajoutez une tâche.
+刪除|Delete|削除|삭제|Supprimer
+再按一次右側的 ✓ 刪除這項待辦。|Tap ✓ again to delete.|もう一度 ✓ で削除。|✓ 다시 눌러 삭제.|Retouchez ✓ pour supprimer.
+已取消刪除。|Deletion cancelled.|削除をキャンセル。|삭제 취소됨.|Suppression annulée.
+整理勘景照片|Sort photos|写真を整理|사진 정리|Trier les photos
+規劃週末散步路線|Plan a walk|散歩を計画|산책 계획|Prévoir une promenade
+替相機充電|Charge camera|カメラを充電|카메라 충전|Charger la caméra
+點這裡新增待辦|Tap to add|タップして追加|탭하여 추가|Ajouter une tâche
+內建|Built-in|標準|기본|Intégré
+雲端|Cloud|クラウド|클라우드|Cloud
+取消|Cancel|キャンセル|취소|Annuler
+知道了|OK|了解|확인|OK
+圖文|Mixed|画像と文字|혼합|Mixte
+純文字|Text|文字|텍스트|Texte
+純場景|Art|風景|그림|Scène
+極簡浮字|Overlay|重ね表示|오버레이|Superposé
+外觀|Appearance|外観|모양|Apparence
+背景透明度|Transparency|背景の透明度|배경 투명도|Transparence
+小工具外觀|Widget style|ウィジェットの外観|위젯 모양|Style du widget
+標題|Title|タイトル|제목|Titre
+工具列|Toolbar|ツールバー|도구 모음|Barre
+更新時間|Timestamp|更新時刻|갱신 시간|Horodatage
+填滿畫面（置中裁切邊緣）|Fill and crop|中央で切り抜く|화면 채우기|Remplir et recadrer
+原色|Original|元の色|원본|Original
+純黑|Black|黒|검정|Noir
+半透明|Tinted|半透明|반투명|Teinté
+全透明|Clear|透明|투명|Clair
+背景透明度百分比|Transparency percent|透明度の割合|투명도 비율|Transparence en pourcentage
+還原預設|Reset|初期化|초기화|Réinitialiser
+這一格要放什麼？|Choose a widget|作品を選択|위젯 선택|Choisir un widget
+點選作品即可綁定。其他桌面小工具會保留原設定。|Tap to assign just this widget.|この枠の作品を選択してください。|이 위젯에만 적용됩니다.|Touchez une création pour ce widget.
+件待確認|pending|件の確認待ち|개 대기|à vérifier
+目前綁定|Selected|選択中|선택됨|Sélectionné
+無法讀取，請重新匯入。|Unreadable. Reimport.|再読み込みしてください。|다시 가져오세요.|Importez à nouveau.
+請重新匯入|Reimport|再読み込み|다시 가져오기|Réimporter
+作品讀取失敗|Could not load|読み込み失敗|읽기 실패|Échec de lecture
+更新同 ID 的作品？|Update this ID?|同じ ID を更新？|같은 ID 업데이트?|Mettre à jour cet ID ?
+匯入這個作品？|Import this creation?|読み込みますか？|가져올까요?|Importer cette création ?
+網頁會執行本機 JavaScript，請只匯入可信來源。|Runs local JavaScript. Only import trusted files.|JavaScript を実行します。信頼できるファイルのみ読み込んでください。|JavaScript가 실행됩니다. 신뢰하는 파일만 가져오세요.|JavaScript local actif. Importez uniquement des fichiers fiables.
+同 ID 的檔案和已綁定的卡片都會更新。|Updates the file and linked widgets.|ファイルと関連ウィジェットを更新。|파일 및 연결 위젯이 변경됩니다.|Le fichier et les widgets liés seront mis à jour.
+已加入我的作品|Added to library|追加しました|추가됨|Ajouté
+已匯入，請點選作品綁定|Imported. Tap to assign.|読み込み完了。タップして設定|가져왔습니다. 탭하여 지정|Importé. Touchez pour associer
+綁定後每|After binding, every|設定後|연결 후|Après association, toutes les
+分鐘查詢|min, fetch|分ごとに取得|분마다 요청|min, requête
+匯入失敗|Import failed|読み込み失敗|가져오기 실패|Échec de l’import
+請檢查 ZIP 內容與格式|Check file format|形式を確認|형식 확인|Vérifiez le format
+作品無法開啟|Cannot open|開けません|열 수 없음|Ouverture impossible
+切換這格桌面小工具到下一筆|Next item|次へ|다음|Suivant
+刷新桌面資料|Refresh widget|更新|새로고침|Actualiser
+下一筆|Next|次へ|다음|Suivant
+作品已移除|Removed|削除済み|삭제됨|Supprimé
+點此選擇其他作品|Tap to choose|選択する|선택하기|Choisir
+點此重新選擇作品|Tap to rebind|再選択|다시 선택|Réassocier
+連接 GAS 投遞站|Connect to GAS|GAS に接続|GAS 연결|Connexion GAS
+配對後每 30 分鐘檢查一次，作品先下載到手機，經你確認才啟用。|Checks every 30 min. Downloads require approval to activate.|30分ごとに確認。承認後に有効になります。|30분마다 확인합니다. 승인 후 활성화됩니다.|Vérification toutes les 30 min. Activation après accord.
+部署網址|deployment URL|デプロイ URL|배포 URL|URL de déploiement
+一次性配對碼|One-time code|ワンタイムコード|일회용 코드|Code unique
+輸入 GAS 產生的配對碼|Enter GAS code|GAS コードを入力|GAS 코드 입력|Code GAS
+配對並同步|Pair and sync|接続して同期|연결 및 동기화|Associer et synchroniser
+請輸入有效配對碼|Enter a valid code|有効なコードを入力|올바른 코드 입력|Code incorrect
+正在配對|Pairing|接続中|연결 중|Association
+只貼上你信任的部署網址。配對碼只用一次，裝置憑證會加密保存。|Use a trusted URL only. The code works once. Credentials are encrypted.|信頼できる URL のみ使用。コードは使い切りで認証情報は暗号化されます。|신뢰하는 URL만 사용하세요. 일회용 코드이며 인증 정보는 암호화됩니다.|URL fiable uniquement. Code à usage unique et identifiants chiffrés.
+尚未成功同步|Not synced yet|未同期|동기화 전|Pas encore synchronisé
+已更新|Updated|更新済み|업데이트됨|À jour
+件|items|件|개|éléments
+本機作品已保留。|Local files kept.|端末の作品は保持。|로컬 파일 유지.|Fichiers conservés.
+同步中|Syncing|同期中|동기화 중|En cours
+立即同步|Sync now|今すぐ同期|지금 동기화|Synchroniser
+已排入同步|Queued|予約済み|대기 중|En attente
+背景同步|Background sync|バックグラウンド同期|백그라운드 동기화|En arrière-plan
+首次同步後會在這裡顯示作品。|Sync to see creations.|同期後に表示。|동기화하면 표시됩니다.|Synchronisez pour voir les créations.
+投遞站目前沒有作品。|No creations yet.|まだ作品がありません。|작품이 없습니다.|Aucune création.
+雲端作品|Cloud creations|クラウド作品|클라우드 작품|Créations en ligne
+已啟用|Active|有効|활성|Actif
+已略過|Skipped|スキップ済み|건너뜀|Ignoré
+更新待確認|Review update|更新を確認|업데이트 검토|Vérifier la mise à jour
+新作品|New|新作|신규|Nouveau
+裝置識別碼|Device ID|端末 ID|기기 ID|ID appareil
+只從已配對的投遞站讀取。解除後保留已啟用的作品和桌面綁定。|Disconnecting keeps active creations and widgets.|解除後も有効な作品とウィジェットは残ります。|연결 해제 후에도 활성 작품과 위젯은 유지됩니다.|La déconnexion conserve les créations actives et les widgets.
+解除連線|Disconnect|接続解除|연결 해제|Déconnecter
+解除這台手機的連線？|Disconnect this phone?|接続を解除しますか？|연결을 해제할까요?|Déconnecter cet appareil ?
+將停止雲端同步並清除手機憑證和待確認檔案。若要撤銷授權，也請在 GAS 端撤銷此裝置。|Stops sync and removes credentials and pending files. Revoke access separately in GAS.|同期を停止し認証情報と未確認ファイルを削除します。GAS 側でも権限を取り消してください。|동기화 중지 후 인증 정보 및 대기 파일을 삭제합니다. GAS에서도 권한을 취소하세요.|Arrête la synchronisation et efface les identifiants et fichiers en attente. Révoquez aussi l’accès dans GAS.
+解除|Disconnect|解除|해제|Déconnecter
+不設定外部 API|No external API|外部 API なし|외부 API 없음|Sans API externe
+每 |Every |毎 |간격 |Toutes les 
+分鐘讀取|min from|分ごとに取得|분마다 요청|min depuis
+已安裝此版本。|Version installed.|インストール済み。|설치된 버전.|Version installée.
+會取代同 ID 本機作品並保留桌面綁定。|Replaces this ID and keeps widgets. |同じ ID を置き換え、ウィジェットを保持。|동일 ID를 대체하고 위젯은 유지합니다. |Remplace cet ID et conserve les widgets. 
+確認後會加入本機作品庫。|Adds to library. |確認後に追加。|보관함에 추가합니다. |Ajout à la collection. 
+網頁會執行 JavaScript，只啟用可信作品。|Runs JavaScript. Only enable trusted creations.|JavaScript が動作します。信頼できる作品のみ有効にしてください。|JavaScript가 실행됩니다. 신뢰하는 작품만 활성화하세요.|JavaScript actif. Activez uniquement des créations fiables.
+同檔案只改資料時自動更新|Auto-update data only for this file|同一ファイルのデータのみ自動更新|같은 파일의 데이터만 자동 갱신|Actualiser uniquement les données de ce fichier
+儲存設定|Save|保存|저장|Enregistrer
+開啟|Open|開く|열기|Ouvrir
+確認更新|Update|更新|업데이트|Actualiser
+啟用|Enable|有効化|활성화|Activer
+已啟用，可在桌面選擇此作品|Ready for your home screen|ホーム画面で選択可能|홈에서 선택 가능|Disponible sur l’accueil
+略過此版|Skip version|今回はスキップ|이 버전 건너뛰기|Ignorer
+無法讀取待確認作品，請重新同步。|Sync again to review.|再同期してください。|다시 동기화하세요.|Synchronisez à nouveau.
+目前未綁定桌面。|No widgets assigned.|未設定。|연결된 위젯 없음.|Aucun widget lié.
+桌面|Widgets|ホーム|위젯|Widgets
+將顯示重新選擇作品的入口。|will need reassignment.|は再設定が必要です。|다시 선택하세요.|à réassocier.
+會移除已安裝的作品、收藏、資料快取與自動更新授權。雲端原檔與匯入來源保留。本機作品請先確認有備份。|Removes the local copy, favorite, cache and auto-update consent. Source files stay. Back up local work first.|端末の作品、お気に入り、キャッシュ、自動更新許可を削除します。元ファイルは保持。事前にバックアップしてください。|로컬 작품, 즐겨찾기, 캐시, 자동 업데이트 권한이 삭제됩니다. 원본은 유지됩니다. 먼저 백업하세요.|Supprime copie locale, favori, cache et autorisation. Sources conservées. Sauvegardez avant de continuer.
+已從手機移除|Removed|削除済み|삭제됨|Supprimé
+作品失效|Unavailable|無効|사용 불가|Indisponible
+作品剛更新，請重新確認|Changed. Review again.|変更を再確認|변경 사항 재확인|Modifié. Vérifiez à nouveau.
+未能完整移除，請檢查作品庫|Removal incomplete|削除未完了|삭제 미완료|Suppression incomplète
+點圖開詳細頁，再點「◐ 外觀」即可換回圖文。|Tap the art, then ◐ to restore mixed mode.|画像を開き ◐ で元に戻せます。|그림을 누른 후 ◐로 복원.|Touchez l’image puis ◐ pour restaurer.
+左下角保留一行浮字。點圖開詳細頁可再調整。|One line at bottom left. Tap to adjust.|左下に1行表示。タップして調整。|왼쪽 아래 한 줄 표시. 탭하여 조정.|Une ligne en bas à gauche. Touchez pour régler.
+工具列已隱藏，可從 App 的「桌面小工具外觀」調回。|Restore the toolbar in Appearance.|外観でツールバーを復元。|모양에서 도구 모음 복원.|Rétablissez la barre dans Apparence.
+示意桌布 · 設定只套用到這一格|Preview · This widget only|プレビュー · この枠のみ|미리보기 · 이 위젯만|Aperçu · Ce widget uniquement
+無法預覽，請確認作品仍在裝置上|Preview unavailable|プレビュー不可|미리보기 불가|Aperçu indisponible
+收藏|Favorite|お気に入り|즐겨찾기|Favori
+或|or|または|또는|ou
+找不到系統檔案選擇器|File picker unavailable|ファイル選択不可|파일 선택 불가|Sélecteur indisponible
+請用系統檔案選擇器選擇 ZIP。|Choose a ZIP or JSON using Files.|ファイルから ZIP または JSON を選択。|파일에서 ZIP 또는 JSON 선택.|Sélectionnez un ZIP ou JSON.
+儲存失敗，請檢查可用空間。|Save failed. Check storage.|空き容量を確認してください。|저장 공간을 확인하세요.|Vérifiez le stockage.
+我的作品|My library|自分の作品|내 작품|Mes créations
+點選作品可預覽網頁。長按桌面加入「Archipel」，再選作品。|Tap to preview. Add Archipel to your home screen.|タップで確認。ホームに Archipel を追加。|탭하여 미리보기. 홈에 Archipel 추가.|Touchez pour voir. Ajoutez Archipel à l’accueil.
+返回工具箱|Back|戻る|뒤로|Retour
+桌面小工具外觀|Widget appearance|ウィジェットの外観|위젯 모양|Apparence des widgets
+工具列已隱藏|Toolbar hidden|ツールバー非表示|도구 숨김|Barre masquée
+小工具|Widget|ウィジェット|위젯|Widget
+暫時無法讀取，請檢查作品。|Check creation.|作品を確認。|작품 확인.|Vérifiez la création.
+長按桌面空白處，從小工具選單加入 Archipel，再回來調整。|Add Archipel from Widgets first.|先に Archipel を追加。|먼저 위젯을 추가하세요.|Ajoutez Archipel depuis Widgets.
+每一格可獨立設定。若有兩格相同作品，直接點桌面圖片，再點詳細頁的「◐ 外觀」即可選到該格。|Tap a widget and choose ◐ to adjust it separately.|個別に調整するにはウィジェットを開き ◐ をタップ。|위젯을 누르고 ◐로 조정하세요.|Ouvrez un widget et touchez ◐ pour le régler.
+暫時無法切換，請檢查本機作品|Check local file|ファイルを確認|파일 확인|Vérifiez le fichier
+已讀取本機資料|Local data loaded|読み込み済み|불러옴|Données chargées
+下一筆，目前第|Next, currently|次へ、現在|다음, 현재|Suivant, position
+筆，共|of|全|중|sur
+筆|items|件|개|éléments
+支|stems|本|줄기|tiges
+無法讀取裝置憑證，請解除後重新配對。|Credentials unavailable. Pair again.|再接続してください。|다시 연결하세요.|Associez à nouveau.
+無法連線或讀寫檔案，請檢查網路、空間後重試。|Check connection and storage.|接続と空き容量を確認。|네트워크와 저장 공간 확인.|Vérifiez le réseau et le stockage.
+回應格式有誤，請核對 GAS-API.md。|Invalid response. See GAS-API.md.|応答エラー。GAS-API.md を確認。|응답 오류. GAS-API.md 확인.|Réponse invalide. Voir GAS-API.md.
+已配對，請先解除舊連線。|Disconnect first.|先に接続解除。|먼저 연결 해제.|Déconnectez avant de continuer.
+請填入完整的 GAS 正式部署網址，以 /exec 結尾。|Enter the GAS URL ending in /exec.|末尾が /exec の URL を入力。|/exec로 끝나는 URL 입력.|URL GAS terminant par /exec.
+配對碼錯誤或已逾期，請取得新碼。|Invalid or expired code. Get a new one.|新しいコードを取得。|새 코드를 받으세요.|Code incorrect ou expiré.
+回傳的裝置憑證長度不符。|Invalid device token.|認証情報が無効です。|잘못된 기기 인증 정보.|Identifiant incorrect.
+授權無效。請檢查配對碼或重新配對。|Authorization failed. Pair again.|認証失敗。再接続してください。|인증 실패. 다시 연결하세요.|Échec de l’autorisation. Réassociez.
+請求過於頻繁，請稍後再試。|Too many requests. Try later.|しばらくお待ちください。|잠시 후 다시 시도하세요.|Trop de requêtes. Réessayez plus tard.
+清單格式不符、檔案 ID 重複或超過 100 件。|Invalid list, duplicate ID or over 100 files.|形式、ID 重複、100件上限を確認。|형식, 중복 ID, 100개 제한 확인.|Liste incorrecte, ID en double ou plus de 100 fichiers.
+請檢查部署權限，GAS 必須能直接回傳 JSON。|Check deployment. GAS must return JSON.|GAS の JSON 応答を確認。|GAS JSON 응답 확인.|GAS doit renvoyer du JSON.
+作品格式錯誤或使用保留 ID|Invalid file or reserved ID|形式エラーまたは予約 ID|형식 오류 또는 예약 ID|Fichier incorrect ou ID réservé
+雲端作品 ID 重複，請改成不同 ID。|Duplicate ID. Use a unique ID.|重複 ID を変更。|중복 ID 변경.|Changez l’ID en double.
+檔案過大|File too large|ファイルが大きすぎます|파일 크기 초과|Fichier trop volumineux
+版本變動或校驗失敗，請重新同步。|File changed or invalid. Sync again.|再同期してください。|다시 동기화하세요.|Fichier modifié ou invalide. Resynchronisez.
+伺服器無法完成要求，請稍後重試。|Server error. Try later.|サーバーエラー。再試行してください。|서버 오류. 다시 시도하세요.|Erreur serveur. Réessayez.
+分享作品|Share creation|作品を共有|작품 공유|Partager
+分享原始 HTML、資料和 API 網址。請先確認沒有私人內容或金鑰。|Shares original HTML, data and API URLs. Check for private content and keys first.|元の HTML、データ、API URL を共有します。個人情報や鍵を確認してください。|원본 HTML, 데이터 및 API 주소를 공유합니다. 개인정보와 키를 먼저 확인하세요.|Partage du HTML, des données et des URL API. Vérifiez les données privées et clés.
+分享失敗|Unable to share|共有できません|공유 실패|Échec du partage
+繼續|Continue|続ける|계속|Continuer
+複製 AI 創作指令|Copy AI prompt|AI 指示をコピー|AI 프롬프트 복사|Copier la consigne IA
+用我的語言設計一座原創浮島。|Design an original floating island in my language.|私の言語でオリジナルの浮島を作ってください。|내 언어로 독창적인 섬을 만들어 주세요.|Crée une île flottante originale dans ma langue.
+已複製創作指令|Prompt copied|コピーしました|복사 완료|Consigne copiée
+還原體驗島|Restore sample islands|サンプル島を復元|예시 섬 복원|Restaurer les îles
+搜尋城市|Search cities|都市を検索|도시 검색|Rechercher
+搜尋中|Searching|検索中|검색 중|Recherche
+找不到城市或無法連線，可手動填入座標。|No result or offline. Enter coordinates manually.|見つかりません。座標を入力できます。|결과 없음. 좌표를 입력하세요.|Aucun résultat ou hors ligne. Saisissez les coordonnées.
+搜尋會傳送地名給 Open-Meteo，套用後以座標查天氣。也能直接填座標。|Search sends the name to Open-Meteo. Forecasts use coordinates. You can enter coordinates directly.|検索で地名を、予報で座標を Open-Meteo に送信します。座標の直接入力も可能です。|검색 시 지명, 날씨 조회 시 좌표를 Open-Meteo로 보냅니다. 좌표를 직접 입력해도 됩니다.|Open-Meteo reçoit le nom pour la recherche et les coordonnées pour la météo. Saisie manuelle possible.

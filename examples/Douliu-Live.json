@@ -1,0 +1,40 @@
+{
+  "widget": {
+    "version": 1,
+    "id": "douliu_feels",
+    "template": "metric_card",
+    "title": "斗六體感",
+    "icon": "clock",
+    "value": "{{feel}}°",
+    "subtitle": "氣溫 {{temp}}°",
+    "footer": "Open-Meteo",
+    "summary": "台灣當地時間",
+    "details": [
+      "{{time}}",
+      "今日低溫 {{lo}}°",
+      "今日高溫 {{hi}}°",
+      "降雨 {{rain}}%"
+    ],
+    "refresh": {
+      "minutes": 60,
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=23.7094&longitude=120.5433&current=temperature_2m,apparent_temperature,weather_code&hourly=temperature_2m,precipitation_probability&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FTaipei&forecast_days=10",
+      "fields": {
+        "feel": "current.apparent_temperature",
+        "temp": "current.temperature_2m",
+        "time": "current.time",
+        "lo": "daily.temperature_2m_min.0",
+        "hi": "daily.temperature_2m_max.0",
+        "rain": "daily.precipitation_probability_max.0"
+      }
+    }
+  },
+  "data": {
+    "time": "—",
+    "temp": "—",
+    "feel": "—",
+    "lo": "—",
+    "hi": "—",
+    "rain": "—"
+  },
+  "html": "<style>body{background:#111d24;color:#f5fffe;font:18px system-ui;padding:20px}h1{color:#84f2ca}b{display:block;font-size:56px}button{background:#84f2ca;padding:14px;border:0;border-radius:16px;font:inherit}</style><h1>斗六體感</h1><p id=\"time\"></p><b id=\"value\"></b><button>顯示氣溫</button><p id=\"range\"></p><small>Open-Meteo · 台灣時間</small><script>const d=window.SPACE_DATA;let feel=true;const b=document.querySelector(\"button\");function draw(){document.querySelector(\"#value\").textContent=(feel?d.feel:d.temp)+\"°\";b.textContent=feel?\"顯示氣溫\":\"顯示體感\"}b.onclick=()=>{feel=!feel;draw()};draw();document.querySelector(\"#time\").textContent=d.time.replace(\"T\",\" \");document.querySelector(\"#range\").textContent=d.lo+\"° – \"+d.hi+\"°　降雨 \"+d.rain+\"%\";</script>"
+}

@@ -1,0 +1,13 @@
+<resources>
+    <string name="description">각 위젯에 풍경, 수치 또는 목록을 선택하세요.</string>
+    <string name="widget_hint_0"></string>
+    <string name="widget_hint_1">섬</string>
+    <string name="widget_hint_2">날씨</string>
+    <string name="widget_hint_3">할 일</string>
+    <string name="widget_hint_4">＋  ZIP / JSON</string>
+    <string name="widget_hint_5">다음</string>
+    <string name="widget_hint_6">위젯 모양</string>
+    <string name="widget_hint_7">배경 조정</string>
+    <string name="widget_hint_8">배경</string>
+    <string name="widget_hint_9">새로고침</string>
+</resources>

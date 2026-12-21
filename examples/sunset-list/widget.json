@@ -1,0 +1,15 @@
+{
+  "version":1,
+  "id":"sunset",
+  "template":"list_card",
+  "title":"{{place}}勘景 · 模擬",
+  "icon":"star",
+  "rows":[
+    {"text":"{{arrive}}   抵達取景","target":"#arrive"},
+    {"text":"{{time}}   日落剪影","target":"#sunset"},
+    {"text":"{{blue}}   藍調時刻","target":"#blue"}
+  ],
+  "background":"#282348",
+  "text":"#F4F0FF",
+  "accent":"#FFCC92"
+}

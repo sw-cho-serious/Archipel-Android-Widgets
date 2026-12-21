@@ -1,0 +1,1872 @@
+{
+  "widget": {
+    "version": 1,
+    "id": "archipel_starport",
+    "template": "scene_card",
+    "title": "星港觀測站",
+    "status": "{{_battery}}% · {{_temperature}}°C",
+    "footer": "RH {{_humidity}}% · {{_weather_age_minutes}} min",
+    "scene": {
+      "kind": "layers",
+      "layers": [
+        {
+          "shape": "circle",
+          "color": "#22FFD598",
+          "points": [
+            365,
+            216,
+            194
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#192667A3",
+          "points": [
+            365,
+            216,
+            194
+          ],
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#FFCA74",
+          "points": [
+            519,
+            117,
+            49
+          ],
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": false
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#FFECB0",
+          "points": [
+            519,
+            117,
+            46
+          ],
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#26395A",
+          "points": [
+            501,
+            103,
+            43
+          ],
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFCE2",
+          "points": [
+            120,
+            127,
+            132,
+            127
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#FFFCE2",
+          "points": [
+            126,
+            121,
+            126,
+            133
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#FFFCE2",
+          "points": [
+            196,
+            78,
+            208,
+            78
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#FFFCE2",
+          "points": [
+            202,
+            72,
+            202,
+            84
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#FFFCE2",
+          "points": [
+            429,
+            52,
+            441,
+            52
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#FFFCE2",
+          "points": [
+            435,
+            46,
+            435,
+            58
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#FFFCE2",
+          "points": [
+            587,
+            180,
+            599,
+            180
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#FFFCE2",
+          "points": [
+            593,
+            174,
+            593,
+            186
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#FFFCE2",
+          "points": [
+            560,
+            78,
+            572,
+            78
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#FFFCE2",
+          "points": [
+            566,
+            72,
+            566,
+            84
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#FFFCE2",
+          "points": [
+            144,
+            215,
+            156,
+            215
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#FFFCE2",
+          "points": [
+            150,
+            209,
+            150,
+            221
+          ],
+          "width": 3
+        },
+        {
+          "shape": "circle",
+          "color": "#D3E7F4",
+          "points": [
+            102,
+            184,
+            15
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#D3E7F4",
+          "points": [
+            130,
+            174,
+            25
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#D3E7F4",
+          "points": [
+            158,
+            180,
+            19
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#D3E7F4",
+          "points": [
+            177,
+            184,
+            13
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#D3E7F4",
+          "points": [
+            100,
+            184,
+            80,
+            13
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#D3E7F4",
+          "points": [
+            526,
+            226,
+            15
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#D3E7F4",
+          "points": [
+            554,
+            216,
+            25
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#D3E7F4",
+          "points": [
+            582,
+            222,
+            19
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#D3E7F4",
+          "points": [
+            601,
+            226,
+            13
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#D3E7F4",
+          "points": [
+            524,
+            226,
+            80,
+            13
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#D3E7F4",
+          "points": [
+            145,
+            345,
+            15
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#D3E7F4",
+          "points": [
+            173,
+            335,
+            25
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#D3E7F4",
+          "points": [
+            201,
+            341,
+            19
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#D3E7F4",
+          "points": [
+            220,
+            345,
+            13
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#D3E7F4",
+          "points": [
+            143,
+            345,
+            80,
+            13
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#28354F",
+          "points": [
+            84,
+            315,
+            636,
+            315,
+            514,
+            393,
+            410,
+            407,
+            359,
+            478,
+            302,
+            410,
+            184,
+            384
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#476887",
+          "points": [
+            84,
+            315,
+            313,
+            329,
+            302,
+            410,
+            184,
+            384
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#364A69",
+          "points": [
+            410,
+            407,
+            440,
+            319,
+            636,
+            315
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#152337",
+          "points": [
+            216,
+            340,
+            302,
+            410,
+            355,
+            341
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#65C5B3",
+          "points": [
+            84,
+            315,
+            204,
+            277,
+            534,
+            277,
+            636,
+            315,
+            525,
+            342,
+            206,
+            342
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#F4C994",
+          "points": [
+            84,
+            315,
+            206,
+            342,
+            525,
+            342,
+            636,
+            315,
+            525,
+            352,
+            206,
+            352
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#654739",
+          "points": [
+            162,
+            280,
+            8,
+            33
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#214757",
+          "points": [
+            142.6,
+            299,
+            166,
+            263.0,
+            189.4,
+            299
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#226162",
+          "points": [
+            142.6,
+            284,
+            166,
+            248.0,
+            189.4,
+            284
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#388477",
+          "points": [
+            142.6,
+            269,
+            166,
+            233.0,
+            189.4,
+            269
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#654739",
+          "points": [
+            211,
+            266,
+            8,
+            33
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#214757",
+          "points": [
+            181.72,
+            285,
+            215,
+            233.8,
+            248.28,
+            285
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#226162",
+          "points": [
+            181.72,
+            264,
+            215,
+            212.8,
+            248.28,
+            264
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#388477",
+          "points": [
+            181.72,
+            243,
+            215,
+            191.8,
+            248.28,
+            243
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#654739",
+          "points": [
+            252,
+            279,
+            8,
+            33
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#214757",
+          "points": [
+            231.04,
+            298,
+            256,
+            259.6,
+            280.96,
+            298
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#226162",
+          "points": [
+            231.04,
+            282,
+            256,
+            243.6,
+            280.96,
+            282
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#388477",
+          "points": [
+            231.04,
+            266,
+            256,
+            227.6,
+            280.96,
+            266
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#654739",
+          "points": [
+            506,
+            281,
+            8,
+            33
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#214757",
+          "points": [
+            484.0,
+            300,
+            510,
+            260.0,
+            536.0,
+            300
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#226162",
+          "points": [
+            484.0,
+            284,
+            510,
+            244.0,
+            536.0,
+            284
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#388477",
+          "points": [
+            484.0,
+            267,
+            510,
+            227.0,
+            536.0,
+            267
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#654739",
+          "points": [
+            547,
+            283,
+            8,
+            33
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#214757",
+          "points": [
+            532.28,
+            302,
+            551,
+            273.2,
+            569.72,
+            302
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#226162",
+          "points": [
+            532.28,
+            290,
+            551,
+            261.2,
+            569.72,
+            290
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#388477",
+          "points": [
+            532.28,
+            278,
+            551,
+            249.2,
+            569.72,
+            278
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#F6D79B",
+          "points": [
+            282,
+            212,
+            157,
+            108
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#D99B6B",
+          "points": [
+            384,
+            212,
+            55,
+            108
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#164469",
+          "points": [
+            360,
+            206,
+            80
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#2E8091",
+          "points": [
+            348,
+            202,
+            70
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#60C7C1",
+          "points": [
+            288,
+            199,
+            314,
+            152,
+            356,
+            128,
+            327,
+            176,
+            319,
+            199
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#142E4B",
+          "points": [
+            269,
+            201,
+            182,
+            17
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#F4AA56",
+          "points": [
+            269,
+            215,
+            182,
+            5
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#F9B556",
+          "points": [
+            360,
+            127,
+            360,
+            56
+          ],
+          "width": 5
+        },
+        {
+          "shape": "polygon",
+          "color": "#FF7043",
+          "points": [
+            363,
+            58,
+            427,
+            73,
+            363,
+            93
+          ],
+          "when": [
+            {
+              "field": "_event_active",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#FEC76A",
+          "points": [
+            360,
+            126,
+            9
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#143752",
+          "points": [
+            338,
+            259,
+            38,
+            61
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#143752",
+          "points": [
+            357,
+            263,
+            19
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#234461",
+          "points": [
+            302,
+            239,
+            22,
+            36
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#FFE397",
+          "points": [
+            302,
+            239,
+            22,
+            36
+          ],
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#925F4C",
+          "points": [
+            313,
+            239,
+            313,
+            276
+          ],
+          "width": 3
+        },
+        {
+          "shape": "rect",
+          "color": "#234461",
+          "points": [
+            395,
+            239,
+            22,
+            36
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#FFE397",
+          "points": [
+            395,
+            239,
+            22,
+            36
+          ],
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#925F4C",
+          "points": [
+            406,
+            239,
+            406,
+            276
+          ],
+          "width": 3
+        },
+        {
+          "shape": "rect",
+          "color": "#F6EACE",
+          "points": [
+            332,
+            317,
+            52,
+            4
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#F6EACE",
+          "points": [
+            327,
+            323,
+            62,
+            4
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#F6EACE",
+          "points": [
+            322,
+            329,
+            72,
+            4
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#F6EACE",
+          "points": [
+            317,
+            335,
+            82,
+            4
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#D6AE71",
+          "points": [
+            192,
+            355,
+            192,
+            401
+          ],
+          "width": 3
+        },
+        {
+          "shape": "circle",
+          "color": "#FFDFA6",
+          "points": [
+            192,
+            402,
+            5
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#D6AE71",
+          "points": [
+            518,
+            355,
+            518,
+            401
+          ],
+          "width": 3
+        },
+        {
+          "shape": "circle",
+          "color": "#FFDFA6",
+          "points": [
+            518,
+            402,
+            5
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#446DFFE2",
+          "points": [
+            359,
+            416,
+            65
+          ],
+          "when": [
+            {
+              "field": "_charging",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#3BBEA7",
+          "points": [
+            321,
+            379,
+            396,
+            379,
+            359,
+            470
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#A8FFF1",
+          "points": [
+            321,
+            379,
+            360,
+            379,
+            359,
+            470
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#FFFFFF",
+          "points": [
+            360,
+            366,
+            344,
+            403,
+            360,
+            403,
+            352,
+            433,
+            381,
+            392,
+            366,
+            392
+          ],
+          "when": [
+            {
+              "field": "_charging",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#141F30",
+          "points": [
+            314,
+            359,
+            16,
+            8
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#8FFEDA",
+          "points": [
+            314,
+            359,
+            16,
+            8
+          ],
+          "when": [
+            {
+              "field": "_battery",
+              "op": "gt",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#141F30",
+          "points": [
+            333,
+            359,
+            16,
+            8
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#8FFEDA",
+          "points": [
+            333,
+            359,
+            16,
+            8
+          ],
+          "when": [
+            {
+              "field": "_battery",
+              "op": "gt",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#141F30",
+          "points": [
+            352,
+            359,
+            16,
+            8
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#8FFEDA",
+          "points": [
+            352,
+            359,
+            16,
+            8
+          ],
+          "when": [
+            {
+              "field": "_battery",
+              "op": "gt",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#141F30",
+          "points": [
+            371,
+            359,
+            16,
+            8
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#8FFEDA",
+          "points": [
+            371,
+            359,
+            16,
+            8
+          ],
+          "when": [
+            {
+              "field": "_battery",
+              "op": "gt",
+              "value": 60
+            }
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#141F30",
+          "points": [
+            390,
+            359,
+            16,
+            8
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#8FFEDA",
+          "points": [
+            390,
+            359,
+            16,
+            8
+          ],
+          "when": [
+            {
+              "field": "_battery",
+              "op": "gt",
+              "value": 80
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#FF7148",
+          "points": [
+            260,
+            299,
+            10
+          ],
+          "when": [
+            {
+              "field": "_battery",
+              "op": "lt",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            102,
+            48,
+            92,
+            70
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            181,
+            161,
+            171,
+            183
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            260,
+            274,
+            250,
+            296
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            339,
+            129,
+            329,
+            151
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            418,
+            242,
+            408,
+            264
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            497,
+            97,
+            487,
+            119
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            576,
+            210,
+            566,
+            232
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            125,
+            65,
+            115,
+            87
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            204,
+            178,
+            194,
+            200
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            283,
+            291,
+            273,
+            313
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            362,
+            146,
+            352,
+            168
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            441,
+            259,
+            431,
+            281
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            520,
+            114,
+            510,
+            136
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            599,
+            227,
+            589,
+            249
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            148,
+            82,
+            138,
+            104
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            227,
+            195,
+            217,
+            217
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            306,
+            50,
+            296,
+            72
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            385,
+            163,
+            375,
+            185
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            464,
+            276,
+            454,
+            298
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            543,
+            131,
+            533,
+            153
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            622,
+            244,
+            612,
+            266
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            171,
+            99,
+            161,
+            121
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            250,
+            212,
+            240,
+            234
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            329,
+            67,
+            319,
+            89
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "line",
+          "color": "#B9DBF6FF",
+          "points": [
+            408,
+            180,
+            398,
+            202
+          ],
+          "when": [
+            {
+              "field": "_rain",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": false
+            }
+          ],
+          "width": 3
+        },
+        {
+          "shape": "circle",
+          "color": "#FFBE61",
+          "points": [
+            228,
+            331,
+            4
+          ],
+          "when": [
+            {
+              "field": "_holiday",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#FFBE61",
+          "points": [
+            240,
+            331,
+            4
+          ],
+          "when": [
+            {
+              "field": "_holiday",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#FFBE61",
+          "points": [
+            252,
+            331,
+            4
+          ],
+          "when": [
+            {
+              "field": "_holiday",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#FFBE61",
+          "points": [
+            264,
+            331,
+            4
+          ],
+          "when": [
+            {
+              "field": "_holiday",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#FFBE61",
+          "points": [
+            276,
+            331,
+            4
+          ],
+          "when": [
+            {
+              "field": "_holiday",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#FFAA88",
+          "points": [
+            475,
+            296,
+            10
+          ],
+          "when": [
+            {
+              "field": "_weather_stale",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "background": "#152840",
+    "accent": "#90FFE0",
+    "display_mode": "mixed",
+    "i18n": {
+      "en": "Starport Observatory",
+      "zh-Hant": "星港觀測站",
+      "fr": "Observatoire stellaire",
+      "ko": "별빛 관측소",
+      "ja": "星港観測所"
+    }
+  },
+  "data": {
+    "updated_at": "",
+    "event_ttl_minutes": 60
+  },
+  "html": "<!doctype html><style>body{font:18px/1.7 system-ui;background:#0b172e;color:#edf4ff;padding:9%}small{color:#6cead5;letter-spacing:.2em}h1{line-height:1.15}</style><small>✦ ARCHIPEL</small><h1></h1><p></p><script>\nconst lang=window.ARCHIPEL_LANG||'en',titles={\"en\": \"Starport Observatory\", \"zh-Hant\": \"星港觀測站\", \"fr\": \"Observatoire stellaire\", \"ko\": \"별빛 관측소\", \"ja\": \"星港観測所\"},notes={\"en\":\"Plug in your phone and refresh the widget. Watch for the crystal to glow.\",\"zh-Hant\":\"插上充電線，重新整理桌面小工具，看看水晶的變化。\",\"ja\":\"充電してウィジェットを更新し、結晶を見てみましょう。\",\"ko\":\"충전기를 연결하고 위젯을 새로고침하여 수정을 확인하세요.\",\"fr\":\"Branchez le téléphone puis actualisez le widget pour voir le cristal briller.\"};\ndocument.documentElement.lang=lang;document.querySelector('h1').textContent=titles[lang];document.querySelector('p').textContent=notes[lang]</script>"
+}

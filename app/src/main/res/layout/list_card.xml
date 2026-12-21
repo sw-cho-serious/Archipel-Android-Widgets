@@ -1,0 +1,38 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/surface" android:layout_width="match_parent" android:layout_height="match_parent">
+ <ImageView android:id="@+id/panel" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/panel" android:scaleType="fitXY"/>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:paddingLeft="14dp" android:paddingRight="12dp" android:paddingTop="6dp" android:paddingBottom="6dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.15" android:id="@+id/controlRow" android:orientation="horizontal">
+<TextView android:shadowColor="#DC000000" android:shadowRadius="3" android:shadowDy="1" android:id="@+id/heading" android:text="✦  Archipel" android:textSize="16sp" android:textColor="#84F2CA"
+ android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" android:gravity="center_vertical"
+ android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:textStyle="bold"/>
+<TextView android:shadowColor="#DC000000" android:shadowRadius="3" android:shadowDy="1" android:id="@+id/badge" android:text="@string/widget_hint_0" android:textSize="12sp" android:textColor="#84F2CA"
+ android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" android:gravity="center_vertical"
+ android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="0" android:paddingLeft="7dp" android:paddingRight="7dp" android:background="@drawable/chip"/>
+<TextView android:id="@+id/nextPage" android:text="›" android:textSize="25sp" android:textStyle="bold"
+ android:visibility="gone" android:includeFontPadding="false" android:gravity="center" android:contentDescription="@string/widget_hint_5"
+ android:shadowColor="#DC000000" android:shadowRadius="3" android:shadowDy="1"
+ android:layout_width="36dp" android:layout_height="match_parent"/>
+<TextView android:shadowColor="#DC000000" android:shadowRadius="3" android:shadowDy="1" android:id="@+id/styleButton" android:text="◐" android:textSize="18sp" android:textColor="#FFFFFF"
+ android:includeFontPadding="false" android:gravity="center" android:contentDescription="@string/widget_hint_7"
+ android:layout_width="36dp" android:layout_height="match_parent"/>
+<TextView android:shadowColor="#DC000000" android:shadowRadius="3" android:shadowDy="1" android:id="@+id/reload" android:text="↻" android:textSize="21sp" android:textColor="#F6FAFF"
+ android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" android:gravity="center_vertical"
+ android:layout_width="38dp" android:layout_height="match_parent" android:layout_weight="0" android:contentDescription="@string/widget_hint_9" android:paddingLeft="10dp"/>
+</LinearLayout>
+<TextView android:shadowColor="#DC000000" android:shadowRadius="3" android:shadowDy="1" android:id="@+id/one" android:text="@string/widget_hint_1" android:textSize="14sp" android:textColor="#F6FAFF"
+ android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" android:gravity="center_vertical"
+ android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+<TextView android:shadowColor="#DC000000" android:shadowRadius="3" android:shadowDy="1" android:id="@+id/two" android:text="@string/widget_hint_2" android:textSize="14sp" android:textColor="#F6FAFF"
+ android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" android:gravity="center_vertical"
+ android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+<TextView android:shadowColor="#DC000000" android:shadowRadius="3" android:shadowDy="1" android:id="@+id/three" android:text="@string/widget_hint_3" android:textSize="14sp" android:textColor="#F6FAFF"
+ android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" android:gravity="center_vertical"
+ android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+<TextView android:shadowColor="#DC000000" android:shadowRadius="3" android:shadowDy="1" android:id="@+id/four" android:text="@string/widget_hint_4" android:textSize="14sp" android:textColor="#F6FAFF"
+ android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" android:gravity="center_vertical"
+ android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+<TextView android:shadowColor="#DC000000" android:shadowRadius="3" android:shadowDy="1" android:id="@+id/stamp" android:text="" android:textSize="11sp" android:textColor="#D7EDFA"
+ android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" android:gravity="center_vertical"
+ android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.8" android:visibility="gone"/>
+</LinearLayout>
+</FrameLayout>

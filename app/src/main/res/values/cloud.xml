@@ -1,0 +1,12 @@
+<resources>
+    <style name="CloudTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FAFAF8</item>
+        <item name="android:colorAccent">#214DD7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FAFAF8</item>
+        <item name="android:alertDialogTheme">@style/CloudDialog</item>
+    </style>
+    <style name="CloudDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#214DD7</item>
+    </style>
+</resources>

@@ -1,0 +1,1 @@
+{"version":1,"id":"tasks","template":"list_card","title":"今日待辦","badge":"{{done}}/{{total}} 完成","rows":["{{a}}","{{b}}","{{c}}"],"icon":"check","accent":"#D6BDFF","background":"#231E39","text":"#FAF8FF"}

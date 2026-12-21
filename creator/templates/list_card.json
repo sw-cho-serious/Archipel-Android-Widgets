@@ -1,0 +1,39 @@
+{
+  "widget": {
+    "version": 1,
+    "id": "starter_list_card",
+    "template": "list_card",
+    "title": "{{place}}勘景 · 模擬",
+    "icon": "star",
+    "rows": [
+      {
+        "text": "{{arrive}}   抵達取景",
+        "target": "#arrive"
+      },
+      {
+        "text": "{{time}}   日落剪影",
+        "target": "#sunset"
+      },
+      {
+        "text": "{{blue}}   藍調時刻",
+        "target": "#blue"
+      }
+    ],
+    "background": "#282348",
+    "text": "#F4F0FF",
+    "accent": "#FFCC92"
+  },
+  "data": {
+    "place": "高雄",
+    "time": "17:31",
+    "arrive": "17:01",
+    "blue": "17:51",
+    "tip": "逆光剪影",
+    "notes": [
+      "面向西邊找有層次的樹影。",
+      "試著讓人物站在天空與地面的交界。",
+      "日落後先別收相機，等天空轉成深藍。"
+    ]
+  },
+  "html": "<!doctype html><html lang=\"zh-Hant\"><head><meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>日落勘景</title>\n<style>\n*{box-sizing:border-box}body{margin:0;background:#241927;color:#fff0de;font:16px/1.65 system-ui,sans-serif}\nmain{max-width:540px;margin:auto;padding:22px}\nheader{display:flex;justify-content:space-between;font-size:13px;letter-spacing:2px;color:#ffc18b}\nh1{font-size:31px;margin:12px 0 20px}\nfigure{margin:0;overflow:hidden;position:relative;border-radius:26px;background:linear-gradient(#644d7d,#f78864 60%,#ffd087 84%)}\nsvg{width:100%;display:block}#time{position:absolute;top:10%;left:7%;font-size:clamp(32px,13vw,58px);font-weight:650;line-height:1}\n#stage{position:absolute;top:36%;left:8%;letter-spacing:4px;font-size:13px}\nnav{display:flex;gap:6px;margin:18px 0}\nbutton{flex:1;border-radius:15px;border:0;background:#402e43;color:inherit;padding:12px 3px;font:inherit}\nbutton[aria-pressed=true]{background:#ffc18b;color:#382033}\n#tip{min-height:96px;font-size:18px}\nsection{padding:22px 0;border-top:1px solid #584152}\nb{color:#ffc18b}\np{margin:8px 0;color:#e7d4e4}\nsmall{font-size:13px;color:#c9adc5}\n</style></head><body><main>\n<header>FIELD NOTES  /  01 <span>離線模擬</span></header>\n<h1 id=\"place\"></h1>\n<figure id=\"scene\">\n<svg viewBox=\"0 0 350 230\" aria-hidden=\"true\">\n<circle id=\"halo\" cx=\"245\" cy=\"117\" r=\"81\" fill=\"#ffdc91\" opacity=\".16\"/>\n<circle id=\"sun\" cx=\"245\" cy=\"117\" r=\"52\" fill=\"#ffe097\"/>\n<path fill=\"#9d5766\" d=\"M0 174L42 135L82 147L151 118L224 159L267 143L350 162V230H0Z\"/>\n<path fill=\"#643958\" d=\"M0 159L59 150L128 181L199 157L251 170L350 125V230H0Z\"/>\n<path fill=\"#3e2947\" d=\"M0 150Q73 172 179 181T350 161V230H0Z\"/>\n<path fill=\"#25192e\" d=\"M0 181Q80 197 151 195T350 180V230H0ZM72 198L77 141L82 198ZM47 154L77 97L105 154ZM58 132L77 84L96 132ZM100 198L104 156L108 198ZM82 173L104 121L125 173Z\"/>\n</svg><div id=\"time\"></div><div id=\"stage\"></div></figure>\n<nav><button>抵達</button><button>日落</button><button>藍調</button></nav>\n<div id=\"tip\"></div>\n<div id=\"steps\"></div>\n<small>時間為示範資料，切換時段只影響這個頁面。</small>\n</main><script>\nconst data=window.SPACE_DATA, $=id=>document.getElementById(id);\n$('place').textContent=data.place+' · 日落勘景';\nconst keys=['arrive','time','blue'], buttons=Array.from(document.querySelectorAll('button'));\nfunction select(i){\n $('time').textContent=data[keys[i]];\n $('stage').textContent=buttons[i].textContent;\n $('tip').textContent=data.notes[i];\n $('sun').setAttribute('cy',[70,117,200][i]);\n $('halo').setAttribute('cy',[70,117,200][i]);\n $('scene').style.background=['linear-gradient(#6887a3,#ffbd83 65%)','','linear-gradient(#152752,#7664a2 60%,#ff9674)'][i];\n buttons.forEach((b,n)=>b.setAttribute('aria-pressed',i===n));\n}\nbuttons.forEach((b,i)=>{\n b.onclick=()=>select(i);\n const section=document.createElement('section'),label=document.createElement('b'),note=document.createElement('p');\n section.id=keys[i]; if(i===1)section.id='sunset';\n label.textContent=data[keys[i]]+'  /  '+b.textContent;\n note.textContent=data.notes[i];section.appendChild(label);section.appendChild(note);$('steps').appendChild(section);\n});\nselect(1);\n</script></body></html>\n"
+}

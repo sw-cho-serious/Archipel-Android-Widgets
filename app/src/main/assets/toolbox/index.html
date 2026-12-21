@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Archipel</title><style>/*STYLE*/
+</style><style>
+body{--ink:#f4fffc;--tile:#20333c;--muted:#c5d8dc}
+nav{border-radius:22px;background:var(--tile);overflow:hidden;margin:20px auto 10px}
+nav button{display:flex;width:100%;gap:12px;align-items:center;text-align:left;padding:18px 16px;border-bottom:1px solid #ffffff19}
+nav i{font-size:13px;color:var(--accent);font-style:normal}
+nav strong{flex:1}nav button[aria-pressed=true]{background:#295650}
+#detail button{color:var(--accent)}#detail p{margin-top:6px}
+#library{width:100%;background:var(--accent);color:#102f2b;font-weight:bold;border-radius:15px;margin:14px 0;padding:12px}
+.row button{flex:1;border-radius:14px;background:var(--tile);font-size:15px}
+#cloud{display:flex;align-items:center;width:100%;border:1px solid #406861;border-radius:18px;background:linear-gradient(120deg,#213e42,#153337);padding:15px 16px;text-align:left;gap:14px;margin-bottom:24px}
+#cloud div{flex:1}#cloud small{display:block;color:#acd9cd}
+#cloud svg{width:36px;color:var(--accent)}
+#appearance{display:flex;align-items:center;width:100%;text-align:left;background:#233c46;color:#f0fcff;padding:14px 16px;border:1px solid #406470;border-radius:18px;margin:10px 0;gap:14px}
+#appearance small{color:#bcd8dd;display:block}#appearance span{font-size:26px;color:var(--accent)}#appearance div{flex:1}
+</style></head>
+<body data-room="toolbox"><main>
+<header><button id="back" aria-label="返回">‹</button><b>Archipel</b><span>V1.0 RC3</span></header>
+<script>/*COMMON*/</script>
+<button id="cloud" onclick="send('cloud')">
+<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 30a8 8 0 0 1-1-16 11 11 0 0 1 21 3 7 7 0 0 1-1 13M21 19v15m-5-5 5 5 5-5"/></svg>
+<div><strong>雲端作品庫</strong><small id="sync"></small></div>›</button>
+<button id="appearance" onclick="send('appearance')"><span>◐</span><div><strong>桌面小工具外觀</strong><small>切換顯示模式、透明度或找回工具列</small></div>›</button>
+<div class="kicker">ARCHIPEL  /  最近更新</div>
+<div class="row"><h1>我的房間</h1><span class="badge" id="count"></span></div>
+<nav id="list"></nav>
+<section class="card" id="detail" hidden><h2 id="name"></h2><p class="muted">這間房保留第一版的測試網址。</p><button id="visit"></button></section>
+<button id="library" onclick="send('library')">＋　匯入作品 ZIP / JSON</button>
+<div class="row"><button onclick="send('open','weather')">斗六即時天氣</button><button onclick="send('open','tasks')">今日待辦</button></div>
+<details class="card"><summary>加入 Android 桌面</summary><p class="muted">長按桌面空白處，選小工具，拖出「Archipel」後選作品。重複拖曳即可再加一格。</p></details>
+<script>
+function updateCloud(connected,pending){
+ $('sync').textContent=connected?(pending?pending+' 件作品待確認':'已配對 · 查看同步狀態'):'連接你的 GAS 投遞站';
+}
+function render(d){
+ updateCloud(d.connected,d.pending);
+ $('count').textContent='今日新增 '+d.added+' 間';
+ $('list').textContent='';
+ const names=[d.a,d.b,d.c],ids=['photo','map','radar'];
+ function select(i){
+  const ext=['com','org','net'][i];
+  $('detail').hidden=false;$('name').textContent=names[i];
+  $('visit').textContent='用瀏覽器開啟 example.'+ext+' ↗';
+  $('visit').onclick=()=>send('example',ext);
+  Array.from($('list').children).forEach((b,k)=>b.setAttribute('aria-pressed',i===k));
+ }
+ names.forEach((n,i)=>{
+  const b=document.createElement('button');b.innerHTML='<i>0'+(i+1)+'</i><strong></strong> ↗';
+  b.querySelector('strong').textContent=n;b.onclick=()=>select(i);$('list').appendChild(b);
+ });
+ if(ids.includes(d.section)) select(ids.indexOf(d.section));
+}
+update('__DATA__');
+</script></main></body></html>

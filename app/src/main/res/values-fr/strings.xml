@@ -1,0 +1,13 @@
+<resources>
+    <string name="description">Choisissez une scène, une mesure ou une liste par widget.</string>
+    <string name="widget_hint_0"></string>
+    <string name="widget_hint_1">Îles</string>
+    <string name="widget_hint_2">Météo</string>
+    <string name="widget_hint_3">Tâches</string>
+    <string name="widget_hint_4">＋  ZIP / JSON</string>
+    <string name="widget_hint_5">Suivant</string>
+    <string name="widget_hint_6">Apparence</string>
+    <string name="widget_hint_7">Ajuster le fond</string>
+    <string name="widget_hint_8">Fond</string>
+    <string name="widget_hint_9">Actualiser</string>
+</resources>

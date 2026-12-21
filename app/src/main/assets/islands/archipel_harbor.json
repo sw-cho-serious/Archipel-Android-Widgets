@@ -1,0 +1,1083 @@
+{
+  "widget": {
+    "id": "archipel_harbor",
+    "version": 1,
+    "template": "scene_card",
+    "display_mode": "art",
+    "title": "Lantern Harbor",
+    "i18n": {
+      "en": "Lantern Harbor",
+      "zh-Hant": "白水湖燈港",
+      "ja": "灯台の港",
+      "ko": "등대 항구",
+      "fr": "Port des lanternes"
+    },
+    "background": "#14243D",
+    "accent": "#8AEBD5",
+    "scene": {
+      "kind": "layers",
+      "layers": [
+        {
+          "shape": "circle",
+          "color": "#32FFD67A",
+          "points": [
+            532,
+            99,
+            71
+          ],
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": false
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#FFCF69",
+          "points": [
+            532,
+            99,
+            46
+          ],
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": false
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#29B4DEFF",
+          "points": [
+            532,
+            99,
+            63
+          ],
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#FFF2CC",
+          "points": [
+            532,
+            99,
+            39
+          ],
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFAD9",
+          "points": [
+            110,
+            125,
+            120,
+            125
+          ],
+          "width": 3,
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFAD9",
+          "points": [
+            115,
+            119,
+            115,
+            131
+          ],
+          "width": 3,
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFAD9",
+          "points": [
+            274,
+            58,
+            284,
+            58
+          ],
+          "width": 3,
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFAD9",
+          "points": [
+            279,
+            52,
+            279,
+            64
+          ],
+          "width": 3,
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFAD9",
+          "points": [
+            466,
+            69,
+            476,
+            69
+          ],
+          "width": 3,
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFAD9",
+          "points": [
+            471,
+            63,
+            471,
+            75
+          ],
+          "width": 3,
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFAD9",
+          "points": [
+            597,
+            162,
+            607,
+            162
+          ],
+          "width": 3,
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFAD9",
+          "points": [
+            602,
+            156,
+            602,
+            168
+          ],
+          "width": 3,
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFAD9",
+          "points": [
+            174,
+            81,
+            184,
+            81
+          ],
+          "width": 3,
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFAD9",
+          "points": [
+            179,
+            75,
+            179,
+            87
+          ],
+          "width": 3,
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFAD9",
+          "points": [
+            395,
+            104,
+            405,
+            104
+          ],
+          "width": 3,
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFFAD9",
+          "points": [
+            400,
+            98,
+            400,
+            110
+          ],
+          "width": 3,
+          "scope": "widget",
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#96D7E9FA",
+          "points": [
+            101,
+            175,
+            16
+          ],
+          "scope": "widget"
+        },
+        {
+          "shape": "circle",
+          "color": "#96D7E9FA",
+          "points": [
+            123,
+            166,
+            24
+          ],
+          "scope": "widget"
+        },
+        {
+          "shape": "circle",
+          "color": "#96D7E9FA",
+          "points": [
+            149,
+            175,
+            16
+          ],
+          "scope": "widget"
+        },
+        {
+          "shape": "rect",
+          "color": "#96D7E9FA",
+          "points": [
+            94,
+            175,
+            64,
+            13
+          ],
+          "scope": "widget"
+        },
+        {
+          "shape": "circle",
+          "color": "#96D7E9FA",
+          "points": [
+            510,
+            135,
+            16
+          ],
+          "scope": "widget"
+        },
+        {
+          "shape": "circle",
+          "color": "#96D7E9FA",
+          "points": [
+            532,
+            126,
+            24
+          ],
+          "scope": "widget"
+        },
+        {
+          "shape": "circle",
+          "color": "#96D7E9FA",
+          "points": [
+            558,
+            135,
+            16
+          ],
+          "scope": "widget"
+        },
+        {
+          "shape": "rect",
+          "color": "#96D7E9FA",
+          "points": [
+            503,
+            135,
+            64,
+            13
+          ],
+          "scope": "widget"
+        },
+        {
+          "shape": "polygon",
+          "color": "#233451",
+          "points": [
+            57,
+            314,
+            663,
+            314,
+            546,
+            397,
+            420,
+            426,
+            285,
+            426,
+            154,
+            397
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#384F72",
+          "points": [
+            57,
+            314,
+            248,
+            328,
+            154,
+            397
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#4D6687",
+          "points": [
+            154,
+            397,
+            248,
+            328,
+            285,
+            426
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#14233C",
+          "points": [
+            248,
+            328,
+            457,
+            328,
+            360,
+            418
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#426082",
+          "points": [
+            457,
+            328,
+            663,
+            314,
+            546,
+            397
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#182942",
+          "points": [
+            546,
+            397,
+            457,
+            328,
+            420,
+            426
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#61EAD6",
+          "points": [
+            318,
+            411,
+            360,
+            371,
+            402,
+            411,
+            360,
+            481
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#B1FFF1",
+          "points": [
+            318,
+            411,
+            360,
+            371,
+            351,
+            411
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#1AA4AC",
+          "points": [
+            318,
+            411,
+            351,
+            411,
+            360,
+            481
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#15BDBC",
+          "points": [
+            402,
+            411,
+            372,
+            411,
+            360,
+            481
+          ]
+        },
+        {
+          "shape": "circle",
+          "color": "#4747FFCB",
+          "points": [
+            360,
+            418,
+            66
+          ],
+          "when": [
+            {
+              "field": "_charging",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#F6FFF2",
+          "points": [
+            363,
+            392,
+            348,
+            415
+          ],
+          "width": 5,
+          "when": [
+            {
+              "field": "_charging",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#F6FFF2",
+          "points": [
+            348,
+            415,
+            370,
+            415
+          ],
+          "width": 5,
+          "when": [
+            {
+              "field": "_charging",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#F6FFF2",
+          "points": [
+            370,
+            415,
+            357,
+            440
+          ],
+          "width": 5,
+          "when": [
+            {
+              "field": "_charging",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#117698",
+          "points": [
+            57,
+            314,
+            182,
+            237,
+            530,
+            237,
+            663,
+            314,
+            463,
+            352,
+            241,
+            352
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#35BFC0",
+          "points": [
+            57,
+            314,
+            465,
+            261,
+            663,
+            314,
+            463,
+            352,
+            241,
+            352
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            153,
+            259,
+            175,
+            259
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            232,
+            282,
+            262,
+            282
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            311,
+            305,
+            349,
+            305
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            390,
+            328,
+            436,
+            328
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            469,
+            278,
+            491,
+            278
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            157,
+            301,
+            187,
+            301
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            236,
+            324,
+            274,
+            324
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            315,
+            274,
+            361,
+            274
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            394,
+            297,
+            416,
+            297
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            473,
+            320,
+            503,
+            320
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            161,
+            270,
+            199,
+            270
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            240,
+            293,
+            286,
+            293
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            319,
+            316,
+            341,
+            316
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            398,
+            266,
+            428,
+            266
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            477,
+            289,
+            515,
+            289
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            165,
+            312,
+            211,
+            312
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#A4E8F9FC",
+          "points": [
+            244,
+            262,
+            266,
+            262
+          ],
+          "width": 4
+        },
+        {
+          "shape": "polygon",
+          "color": "#445679",
+          "points": [
+            61,
+            314,
+            114,
+            258,
+            287,
+            258,
+            343,
+            314
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#78919F",
+          "points": [
+            113,
+            248,
+            176,
+            15
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#FFF0DB",
+          "points": [
+            153,
+            251,
+            179,
+            108,
+            235,
+            108,
+            261,
+            251
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#E56150",
+          "points": [
+            171,
+            144,
+            243,
+            144,
+            247,
+            170,
+            167,
+            170
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#E56150",
+          "points": [
+            161,
+            201,
+            253,
+            201,
+            257,
+            227,
+            157,
+            227
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#243758",
+          "points": [
+            165,
+            103,
+            84,
+            12
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#273D62",
+          "points": [
+            176,
+            59,
+            62,
+            44
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#FFCE68",
+          "points": [
+            184,
+            65,
+            46,
+            33
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#EF6F51",
+          "points": [
+            158,
+            59,
+            207,
+            25,
+            256,
+            59
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFE598",
+          "points": [
+            207,
+            25,
+            207,
+            10
+          ],
+          "width": 5
+        },
+        {
+          "shape": "polygon",
+          "color": "#52FFE071",
+          "points": [
+            226,
+            69,
+            578,
+            24,
+            578,
+            181,
+            226,
+            96
+          ],
+          "when": [
+            {
+              "field": "_night",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "shape": "rect",
+          "color": "#233759",
+          "points": [
+            195,
+            220,
+            24,
+            31
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#F37650",
+          "points": [
+            345,
+            260,
+            543,
+            260,
+            511,
+            292,
+            377,
+            292
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#FFF4C6",
+          "points": [
+            344,
+            259,
+            546,
+            259
+          ],
+          "width": 7
+        },
+        {
+          "shape": "line",
+          "color": "#FCE7BC",
+          "points": [
+            440,
+            249,
+            440,
+            111
+          ],
+          "width": 6
+        },
+        {
+          "shape": "polygon",
+          "color": "#FFF8DD",
+          "points": [
+            428,
+            131,
+            358,
+            242,
+            428,
+            242
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#F8B74A",
+          "points": [
+            451,
+            162,
+            519,
+            241,
+            451,
+            241
+          ]
+        },
+        {
+          "shape": "polygon",
+          "color": "#E95555",
+          "points": [
+            440,
+            111,
+            479,
+            122,
+            440,
+            132
+          ]
+        },
+        {
+          "shape": "line",
+          "color": "#F9F1D3",
+          "points": [
+            304,
+            158,
+            319,
+            169,
+            334,
+            158
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#F9F1D3",
+          "points": [
+            352,
+            98,
+            367,
+            109,
+            382,
+            98
+          ],
+          "width": 4
+        },
+        {
+          "shape": "line",
+          "color": "#F9F1D3",
+          "points": [
+            577,
+            194,
+            592,
+            205,
+            607,
+            194
+          ],
+          "width": 4
+        }
+      ]
+    }
+  },
+  "html": "<!doctype html><style>body{margin:0;background:linear-gradient(#102340,#243d61);color:white;min-height:100vh;display:grid;place-content:center;font:18px/1.7 system-ui;padding:0 9%}h1{line-height:1.15}small{letter-spacing:4px;color:#92f7dd}</style><small>ARCHIPEL  /  03</small><h1></h1><p></p><script>const i=Math.max(0,[\"en\",\"zh-Hant\",\"ja\",\"ko\",\"fr\"].indexOf(window.ARCHIPEL_LANG));document.querySelector(\"h1\").textContent=[\"Lantern Harbor\", \"白水湖燈港\", \"灯台の港\", \"등대 항구\", \"Port des lanternes\"][i];document.querySelector(\"p\").textContent=[\"The beacon lights up after dark. Plug in and refresh for a spark.\", \"日落後燈塔點燈。充電時按重新整理，看看島底的水晶。\", \"夜は灯台が光ります。充電中に更新してみましょう。\", \"밤에는 등대가 켜져요. 충전 중 새로고침해 보세요.\", \"Le phare s’allume le soir. Branchez et actualisez pour voir l’éclair.\"][i]</script>",
+  "data": {}
+}

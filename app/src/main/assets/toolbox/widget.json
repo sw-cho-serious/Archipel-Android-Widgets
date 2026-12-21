@@ -1,0 +1,1 @@
+{"version":1,"id":"toolbox","template":"list_card","title":"Archipel","badge":"今日新增 {{added}} 間","rows":["{{a}}   ↗","{{b}}   ↗","{{c}}   ↗","＋  匯入作品 ZIP / JSON"],"icon":"spark","accent":"#84F2CA","background":"#111D24","text":"#F1FAFF"}

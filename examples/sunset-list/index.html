@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>日落勘景</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#241927;color:#fff0de;font:16px/1.65 system-ui,sans-serif}
+main{max-width:540px;margin:auto;padding:22px}
+header{display:flex;justify-content:space-between;font-size:13px;letter-spacing:2px;color:#ffc18b}
+h1{font-size:31px;margin:12px 0 20px}
+figure{margin:0;overflow:hidden;position:relative;border-radius:26px;background:linear-gradient(#644d7d,#f78864 60%,#ffd087 84%)}
+svg{width:100%;display:block}#time{position:absolute;top:10%;left:7%;font-size:clamp(32px,13vw,58px);font-weight:650;line-height:1}
+#stage{position:absolute;top:36%;left:8%;letter-spacing:4px;font-size:13px}
+nav{display:flex;gap:6px;margin:18px 0}
+button{flex:1;border-radius:15px;border:0;background:#402e43;color:inherit;padding:12px 3px;font:inherit}
+button[aria-pressed=true]{background:#ffc18b;color:#382033}
+#tip{min-height:96px;font-size:18px}
+section{padding:22px 0;border-top:1px solid #584152}
+b{color:#ffc18b}
+p{margin:8px 0;color:#e7d4e4}
+small{font-size:13px;color:#c9adc5}
+</style></head><body><main>
+<header>FIELD NOTES  /  01 <span>離線模擬</span></header>
+<h1 id="place"></h1>
+<figure id="scene">
+<svg viewBox="0 0 350 230" aria-hidden="true">
+<circle id="halo" cx="245" cy="117" r="81" fill="#ffdc91" opacity=".16"/>
+<circle id="sun" cx="245" cy="117" r="52" fill="#ffe097"/>
+<path fill="#9d5766" d="M0 174L42 135L82 147L151 118L224 159L267 143L350 162V230H0Z"/>
+<path fill="#643958" d="M0 159L59 150L128 181L199 157L251 170L350 125V230H0Z"/>
+<path fill="#3e2947" d="M0 150Q73 172 179 181T350 161V230H0Z"/>
+<path fill="#25192e" d="M0 181Q80 197 151 195T350 180V230H0ZM72 198L77 141L82 198ZM47 154L77 97L105 154ZM58 132L77 84L96 132ZM100 198L104 156L108 198ZM82 173L104 121L125 173Z"/>
+</svg><div id="time"></div><div id="stage"></div></figure>
+<nav><button>抵達</button><button>日落</button><button>藍調</button></nav>
+<div id="tip"></div>
+<div id="steps"></div>
+<small>時間為示範資料，切換時段只影響這個頁面。</small>
+</main><script>
+const data=window.SPACE_DATA, $=id=>document.getElementById(id);
+$('place').textContent=data.place+' · 日落勘景';
+const keys=['arrive','time','blue'], buttons=Array.from(document.querySelectorAll('button'));
+function select(i){
+ $('time').textContent=data[keys[i]];
+ $('stage').textContent=buttons[i].textContent;
+ $('tip').textContent=data.notes[i];
+ $('sun').setAttribute('cy',[70,117,200][i]);
+ $('halo').setAttribute('cy',[70,117,200][i]);
+ $('scene').style.background=['linear-gradient(#6887a3,#ffbd83 65%)','','linear-gradient(#152752,#7664a2 60%,#ff9674)'][i];
+ buttons.forEach((b,n)=>b.setAttribute('aria-pressed',i===n));
+}
+buttons.forEach((b,i)=>{
+ b.onclick=()=>select(i);
+ const section=document.createElement('section'),label=document.createElement('b'),note=document.createElement('p');
+ section.id=keys[i]; if(i===1)section.id='sunset';
+ label.textContent=data[keys[i]]+'  /  '+b.textContent;
+ note.textContent=data.notes[i];section.appendChild(label);section.appendChild(note);$('steps').appendChild(section);
+});
+select(1);
+</script></body></html>

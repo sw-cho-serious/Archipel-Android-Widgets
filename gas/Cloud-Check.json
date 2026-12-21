@@ -1,0 +1,21 @@
+{
+  "widget": {
+    "version": 1,
+    "id": "cloud_check",
+    "template": "metric_card",
+    "icon": "spark",
+    "title": "雲端報到",
+    "value": "{{batch}}",
+    "subtitle": "{{note}}",
+    "footer": "Space · GAS",
+    "details": ["手機接收測試", "作品庫同步", "點開查看批次"],
+    "accent": "#8EF5D0",
+    "background": "#102934",
+    "text": "#F5FDFF"
+  },
+  "data": {
+    "batch": "01",
+    "note": "第一批已收到"
+  },
+  "html": "<!doctype html><html lang='zh-Hant'><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><style>body{margin:0;background:#102934;color:#f5fdff;padding:28px;font:17px/1.6 system-ui}b{font-size:68px;display:block;color:#8ef5d0}details{background:#203e49;padding:16px;border-radius:16px;margin-top:24px}</style><h1>雲端報到</h1><b id='batch'></b><p id='note'></p><details><summary>怎麼驗證第二批？</summary>修改雲端同一檔案的 data.batch 和 data.note，再按立即同步。</details><script>for(const k of ['batch','note'])document.getElementById(k).textContent=window.SPACE_DATA[k];</script></html>"
+}
