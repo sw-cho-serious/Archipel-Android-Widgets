@@ -3,7 +3,7 @@
 **Create Android home screen widgets with AI and JSON. No coding required.**<br>
 *Your life, an archipelago.*
 
-[Download RC3](https://github.com/sw-cho-serious/Archipel/releases/tag/v1.0.0-rc3) · [Creator Kit](creator/README.md) · [繁體中文](README.zh-Hant.md)
+[Download RC3](https://github.com/sw-cho-serious/Archipel-Android-Widgets/releases/tag/v1.0.0-rc3) · [Creator Kit](creator/README.md) · [繁體中文](README.zh-Hant.md)
 
 ![Three built-in island widgets on Android home screens](archipel_device_showcase_rc3.png)
 
