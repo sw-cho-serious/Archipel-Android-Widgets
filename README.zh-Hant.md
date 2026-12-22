@@ -1,6 +1,6 @@
-# Archipel 群島
+# Archipel 群島 — Android 桌面小工具引擎
 
-**用 AI 和 JSON 製作 Android 桌面小工具（Widget）**<br>
+**用 AI 和 JSON 打造自己的桌面小工具（Widget），不用寫程式。**<br>
 把生活變成一座座漂浮的群島。
 
 [下載 RC3 測試版](https://github.com/sw-cho-serious/Archipel/releases/tag/v1.0.0-rc3) · [創作工具包](creator/README.zh-Hant.md) · [English](README.md)

@@ -1,6 +1,6 @@
-# Archipel
+# Archipel — Android Widget Engine
 
-**An Android home screen widget engine for AI-assisted design**<br>
+**Create Android home screen widgets with AI and JSON. No coding required.**<br>
 *Your life, an archipelago.*
 
 [Download RC3](https://github.com/sw-cho-serious/Archipel/releases/tag/v1.0.0-rc3) · [Creator Kit](creator/README.md) · [繁體中文](README.zh-Hant.md)
